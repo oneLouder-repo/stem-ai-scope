@@ -1,6 +1,347 @@
 {
- "generated": "2026-11-27T19:29:46+00:00",
+ "generated": "2026-11-28T18:16:50+00:00",
  "items": [
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Clare’s Law could be tool to prevent gender-based violence",
+   "url": "https://nunatsiaq.com/stories/article/clares-law-could-be-tool-to-prevent-gender-based-violence/",
+   "date": "2026-11-28T16:30:23+00:00",
+   "summary": "Clare’s Law has been adopted by seven provinces in Canada. Nunavut, however, is not one of them despite calls from advocates as well as talk about it in the legislative assembly in 2020 and 2023."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "News quiz Nov. 28 | Lost in the sauce",
+   "url": "https://nunatsiaq.com/stories/article/news-quiz-nov-28-lost-in-the-sauce/",
+   "date": "2026-11-28T15:30:11+00:00",
+   "summary": "Another week, another quiz. Have you been following the news? Read on and find out! 1. The Kotierk family of Iqaluit was the reigning champion two nights in a row on Family Feud Canada. What factoid did Jessica Kotierk share during the Nov."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Young doctors in love … with Nunavut",
+   "url": "https://nunatsiaq.com/stories/article/young-doctors-in-love-with-nunavut/",
+   "date": "2026-11-28T14:30:26+00:00",
+   "summary": "Young Doctors in Love was the name of a largely forgettable early-1980s movie about eight young interns working under the direction of a bold surgeon in Chicago."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Break the Chain",
+   "url": "https://hyperallergic.com/break-the-chain/",
+   "date": "2026-11-28T11:00:00+00:00",
+   "summary": "Miami artists respond to GTA VI, Thelma Golden steps down from her role at the Studio Museum, and Hyperallergic has a brand new look."
+  },
+  {
+   "source": "govuk-dfe",
+   "source_name": "GOV.UK – Department for Education news",
+   "category": "policy",
+   "region": "UK",
+   "type": "news",
+   "title": "Curriculum overhaul to put reading at its heart",
+   "url": "https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart",
+   "date": "2026-11-28T10:41:27+00:00",
+   "summary": "Dedicated time for reading for pleasure embedded across primary and secondary to capture a love of reading, with new statutory reading check in year 8"
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "A View From the Easel: Vinny Olimpio",
+   "url": "https://hyperallergic.com/a-view-from-the-easel-vinny-olimpio/",
+   "date": "2026-11-28T04:20:25+00:00",
+   "summary": "“I use a lot of pigment, and it brings soul and earth to the work.”"
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Discovering John Baer, an Untrained Master Photographer",
+   "url": "https://hyperallergic.com/discovering-john-baer-an-untrained-master-photographer/",
+   "date": "2026-11-28T04:19:48+00:00",
+   "summary": "He acquired a camera from a captured German soldier in 1945 and went on to shoot some of the best postwar Europe and New York City street photographs you’ve never seen."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Johanna Hedva Keeps Doom in Her Mouth",
+   "url": "https://hyperallergic.com/johanna-hedva-keeps-doom-in-her-mouth/",
+   "date": "2026-11-28T04:19:06+00:00",
+   "summary": "In her book of essays and fiction, the artist’s sentences shine as blades ground sharp against the void, writing with a mystic orientation to life that tacitly grapples with the question: What is art, or writing, good for now?"
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "The Many Faces of Man",
+   "url": "https://hyperallergic.com/the-many-faces-of-man/",
+   "date": "2026-11-28T04:18:45+00:00",
+   "summary": "In Monomyths, Chidy Wayne turns to distorted figures, layered surfaces, and recurring archetypes to explore identity and inheritance."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "The Young Women Who Prefigured the Hudson River School",
+   "url": "https://hyperallergic.com/the-young-women-who-prefigured-the-hudson-river-school/",
+   "date": "2026-11-28T04:18:24+00:00",
+   "summary": "Long neglected by the canon, Revolutionary War-era schoolgirls played a major role in American art history."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Words Can Kill in Cj Shaw’s Art",
+   "url": "https://hyperallergic.com/words-can-kill-in-cj-shaws-art/",
+   "date": "2026-11-28T04:00:00+00:00",
+   "summary": "A moody exhibition of text-based work requires sustained looking to decode its messages."
+  },
+  {
+   "source": "afrotech",
+   "source_name": "AfroTech",
+   "category": "black",
+   "region": "International",
+   "type": "news",
+   "title": "Christin Marie Nichols Grew One Of TikTok Shop's Top Jewelry Brands By Listening To Customers - AfroTech",
+   "url": "https://afrotech.com/christin-marie-nichols-grew-one-of-tiktok-shops-top-jewelry-brands",
+   "date": "2026-11-28T00:07:00+00:00",
+   "summary": "Christin Marie Studio is one of the top-selling jewelry brands on TikTok Shop. Its founder says most of that growth has happened without the brand pushing hard on paid growth yet."
+  },
+  {
+   "source": "afrotech",
+   "source_name": "AfroTech",
+   "category": "black",
+   "region": "International",
+   "type": "news",
+   "title": "Inside How Angel Reese Turned One Tweet Into Her Latest Move Off The Court: A Role On Netflix's 'The Hunting Wives' - AfroTech",
+   "url": "https://afrotech.com/hunting-wives-cast-on-how-angel-reese-got-on-show",
+   "date": "2026-11-28T00:06:50+00:00",
+   "summary": "Angel Reese keeps adding to her résumé off the court, and her latest move started with a tweet."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Ontario - Ontario was warned about career college with skyrocketing OSAP growth, letter shows",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1230896/ontario-was-warned-about-career-college-with-skyrocketing-osap-growth-letter-shows.html",
+   "date": "2026-11-28T00:00:00+00:00",
+   "summary": "Ontario - Ontario was warned about career college with skyrocketing OSAP growth, letter shows"
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Guelph - U of G Researchers Bring Diverse Perspectives to Parliament Hill",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1230725/u-of-g-researchers-bring-diverse-perspectives-to-parliament-hill.html",
+   "date": "2026-11-28T00:00:00+00:00",
+   "summary": "Three University of Guelph researchers are joining scientists from across Canada in Ottawa this week for Science Meets Parliament, an initiative that connects researchers with federal decision-makers . . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Manitoba - ‘Underrepresented and undervalued",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1230728/-underrepresented-and-undervalued-researchers-learners-aim-to-advance-equity-through-action.html",
+   "date": "2026-11-28T00:00:00+00:00",
+   "summary": "Not much is known about human milk. And wine gets substantially more funding."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Waterloo - Reimagining hockey in Canada through equity and belonging",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1230730/reimagining-hockey-in-canada-through-equity-and-belonging.html",
+   "date": "2026-11-28T00:00:00+00:00",
+   "summary": "As the fourth season of the Professional Women's Hockey League (PWHL) gets underway, featuring four new teams, there is a lot to celebrate when it comes to momentum of women's profession. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of New Brunswick - New Indigenous-led research highlights need, opportunity for more collaborative, culturally aware supports for survivors of gender-based violence",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1230732/new-indigenous-led-research-highlights-need-opportunity-for-more-collaborative-culturally-aware-supports-for-survivors-of-gender-based-violence.html",
+   "date": "2026-11-28T00:00:00+00:00",
+   "summary": "Indigenous women, Two-Spirit, and other gender-diverse individuals are at a significantly higher risk of experiencing gender-based violence. New Indigenous-led research carried out by Restigouche Fami. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Windsor - Scientists uncover hidden form of magnetism",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1231019/scientists-uncover-hidden-form-of-magnetism.html",
+   "date": "2026-11-28T00:00:00+00:00",
+   "summary": "A material studied by scientists for decades has revealed a surprising secret: it exhibits an unusual form of magnetism that challenges conventional understanding of how magnetic materials behave.. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Aurora College - Students welcome plan to revive Aurora College social work program — but say it should be in Fort Smith",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1230898/students-welcome-plan-to-revive-aurora-college-social-work-program-but-say-it-should-be-in-fort-smith.html",
+   "date": "2026-11-28T00:00:00+00:00",
+   "summary": "Aurora College - Students welcome plan to revive Aurora College social work program — but say it should be in Fort Smith"
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "John Abbott College Foundation - John Abbott College Foundation raises more than $35,000 in Annual Online Auction",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1231074/john-abbott-college-foundation-raises-more-than-35-000-in-annual-online-auction.html",
+   "date": "2026-11-28T00:00:00+00:00",
+   "summary": "The John Abbott College Foundation is proud to announce that its seventh annual online auction raised $35,324 in support of John Abbott College students."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "St. Clair College - Business students raise nearly $7K through Chics 4 A Cure fundraiser",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1231028/business-students-raise-nearly-7k-through-chics-4-a-cure-fundraiser.html",
+   "date": "2026-11-28T00:00:00+00:00",
+   "summary": "Students in the Business - Marketing program are celebrating a big donation to the Windsor Cancer Centre Foundation.As a class project for their Program and Event class, students had an opportun. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Durham College - Durham College connects with community partners to create a new opportunities for Black youth",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1230736/durham-college-connects-with-community-partners-to-create-a-new-opportunities-for-black-youth.html",
+   "date": "2026-11-28T00:00:00+00:00",
+   "summary": "Through creative learning, mentorship, and hands-on experiences, a new community partnership is helping Black youth in Durham Region explore their interests, build confidence, and discover new possibi. . ."
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "APTN Nouvelles nationales – 27 novembre 2026",
+   "url": "https://www.aptnnews.ca/featured/aptn-nouvelles-nationales-27-novembre-2026/",
+   "date": "2026-11-27T23:30:16+00:00",
+   "summary": "Ce soir, à APTN Nouvelles nationales, le bureau du coroner du Québec demande l’aide du... The post APTN Nouvelles nationales – 27 novembre 2026 appeared first on APTN News ."
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Officer who shot Neqotkuk First Nation man six times not charged",
+   "url": "https://www.aptnnews.ca/national-news/officer-who-shot-neqotkuk-first-nation-man-six-times-not-charged/",
+   "date": "2026-11-27T22:41:51+00:00",
+   "summary": "The police watchdog for Atlantic Canada has cleared the officer who fatally fired six shots... The post Officer who shot Neqotkuk First Nation man six times not charged appeared first on APTN News ."
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Marcel Colomb First Nation in Manitoba declares state of emergency over water",
+   "url": "https://www.aptnnews.ca/national-news/marcel-colomb-first-nation-in-manitoba-declares-state-of-emergency-over-water/",
+   "date": "2026-11-27T21:50:04+00:00",
+   "summary": "A First Nation in northern Manitoba has declared a state of emergency over what... The post Marcel Colomb First Nation in Manitoba declares state of emergency over water appeared first on APTN News ."
+  },
+  {
+   "source": "betakit",
+   "source_name": "BetaKit",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Amid Canadian infrastructure boom, Bluprint aims to support sustainable construction tech",
+   "url": "https://betakit.com/amid-canadian-infrastructure-boom-bluprint-aims-to-support-sustainable-construction-tech/",
+   "date": "2026-11-27T20:34:46+00:00",
+   "summary": "The Vancouver accelerator has revealed the 20 startups in its latest cohort. The post Amid Canadian infrastructure boom, Bluprint aims to support sustainable construction tech first appeared on BetaKit ."
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Watchdog clears N.B. RCMP in shooting death of First Nations man in January",
+   "url": "https://www.aptnnews.ca/national-news/watchdog-clears-n-b-rcmp-in-shooting-death-of-first-nations-man-in-january/",
+   "date": "2026-11-27T20:34:42+00:00",
+   "summary": "New Brunswick’s police watchdog has cleared an RCMP officer of criminality in the shooting death... The post Watchdog clears N.B. RCMP in shooting death of First Nations man in January appeared first on APTN News ."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Whale Cove’s Issatik Co-op reopens two years after fire",
+   "url": "https://nunatsiaq.com/stories/article/whale-coves-issatik-co-op-reopens-two-years-after-fire/",
+   "date": "2026-11-27T20:30:55+00:00",
+   "summary": "Whale Cove residents have a grocery store once again, more than two years after a fire destroyed their former Issatik Co-op. The rebuilt store opened to the public Friday at 2 p.m."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Military marches on with Iqaluit forward operating location",
+   "url": "https://nunatsiaq.com/stories/article/military-marches-on-with-iqaluit-forward-operating-location/",
+   "date": "2026-11-27T20:00:55+00:00",
+   "summary": "Contracts for the $5-billion forward operating location planned for Iqaluit by 2040 are scheduled to be out for tender by early 2028, according to the Department of Defence. “I don’t think it’s wishful thinking."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Mounties took too long to get their man, judge says",
+   "url": "https://nunatsiaq.com/stories/article/mounties-took-too-long-to-get-their-man-judge-says/",
+   "date": "2026-11-27T19:31:58+00:00",
+   "summary": "Two sex charges against an Iqaluit man will not proceed because the RCMP took more than four years after the charges were laid to arrest their suspect."
+  },
   {
    "source": "nunatsiaq",
    "source_name": "Nunatsiaq News",
@@ -288,116 +629,6 @@
    "summary": "Jury members of the inquest into 21-year-old Trey Angootealuk’s death recommended that Nunavut provide more support for the families whose loved ones have been killed by police."
   },
   {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Ontario - Ontario was warned about career college with skyrocketing OSAP growth, letter shows",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1230896/ontario-was-warned-about-career-college-with-skyrocketing-osap-growth-letter-shows.html",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "Ontario - Ontario was warned about career college with skyrocketing OSAP growth, letter shows"
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Guelph - U of G Researchers Bring Diverse Perspectives to Parliament Hill",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1230725/u-of-g-researchers-bring-diverse-perspectives-to-parliament-hill.html",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "Three University of Guelph researchers are joining scientists from across Canada in Ottawa this week for Science Meets Parliament, an initiative that connects researchers with federal decision-makers . . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Manitoba - ‘Underrepresented and undervalued",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1230728/-underrepresented-and-undervalued-researchers-learners-aim-to-advance-equity-through-action.html",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "Not much is known about human milk. And wine gets substantially more funding."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Waterloo - Reimagining hockey in Canada through equity and belonging",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1230730/reimagining-hockey-in-canada-through-equity-and-belonging.html",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "As the fourth season of the Professional Women's Hockey League (PWHL) gets underway, featuring four new teams, there is a lot to celebrate when it comes to momentum of women's profession. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of New Brunswick - New Indigenous-led research highlights need, opportunity for more collaborative, culturally aware supports for survivors of gender-based violence",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1230732/new-indigenous-led-research-highlights-need-opportunity-for-more-collaborative-culturally-aware-supports-for-survivors-of-gender-based-violence.html",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "Indigenous women, Two-Spirit, and other gender-diverse individuals are at a significantly higher risk of experiencing gender-based violence. New Indigenous-led research carried out by Restigouche Fami. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Windsor - Scientists uncover hidden form of magnetism",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1231019/scientists-uncover-hidden-form-of-magnetism.html",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "A material studied by scientists for decades has revealed a surprising secret: it exhibits an unusual form of magnetism that challenges conventional understanding of how magnetic materials behave.. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Aurora College - Students welcome plan to revive Aurora College social work program — but say it should be in Fort Smith",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1230898/students-welcome-plan-to-revive-aurora-college-social-work-program-but-say-it-should-be-in-fort-smith.html",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "Aurora College - Students welcome plan to revive Aurora College social work program — but say it should be in Fort Smith"
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "John Abbott College Foundation - John Abbott College Foundation raises more than $35,000 in Annual Online Auction",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1231074/john-abbott-college-foundation-raises-more-than-35-000-in-annual-online-auction.html",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "The John Abbott College Foundation is proud to announce that its seventh annual online auction raised $35,324 in support of John Abbott College students."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "St. Clair College - Business students raise nearly $7K through Chics 4 A Cure fundraiser",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1231028/business-students-raise-nearly-7k-through-chics-4-a-cure-fundraiser.html",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "Students in the Business - Marketing program are celebrating a big donation to the Windsor Cancer Centre Foundation.As a class project for their Program and Event class, students had an opportun. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Durham College - Durham College connects with community partners to create a new opportunities for Black youth",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1230736/durham-college-connects-with-community-partners-to-create-a-new-opportunities-for-black-youth.html",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "Through creative learning, mentorship, and hands-on experiences, a new community partnership is helping Black youth in Durham Region explore their interests, build confidence, and discover new possibi. . ."
-  },
-  {
    "source": "edcan",
    "source_name": "EdCan Network",
    "category": "education",
@@ -506,28 +737,6 @@
    "url": "https://fsc-ccf.ca/research/dualuse-defence-smes/",
    "date": "2026-11-26T21:54:16+00:00",
    "summary": ""
-  },
-  {
-   "source": "fsc",
-   "source_name": "Future Skills Centre",
-   "category": "education",
-   "region": "Canada",
-   "type": "blog",
-   "title": "Future Skills Centre • Centre des Compétences futures",
-   "url": "https://fsc-ccf.ca/research/ai-gap-sme/",
-   "date": "2026-11-26T21:42:50+00:00",
-   "summary": ""
-  },
-  {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Resolutions at upcoming UCP convention calls land acknowledgements ‘humiliating’ and ‘politically compelled’",
-   "url": "https://www.aptnnews.ca/national-news/resolutions-at-upcoming-ucp-convention-calls-land-acknowledgements-humiliating-and-politically-compelled/",
-   "date": "2026-11-26T21:01:09+00:00",
-   "summary": "As members of the ruling United Conservative Party (UCP) in Alberta get set to meet... The post Resolutions at upcoming UCP convention calls land acknowledgements ‘humiliating’ and ‘politically compelled’ appeared first on APTN News ."
   },
   {
    "source": "hyperallergic",
@@ -640,17 +849,6 @@
    "summary": "Plus, celebrating the more than 800 emerging artists who won this year’s YoungArts awards."
   },
   {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Plan to decolonize Manitoba’s child welfare system is a big task that will take time, says minister",
-   "url": "https://www.aptnnews.ca/national-news/plan-to-decolonize-manitobas-child-welfare-system-is-a-big-task-that-will-take-time-says-minister/",
-   "date": "2026-11-26T17:05:19+00:00",
-   "summary": "The director of Manitoba’s child advocacy office says that improving the current child welfare system... The post Plan to decolonize Manitoba’s child welfare system is a big task that will take time, says minister appeared first on APTN News ."
-  },
-  {
    "source": "hyperallergic",
    "source_name": "Hyperallergic",
    "category": "creative",
@@ -684,6 +882,17 @@
    "summary": "At BetaKit Talks, the CEOs of Float, Shakepay, and Deck share lessons on building with limited resources. The post What does it take to build a productive Canadian tech company? first appeared on BetaKit ."
   },
   {
+   "source": "geist",
+   "source_name": "Michael Geist (law & tech policy)",
+   "category": "policy",
+   "region": "Canada",
+   "type": "blog",
+   "title": "Doubling Down on Metadata: Senate Committee Completes Bill C-22 Review With Limited Changes to Lawful Access",
+   "url": "https://www.michaelgeist.ca/2026/11/doubling-down-on-metadata-senate-committee-completes-bill-c-22-review-with-limited-changes-to-lawful-access/?utm_source=rss&utm_medium=rss&utm_campaign=doubling-down-on-metadata-senate-committee-completes-bill-c-22-review-with-limited-changes-to-lawful-access",
+   "date": "2026-11-26T14:54:12+00:00",
+   "summary": "The Senate national security committee concluded its clause-by-clause review of Bill C-22 yesterday, sending it back to the full Senate with 11 amendments, but leaving most privacy and security concerns unchanged. The good news is the committee added a much-needed “necessary and proportionate” requirement (over the ob…"
+  },
+  {
    "source": "hyperallergic",
    "source_name": "Hyperallergic",
    "category": "creative",
@@ -704,6 +913,17 @@
    "url": "https://nunatsiaq.com/stories/article/public-hearing-set-for-canadian-north-flight-attendants-potential-strike/",
    "date": "2026-11-26T13:35:35+00:00",
    "summary": "There will be a public hearing in Iqaluit next week to determine which Canadian North services must continue if the airline’s flight attendants go on strike."
+  },
+  {
+   "source": "fsc",
+   "source_name": "Future Skills Centre",
+   "category": "education",
+   "region": "Canada",
+   "type": "blog",
+   "title": "Immigrant Certification and Employment Demand—November 2026 Immigrant Certification and Employment Demand—November 2026 - Signal49 Research",
+   "url": "https://www.signal49.ca/in-fact/immigrant-certification-and-employment-demand_nov2026/",
+   "date": "2026-11-26T12:30:00+00:00",
+   "summary": "Key findings Explore the data From intentions to outcomes Achieving the country’s ambitious housing and infrastructure goals depends on having..."
   },
   {
    "source": "rpf",
@@ -772,39 +992,6 @@
    "summary": "The challenge is not just that AI-generated content is becoming more realistic. It’s that many people are unsure whether they’re able to recognise it at all."
   },
   {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Child welfare dispute in Peguis First Nation in Manitoba sparks lockdown",
-   "url": "https://www.aptnnews.ca/national-news/child-welfare-dispute-in-peguis-first-nation-in-manitoba-sparks-lockdown/",
-   "date": "2026-11-25T23:29:13+00:00",
-   "summary": "A dispute over the leadership and operations of Peguis First Nation’s Child and Family Services... The post Child welfare dispute in Peguis First Nation in Manitoba sparks lockdown appeared first on APTN News ."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "‘No other option’: former RCMP leader stands by tactics that led to Rankin Inlet man’s death",
-   "url": "https://nunatsiaq.com/stories/article/no-other-option-former-rcmp-leader-stands-by-tactics-that-led-to-rankin-inlet-mans-death/",
-   "date": "2026-11-25T22:57:18+00:00",
-   "summary": "The RCMP detachment commander who approved the plan that led to police fatally shooting a 21-year-old Rankin Inlet man says that police couldn’t have done any better."
-  },
-  {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Yukon to review worksheet asking students about ‘positives’ of residential school",
-   "url": "https://www.aptnnews.ca/national-news/yukon-to-review-worksheet-asking-students-about-positives-of-residential-school/",
-   "date": "2026-11-25T22:51:04+00:00",
-   "summary": "Yukon First Nations curriculum working group will be involved with review The post Yukon to review worksheet asking students about ‘positives’ of residential school appeared first on APTN News ."
-  },
-  {
    "source": "hyperallergic",
    "source_name": "Hyperallergic",
    "category": "creative",
@@ -838,83 +1025,6 @@
    "summary": "Hackers stole names and email addresses from password management company. The post User passwords safe after 1Password security breach, company says first appeared on BetaKit ."
   },
   {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Democrat Lawmaker Vows to Investigate Trump's Smithsonian Plan",
-   "url": "https://hyperallergic.com/democrat-lawmaker-vows-to-investigate-trumps-smithsonian-plan/",
-   "date": "2026-11-25T21:35:06+00:00",
-   "summary": "Smithsonian Secretary Lonnie Bunch defended the institution's independence on the same day, a month before he's scheduled to step down from his post."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Black Trauma and the Scars of Childhood",
-   "url": "https://hyperallergic.com/black-trauma-and-the-scars-of-childhood/",
-   "date": "2026-11-25T21:17:28+00:00",
-   "summary": "Using the belt as a medium, Lex Marie interrogates the connection between intergenerational trauma and parental corporal punishment."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Kugluktuk welcomes 10 new modular housing units",
-   "url": "https://nunatsiaq.com/stories/article/kugluktuk-welcomes-10-new-modular-housing-units/",
-   "date": "2026-11-25T21:01:10+00:00",
-   "summary": "Kugluktuk’s housing stock increased by 10 modular public housing units this week. Built by Arctic Modular Homes out of Cambridge Bay, the dwellings are a mix of three duplexes and two-, three- and four-bedroom units."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "No injuries in Tuesday’s fire in Iqaluit",
-   "url": "https://nunatsiaq.com/stories/article/no-injuries-in-tuesdays-fire-in-iqaluit/",
-   "date": "2026-11-25T20:18:20+00:00",
-   "summary": "Nobody was injured in Tuesday’s house fire near the Iqaluit breakwater, says city spokesperson Geoff Byrne. The Iqaluit Fire Department responded to the incident with two trucks and 12 firefighters."
-  },
-  {
-   "source": "afrotech",
-   "source_name": "AfroTech",
-   "category": "black",
-   "region": "International",
-   "type": "news",
-   "title": "Washington Ranks As The No. 1 State For American Workers In 2026 — Here's Why - AfroTech",
-   "url": "https://afrotech.com/why-is-washington-ranked-the-best-state-for-workers",
-   "date": "2026-11-25T20:12:24+00:00",
-   "summary": "Washington ranks as the best state for workers in 2026, thanks to competitive salaries, higher minimum wages and strong employee benefits."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "What Artists and Writers Are Thankful for This Year",
-   "url": "https://hyperallergic.com/what-artists-and-writers-are-thankful-for-this-year/",
-   "date": "2026-11-25T20:01:35+00:00",
-   "summary": "Shahzia Sikander, Christina Sharpe, Beatriz Cortez, and other members of our community share what and whom they’re grateful for after a year of both uncertainty and solidarity in the art world."
-  },
-  {
-   "source": "afrotech",
-   "source_name": "AfroTech",
-   "category": "black",
-   "region": "International",
-   "type": "news",
-   "title": "NC Woman Fights To Overturn Eviction After AI Chatbot 'Mistakenly' Grants Extension On Late Rent - AfroTech",
-   "url": "https://afrotech.com/ai-chatbot-rent-eviction-north-carolina",
-   "date": "2026-11-25T19:42:21+00:00",
-   "summary": "Laura Mack is living in a hotel while fighting an eviction after an AI chatbot appeared to approve an extension on her overdue rent."
-  },
-  {
    "source": "betakit",
    "source_name": "BetaKit",
    "category": "policy",
@@ -924,17 +1034,6 @@
    "url": "https://betakit.com/diversity-is-increasing-within-bdc-portfolio-companies-but-remains-stubbornly-low-among-leadership/",
    "date": "2026-11-25T19:35:21+00:00",
    "summary": "BDC Capital report shows representation for women and visible minorities in upper management continues to lag. The post Diversity is increasing within BDC portfolio companies but remains stubbornly low among leadership first appeared on BetaKit ."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Tending the Legacy of Cuff Annum, Ancestor of Black and Native Worcester",
-   "url": "https://hyperallergic.com/tending-the-legacy-of-cuff-annum-ancestor-of-black-and-native-worcester/",
-   "date": "2026-11-25T19:17:47+00:00",
-   "summary": "Like thousands of other Black and Native American soldiers in the Revolutionary War, Cuff risked his life for the faulty promise of freedom and land for his family. Because of him, I am alive today."
   },
   {
    "source": "animikii",
@@ -957,17 +1056,6 @@
    "url": "https://srinstitute.utoronto.ca/news/the-role-of-ai-in-science",
    "date": "2026-11-25T18:52:34+00:00",
    "summary": "Seated from left to right: Panelists Kathleen A. Creel , Sina Fazelpour , Alán Aspuru-Guzik , Karina Vold and Rosa Cao discussed the role of AI in scientific discovery at  the fourth annual Technophilosophy September Soiree. Learning from machines: Rethinking AI’s role in scientific discovery What role—if any—will art…"
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Nick Cave and India Pavilion Win Widely Boycotted Venice Biennale Awards",
-   "url": "https://hyperallergic.com/nick-cave-and-india-pavilion-win-widely-boycotted-venice-biennale-awards/",
-   "date": "2026-11-25T18:46:45+00:00",
-   "summary": "The festival replaced its Golden Lions with new public-decided “Visitors’ Lions” after its jury resigned en masse in the fallout of a decision to exclude Israel and Russia from prizes."
   },
   {
    "source": "govuk-dfe",
@@ -1003,6 +1091,17 @@
    "summary": "Vancouver startup closes $43-million USD Series B round to detect and manage US wildfires. The post As wildfire activity heats up, SenseNet has fuelled up to expand south of the border first appeared on BetaKit ."
   },
   {
+   "source": "geist",
+   "source_name": "Michael Geist (law & tech policy)",
+   "category": "policy",
+   "region": "Canada",
+   "type": "blog",
+   "title": "The Bill C-22 Surveillance Map: Public Safety Wants Providers to Keep Location Data They Don’t Collect or Retain Today",
+   "url": "https://www.michaelgeist.ca/2026/11/the-bill-c-22-surveillance-map-public-safety-wants-providers-to-keep-location-data-they-dont-collect-or-retain-today/?utm_source=rss&utm_medium=rss&utm_campaign=the-bill-c-22-surveillance-map-public-safety-wants-providers-to-keep-location-data-they-dont-collect-or-retain-today",
+   "date": "2026-11-25T16:33:37+00:00",
+   "summary": "When I appeared before the House of Commons committee studying Bill C-22 in May, I warned that mandatory metadata retention would include cell tower data, creating the risk of a comprehensive surveillance map that could retroactively identify the locations of millions of Canadians. Yesterday, Public Safety officials e…"
+  },
+  {
    "source": "conversation-ca-ai",
    "source_name": "The Conversation Canada – AI",
    "category": "policy",
@@ -1036,39 +1135,6 @@
    "summary": "Rethinking teaching around what students can reason through, decide and defend for themselves is an avenue for business schools to explore now that AI is making plausible answers easier to produce."
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "It would cost $65M to repair all of Nunavik’s roads and culverts: Assessment",
-   "url": "https://nunatsiaq.com/stories/article/it-would-cost-65m-to-repair-all-of-nunaviks-roads-and-culverts-assessment/",
-   "date": "2026-11-25T16:12:49+00:00",
-   "summary": "Repairing all of Nunavik’s roads and culverts could cost an estimated $64.8 million, according to a new report from the Kativik Regional Government’s municipal public works department."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "The Documenta Certificate in Philosophy and Art: Thinking in the Present Tense",
-   "url": "https://hyperallergic.com/the-documenta-certificate-in-philosophy-and-art-thinking-in-the-present-tense/",
-   "date": "2026-11-25T15:42:00+00:00",
-   "summary": "An intensive four-day residency in Kassel, Germany, with the Institute for Doctoral Studies in the Visual Arts."
-  },
-  {
-   "source": "betakit",
-   "source_name": "BetaKit",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "The machine shop of the 21st century",
-   "url": "https://betakit.com/the-machine-shop-of-the-21st-century/",
-   "date": "2026-11-25T14:00:00+00:00",
-   "summary": "Inside Edmonton’s semiconductor maker space. The post The machine shop of the 21st century first appeared on BetaKit ."
-  },
-  {
    "source": "govuk-dfe",
    "source_name": "GOV.UK – Department for Education news",
    "category": "policy",
@@ -1080,15 +1146,15 @@
    "summary": "Latest information and actions from the Department for Education about funding, assurance and resource management, for academies, local authorities and further education providers."
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
+   "source": "geist",
+   "source_name": "Michael Geist (law & tech policy)",
+   "category": "policy",
    "region": "Canada",
-   "type": "news",
-   "title": "Students serve spaghetti with help from sirens in Rankin Inlet",
-   "url": "https://nunatsiaq.com/stories/article/students-serve-spaghetti-with-help-from-sirens-in-rankin-inlet/",
-   "date": "2026-11-25T13:30:28+00:00",
-   "summary": "Three Rankin Inlet elders and their households enjoyed catered spaghetti meals prepared by students at Maani Ulujuk Ilinniarvik High School on Friday."
+   "type": "blog",
+   "title": "Dropped Call: Unpacking the Government’s Apparent Reversal on a Fourth Wireless Carrier Policy",
+   "url": "https://www.michaelgeist.ca/2026/11/dropped-call-unpacking-the-governments-apparent-reversal-on-a-fourth-wireless-carrier-policy/?utm_source=rss&utm_medium=rss&utm_campaign=dropped-call-unpacking-the-governments-apparent-reversal-on-a-fourth-wireless-carrier-policy",
+   "date": "2026-11-25T13:00:00+00:00",
+   "summary": "Industry Minister Mélanie Joly met earlier this week with the CEOs of seven telecom companies, including Quebecor and Telus, leading to a statement that Canadians should have “real choice, strong competition.” But Joly again did not mention a fourth wireless carrier, a policy objective both Conservative and Liberal go…"
   },
   {
    "source": "aihub",
@@ -1100,17 +1166,6 @@
    "url": "https://aihub.org/2026/11/25/interview-with-sarah-alyami-continuous-sign-language-recognition-dataset-development-and-novel-frameworks/",
    "date": "2026-11-25T12:22:56+00:00",
    "summary": "Overview of the proposed CLIP-SLA framework for continuous sign language recognition (left) and annotated sample sequences of Saudi Sign Language from the Isharah dataset (right). Image credits: Sarah Alyami. In this crosspost from AI Matters, the ACM SIGAI’s quarterly newsletter, Ella Scallan interviews Sarah Alyami.…"
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Thelma Golden Steps Down",
-   "url": "https://hyperallergic.com/thelma-golden-steps-down/",
-   "date": "2026-11-25T12:10:06+00:00",
-   "summary": "Also: We have a new look!"
   },
   {
    "source": "govuk-dfe",
@@ -1155,17 +1210,6 @@
    "url": "https://theconversation.com/jensen-huangs-controversial-return-to-nvidia-poses-the-question-whats-the-point-of-a-board-297386",
    "date": "2026-11-25T01:46:09+00:00",
    "summary": "An independent board that isn’t able to fire a chief executive is just a cheer squad – not the umpire it’s supposed to be."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "‘I did fear for my life,’ RCMP officer testifies at inquest into shooting death of Rankin Inlet man",
-   "url": "https://nunatsiaq.com/stories/article/i-did-fear-for-my-life-rcmp-officer-testifies-at-inquest-into-shooting-death-of-rankin-inlet-man/",
-   "date": "2026-11-25T00:08:30+00:00",
-   "summary": "In a tense second day at the coroner’s inquest into the death of a 21-year-old Rankin Inlet man, an officer who fired at the victim said that he feared for his safety. Const."
   },
   {
    "source": "maiei-brief",
@@ -1355,6 +1399,17 @@
    "summary": "As new proof for the Riemann hypothesis demonstrates, AI will change how mathematics is practiced and taught to future generations."
   },
   {
+   "source": "geist",
+   "source_name": "Michael Geist (law & tech policy)",
+   "category": "policy",
+   "region": "Canada",
+   "type": "blog",
+   "title": "No Compromise: Senate Heads to Clause-by-Clause on Bill C-22 After Police Reject a Necessary and Proportionate Standard",
+   "url": "https://www.michaelgeist.ca/2026/11/no-compromise-senate-heads-to-clause-by-clause-on-bill-c-22-after-police-reject-a-necessary-and-proportionate-standard/?utm_source=rss&utm_medium=rss&utm_campaign=no-compromise-senate-heads-to-clause-by-clause-on-bill-c-22-after-police-reject-a-necessary-and-proportionate-standard",
+   "date": "2026-11-24T12:11:25+00:00",
+   "summary": "The Senate committee studying Bill C-22 begins clause-by-clause review this afternoon, less than 24 hours after hearing from a final group of witnesses that included Apple, Google, Windscribe, the Canadian Bar Association, the Canadian Chamber of Commerce, and privacy lawyer David Fraser, all of whom have raised conce…"
+  },
+  {
    "source": "yt-amii",
    "source_name": "Amii (YouTube)",
    "category": "video",
@@ -1419,6 +1474,17 @@
    "url": "https://www.youtube.com/watch?v=DdfUKoB2Tq0",
    "date": "2026-11-23T18:28:22+00:00",
    "summary": "Watch Philippe Beaudoin explore a controversial question in artificial intelligence: should AI agents use emotion words? Discover how \"phenomenal reports\" could fundamentally improve multi-agent collaboration and human-AI interaction. Traditionally, AI agents are trained to avoid \"phenomenal verbs\"—like expressing sad…"
+  },
+  {
+   "source": "geist",
+   "source_name": "Michael Geist (law & tech policy)",
+   "category": "policy",
+   "region": "Canada",
+   "type": "blog",
+   "title": "The Law Bytes Podcast, Episode 284: Lawful Access Comes to the Senate – My Appearance on Bill C-22 Before the Senate National Security Committee",
+   "url": "https://www.michaelgeist.ca/2026/11/the-law-bytes-podcast-episode-284-lawful-access-comes-to-the-senate-my-appearance-on-bill-c-22-before-the-senate-national-security-committee/?utm_source=rss&utm_medium=rss&utm_campaign=the-law-bytes-podcast-episode-284-lawful-access-comes-to-the-senate-my-appearance-on-bill-c-22-before-the-senate-national-security-committee",
+   "date": "2026-11-23T13:00:05+00:00",
+   "summary": "The Senate National Security Committee’s study of Bill C-22 , the lawful access bill, wraps up this week with a clause-by-clause review set for Tuesday afternoon. I was grateful for an invitation to appear, and I did last week on a panel with Leah West and Aaron Shull . This week’s Law Bytes podcast episode goes insid…"
   },
   {
    "source": "aihub",
@@ -1595,6 +1661,17 @@
    "url": "https://www.raspberrypi.org/blog/bringing-ai-education-to-300000-young-people-across-canada/",
    "date": "2026-11-20T14:00:00+00:00",
    "summary": "We’re pleased to share that we will expand Experience AI across Canada to train 7,000 educators who will reach an estimated 300,000 young people across the country by 2028. This is made possible through our partnerships with Canadian education organisations Actua and Digital Moment, and generously supported by $2 mill…"
+  },
+  {
+   "source": "geist",
+   "source_name": "Michael Geist (law & tech policy)",
+   "category": "policy",
+   "region": "Canada",
+   "type": "blog",
+   "title": "Apples to Orange: Why Europe Doesn’t Make the Case for a Three-Player Wireless Market in Canada",
+   "url": "https://www.michaelgeist.ca/2026/11/apples-to-orange-why-europe-doesnt-make-the-case-for-a-three-player-wireless-market-in-canada/?utm_source=rss&utm_medium=rss&utm_campaign=apples-to-orange-why-europe-doesnt-make-the-case-for-a-three-player-wireless-market-in-canada",
+   "date": "2026-11-20T13:05:53+00:00",
+   "summary": "Days after Quebecor unveiled its bid to acquire Telus, the Globe and Mail reports that the government has privately signalled it is open to reversing its policy commitment to four national wireless players, returning to a three-company oligopoly. That would be a remarkable shift, given that when then-Minister François…"
   },
   {
    "source": "govuk-dfe",
@@ -1828,6 +1905,17 @@
    "summary": "L’intégration de l'IA dans les pratiques universitaires soulève des questions qui appellent une réflexion collective. C’est dans cette optique que l’Université Laval a lancé le Forum sur l’intelligence artificielle, auquel l’Obvia a activement contribué."
   },
   {
+   "source": "geist",
+   "source_name": "Michael Geist (law & tech policy)",
+   "category": "policy",
+   "region": "Canada",
+   "type": "blog",
+   "title": "Three Fixes for Lawful Access: Making the Case for Amending Bill C-22 at the Senate National Security Committee",
+   "url": "https://www.michaelgeist.ca/2026/11/three-fixes-for-lawful-access-making-the-case-for-amending-bill-c-22-at-the-senate-national-security-committee/?utm_source=rss&utm_medium=rss&utm_campaign=three-fixes-for-lawful-access-making-the-case-for-amending-bill-c-22-at-the-senate-national-security-committee",
+   "date": "2026-11-19T10:00:31+00:00",
+   "summary": "Earlier this week, I appeared before the Standing Senate Committee on National Security, Defence and Veterans Affairs as part of its study of Bill C-22, the government’s lawful access bill, joining Leah West and Aaron Shull on the opening panel. I last testified on the bill in May before the House public safety commit…"
+  },
+  {
    "source": "govuk-dfe",
    "source_name": "GOV.UK – Department for Education news",
    "category": "policy",
@@ -1916,15 +2004,15 @@
    "summary": "Latest information and actions from the Department for Education about funding, assurance and resource management, for academies, local authorities and further education providers."
   },
   {
-   "source": "edcan",
-   "source_name": "EdCan Network",
-   "category": "education",
+   "source": "geist",
+   "source_name": "Michael Geist (law & tech policy)",
+   "category": "policy",
    "region": "Canada",
    "type": "blog",
-   "title": "Resonant Teaching in the Age of AI | EdCan Network",
-   "url": "https://www.edcan.ca/articles/resonant-teaching-in-the-age-of-ai/",
-   "date": "2026-11-17T22:43:49+00:00",
-   "summary": "We need to think more about the value of what we are doing than the velocity of getting it done Everybody’s talking about AI. Wherever I have been in the […]"
+   "title": "Jewish Students Are Telling the Same Story Everywhere But Only Canada Refuses To Listen",
+   "url": "https://www.michaelgeist.ca/2026/11/jewish-students-are-telling-the-same-story-everywhere-but-only-canada-refuses-to-listen/?utm_source=rss&utm_medium=rss&utm_campaign=jewish-students-are-telling-the-same-story-everywhere-but-only-canada-refuses-to-listen",
+   "date": "2026-11-18T13:00:21+00:00",
+   "summary": "The stories shock as much for their frequency as their cruelty. A Jewish secondary school student reports that a classmate said he wanted to build a gas chamber and chain up Jews. Another describes classmates and teaching assistants making Holocaust jokes. Yet another was told “welcome to your gas chamber” by someone …"
   },
   {
    "source": "govuk-dfe",
@@ -2009,10 +2097,10 @@
    "category": "policy",
    "region": "Canada",
    "type": "blog",
-   "title": "What Happened to Competition? Why Sovereignty Is the Wrong Answer to Quebecor’s Bid for Telus - Michael Geist",
-   "url": "https://www.michaelgeist.ca/2026/11/what-happened-to-competition-why-sovereignty-is-the-wrong-answer-to-quebecors-bid-for-telus/",
+   "title": "What Happened to Competition? Why Sovereignty Is the Wrong Answer to Quebecor’s Bid for Telus",
+   "url": "https://www.michaelgeist.ca/2026/11/what-happened-to-competition-why-sovereignty-is-the-wrong-answer-to-quebecors-bid-for-telus/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-competition-why-sovereignty-is-the-wrong-answer-to-quebecors-bid-for-telus",
    "date": "2026-11-17T05:05:40+00:00",
-   "summary": "Rogers v. Rogers, the exceptional one-person play, recently ran in Ottawa, giving attendees a chance to relive the battle over control of Rogers and competition law’s role in Canada. Prioritizing wireless competition seemed like an obvious policy position at the time, but it appears to have been short-lived. This week…"
+   "summary": "Rogers v. Rogers , the exceptional one-person play, recently ran in Ottawa, giving attendees a chance to relive the battle over control of Rogers and competition law’s role in Canada. Prioritizing wireless competition seemed like an obvious policy position at the time, but it appears to have been short-lived. This wee…"
   },
   {
    "source": "edcan",
@@ -2068,6 +2156,17 @@
    "url": "https://fsc-ccf.ca/engage/mobilizing-canadas-workforce/",
    "date": "2026-11-16T14:55:35+00:00",
    "summary": ""
+  },
+  {
+   "source": "geist",
+   "source_name": "Michael Geist (law & tech policy)",
+   "category": "policy",
+   "region": "Canada",
+   "type": "blog",
+   "title": "The Law Bytes Podcast, Episode 283: Sabine Witting on Why the French Constitutional Council Struck Down France’s Under-15 Social Media Ban",
+   "url": "https://www.michaelgeist.ca/2026/11/the-law-bytes-podcast-episode-283-sabine-witting-on-why-the-french-constitutional-court-struck-down-frances-under-15-social-media-ban/?utm_source=rss&utm_medium=rss&utm_campaign=the-law-bytes-podcast-episode-283-sabine-witting-on-why-the-french-constitutional-court-struck-down-frances-under-15-social-media-ban",
+   "date": "2026-11-16T12:20:51+00:00",
+   "summary": "Bill C-34 heads to committee in the coming weeks, with the under-16 social media ban likely to be the headline issue. Canada is not alone in exploring this sort of legislative measure. France passed an under-15 age ban, but the French Constitutional Court struck it down weeks before it was set to take effect. That dec…"
   },
   {
    "source": "aihub",
@@ -2189,17 +2288,6 @@
    "url": "https://newsriver.animikii.com/archive/indigenous-veterans-monument-goes-digital/",
    "date": "2026-11-11T19:00:00+00:00",
    "summary": "Boozhoo News River Readers, This week’s news includes digital heritage projects, investments in media, and an article on data infrastructure. The curated articles follow our feature story, and we’ve begun to highlight a few “resources and opportunities” at the bottom of the newsletter as well. If you want to share a l…"
-  },
-  {
-   "source": "govuk-dfe",
-   "source_name": "GOV.UK – Department for Education news",
-   "category": "policy",
-   "region": "UK",
-   "type": "news",
-   "title": "Josh MacAlister - National Children and Adult Services Conference",
-   "url": "https://www.gov.uk/government/speeches/josh-macalister-national-children-and-adult-services-conference",
-   "date": "2026-11-11T15:54:48+00:00",
-   "summary": "Speech delivered by Children's Minister at annual NCASC conference in Liverpool"
   },
   {
    "source": "mila",
@@ -2972,6 +3060,17 @@
    "summary": "A new research project led by SRI Faculty Affiliate Syed Ishtiaque Ahmed is trying to fill that gap between how the world's leading AI models understand distress and how people actually experience it."
   },
   {
+   "source": "lcfi",
+   "source_name": "Leverhulme Centre for the Future of Intelligence (Cambridge)",
+   "category": "institute",
+   "region": "UK",
+   "type": "blog",
+   "title": "Report on AI in memorialisation - LCFI",
+   "url": "https://www.lcfi.ac.uk/news-events/news/report-on-ai-in-memorialisation",
+   "date": "2026-10-16T12:33:52+00:00",
+   "summary": "Recent advances in generative artificial intelligence (AI) have enabled new forms of memorialisation, testimony preservation and digital representation of the dead. While AI offers opportunities to improve access to testimony, strengthen archival work and support memorialisation efforts, it also introduces significant…"
+  },
+  {
    "source": "cas",
    "source_name": "Computing at School",
    "category": "education",
@@ -3280,17 +3379,6 @@
    "summary": "CIFAR is pleased to announce seven Canada CIFAR AI Chairs — six new and one renewed — who will join the 149 Chairs appointed at […] The post Canada’s AI network strengthens with new and renewed Canada CIFAR AI Chairs appeared first on CIFAR ."
   },
   {
-   "source": "edcan",
-   "source_name": "EdCan Network",
-   "category": "education",
-   "region": "Canada",
-   "type": "blog",
-   "title": "New Partnership With Western University | EdCan Network",
-   "url": "https://www.edcan.ca/articles/new-partnership-with-western-university/",
-   "date": "2026-10-05T22:54:54+00:00",
-   "summary": "How can education systems make sound decisions today when the social, technological and economic conditions young people will encounter tomorrow are increasingly difficult to anticipate? A new Western University-led research […]"
-  },
-  {
    "source": "ctf",
    "source_name": "Canadian Teachers' Federation",
    "category": "education",
@@ -3432,50 +3520,6 @@
    "url": "https://montrealethics.ai/the-ai-ethics-brief-200-who-is-this-for/",
    "date": "2026-09-29T19:05:10+00:00",
    "summary": "On MAIEI’s founding question, the fragility that can accompany AI adoption, and the people institutions need to govern it. Source"
-  },
-  {
-   "source": "maiei-brief",
-   "source_name": "The AI Ethics Brief (MAIEI newsletter)",
-   "category": "community",
-   "region": "Canada",
-   "type": "newsletter",
-   "title": "The AI Ethics Brief #200: Who Is This For?",
-   "url": "https://brief.montrealethics.ai/p/the-ai-ethics-brief-200-who-is-this",
-   "date": "2026-09-29T18:05:25+00:00",
-   "summary": "On MAIEI’s founding question, the fragility that can accompany AI adoption, and the people institutions need to govern it."
-  },
-  {
-   "source": "sri",
-   "source_name": "Schwartz Reisman Institute (U of T)",
-   "category": "institute",
-   "region": "Canada",
-   "type": "blog",
-   "title": "SRI announces new Advisory Board and inaugural Scientific Advisory Committee",
-   "url": "https://srinstitute.utoronto.ca/news/sri-announces-new-advisory-board-and-inaugural-scientific-advisory-committee",
-   "date": "2026-09-29T15:06:45+00:00",
-   "summary": "The Schwartz Reisman Institute has appointed a new Advisory Board and established a Scientific Advisory Committee, bringing together leaders in AI research, law, philosophy, public policy, and industry to advance its 2025–2028 strategic plan."
-  },
-  {
-   "source": "obvia",
-   "source_name": "OBVIA – Observatoire international sur les impacts sociétaux de l'IA",
-   "category": "community",
-   "region": "Canada",
-   "type": "blog",
-   "title": "Élections provinciales 2026 : l'Obvia décortique les engagements des partis sur l'IA et le numérique",
-   "url": "https://www.obvia.ca/actualites/elections-provinciales-2026-lobvia-decortique-les-engagements-des-partis-sur-lia-et-le-numerique",
-   "date": "2026-09-29T12:00:00+00:00",
-   "summary": "À l’aube de la campagne électorale provinciale, l’Obvia a contribué à une meilleure compréhension des propositions des partis politiques en matière d’IA et de numérique, ainsi que des enjeux qui façonneront l’avenir de la société québécoise."
-  },
-  {
-   "source": "cas",
-   "source_name": "Computing at School",
-   "category": "education",
-   "region": "UK",
-   "type": "blog",
-   "title": "Beyond coding: helping young people discover the breadth of careers in tech",
-   "url": "https://www.computingatschool.org.uk/forum-news-blogs/2026/september/beyond-coding-helping-young-people-discover-the-breadth-of-careers-in-tech/",
-   "date": "2026-09-29T00:00:00+00:00",
-   "summary": "BBC Bitesize challenges stereotypes about careers in tech. We explore what its advice means for computing teachers helping young people discover the breadth of digital careers."
   },
   {
    "source": "ajl",

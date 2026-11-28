@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T19:29:46+00:00",
+ "generated": "2026-11-28T18:16:50+00:00",
  "sources": {
   "mila": {
    "status": "ok",
@@ -31,7 +31,7 @@
    "status": "ok",
    "method": "feed",
    "feed": "https://srinstitute.utoronto.ca/news?format=rss",
-   "count": 8
+   "count": 7
   },
   "maiei": {
    "status": "ok",
@@ -43,13 +43,13 @@
    "status": "ok",
    "method": "feed",
    "feed": "https://brief.montrealethics.ai/feed",
-   "count": 5
+   "count": 4
   },
   "obvia": {
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.obvia.ca/actualites",
-   "count": 10,
+   "count": 9,
    "undated": 0
   },
   "actua": {
@@ -89,7 +89,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.edcan.ca/",
-   "count": 6,
+   "count": 4,
    "undated": 0
   },
   "dayofai-ca": {
@@ -232,7 +232,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.lcfi.ac.uk/",
-   "count": 2,
+   "count": 3,
    "undated": 0
   },
   "efi": {
@@ -258,7 +258,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.computingatschool.org.uk/forum-news-blogs",
-   "count": 7,
+   "count": 6,
    "undated": 0
   },
   "govuk-dfe": {
@@ -319,10 +319,9 @@
   },
   "geist": {
    "status": "ok",
-   "method": "scraped",
-   "feed": "https://www.michaelgeist.ca/",
-   "count": 1,
-   "undated": 0
+   "method": "feed",
+   "feed": "https://www.michaelgeist.ca/feed/",
+   "count": 10
   },
   "betakit": {
    "status": "ok",
