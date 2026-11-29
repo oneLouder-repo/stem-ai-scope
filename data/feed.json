@@ -1,6 +1,138 @@
 {
- "generated": "2026-11-28T18:16:50+00:00",
+ "generated": "2026-11-29T18:43:29+00:00",
  "items": [
+  {
+   "source": "techpolicy",
+   "source_name": "Tech Policy Press",
+   "category": "policy",
+   "region": "International",
+   "type": "news",
+   "title": "Katie Harbath on the 'Collision' of Tech and Democracy",
+   "url": "https://techpolicy.press/katie-harbath-on-the-collision-of-tech-and-democracy",
+   "date": "2026-11-29T14:00:00+00:00",
+   "summary": "Katie Harbath is an influential individual in the trust and safety industry. Now a consultant running her own firm , she spent years at Facebook during a tumultuous period. She recently published a book — Disrupting Politics: A Front Row Seat to the Collision of Technology & Democracy — that is both an account of her …"
+  },
+  {
+   "source": "govuk-dfe",
+   "source_name": "GOV.UK – Department for Education news",
+   "category": "policy",
+   "region": "UK",
+   "type": "news",
+   "title": "Major National Curriculum overhaul to “equip young people for their fast-changing future, not some bygone past” with the knowledge, skills, know-how and application they need to succeed in the modern…",
+   "url": "https://www.gov.uk/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap",
+   "date": "2026-11-29T08:52:41+00:00",
+   "summary": "Modernised curriculum to help young people navigate a fast-changing, technological world, with digital, media and financial literacy embedded throughout and new, compulsory citizenship from primary school."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Ontario - Ontario was warned about career college with skyrocketing OSAP growth, letter shows",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1230896/ontario-was-warned-about-career-college-with-skyrocketing-osap-growth-letter-shows.html",
+   "date": "2026-11-29T00:00:00+00:00",
+   "summary": "Ontario - Ontario was warned about career college with skyrocketing OSAP growth, letter shows"
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Guelph - U of G Researchers Bring Diverse Perspectives to Parliament Hill",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1230725/u-of-g-researchers-bring-diverse-perspectives-to-parliament-hill.html",
+   "date": "2026-11-29T00:00:00+00:00",
+   "summary": "Three University of Guelph researchers are joining scientists from across Canada in Ottawa this week for Science Meets Parliament, an initiative that connects researchers with federal decision-makers . . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Manitoba - ‘Underrepresented and undervalued",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1230728/-underrepresented-and-undervalued-researchers-learners-aim-to-advance-equity-through-action.html",
+   "date": "2026-11-29T00:00:00+00:00",
+   "summary": "Not much is known about human milk. And wine gets substantially more funding."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Waterloo - Reimagining hockey in Canada through equity and belonging",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1230730/reimagining-hockey-in-canada-through-equity-and-belonging.html",
+   "date": "2026-11-29T00:00:00+00:00",
+   "summary": "As the fourth season of the Professional Women's Hockey League (PWHL) gets underway, featuring four new teams, there is a lot to celebrate when it comes to momentum of women's profession. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of New Brunswick - New Indigenous-led research highlights need, opportunity for more collaborative, culturally aware supports for survivors of gender-based violence",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1230732/new-indigenous-led-research-highlights-need-opportunity-for-more-collaborative-culturally-aware-supports-for-survivors-of-gender-based-violence.html",
+   "date": "2026-11-29T00:00:00+00:00",
+   "summary": "Indigenous women, Two-Spirit, and other gender-diverse individuals are at a significantly higher risk of experiencing gender-based violence. New Indigenous-led research carried out by Restigouche Fami. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Windsor - Scientists uncover hidden form of magnetism",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1231019/scientists-uncover-hidden-form-of-magnetism.html",
+   "date": "2026-11-29T00:00:00+00:00",
+   "summary": "A material studied by scientists for decades has revealed a surprising secret: it exhibits an unusual form of magnetism that challenges conventional understanding of how magnetic materials behave.. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Aurora College - Students welcome plan to revive Aurora College social work program — but say it should be in Fort Smith",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1230898/students-welcome-plan-to-revive-aurora-college-social-work-program-but-say-it-should-be-in-fort-smith.html",
+   "date": "2026-11-29T00:00:00+00:00",
+   "summary": "Aurora College - Students welcome plan to revive Aurora College social work program — but say it should be in Fort Smith"
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "John Abbott College Foundation - John Abbott College Foundation raises more than $35,000 in Annual Online Auction",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1231074/john-abbott-college-foundation-raises-more-than-35-000-in-annual-online-auction.html",
+   "date": "2026-11-29T00:00:00+00:00",
+   "summary": "The John Abbott College Foundation is proud to announce that its seventh annual online auction raised $35,324 in support of John Abbott College students."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "St. Clair College - Business students raise nearly $7K through Chics 4 A Cure fundraiser",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1231028/business-students-raise-nearly-7k-through-chics-4-a-cure-fundraiser.html",
+   "date": "2026-11-29T00:00:00+00:00",
+   "summary": "Students in the Business - Marketing program are celebrating a big donation to the Windsor Cancer Centre Foundation.As a class project for their Program and Event class, students had an opportun. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Durham College - Durham College connects with community partners to create a new opportunities for Black youth",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1230736/durham-college-connects-with-community-partners-to-create-a-new-opportunities-for-black-youth.html",
+   "date": "2026-11-29T00:00:00+00:00",
+   "summary": "Through creative learning, mentorship, and hands-on experiences, a new community partnership is helping Black youth in Durham Region explore their interests, build confidence, and discover new possibi. . ."
+  },
   {
    "source": "nunatsiaq",
    "source_name": "Nunatsiaq News",
@@ -143,116 +275,6 @@
    "url": "https://afrotech.com/hunting-wives-cast-on-how-angel-reese-got-on-show",
    "date": "2026-11-28T00:06:50+00:00",
    "summary": "Angel Reese keeps adding to her résumé off the court, and her latest move started with a tweet."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Ontario - Ontario was warned about career college with skyrocketing OSAP growth, letter shows",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1230896/ontario-was-warned-about-career-college-with-skyrocketing-osap-growth-letter-shows.html",
-   "date": "2026-11-28T00:00:00+00:00",
-   "summary": "Ontario - Ontario was warned about career college with skyrocketing OSAP growth, letter shows"
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Guelph - U of G Researchers Bring Diverse Perspectives to Parliament Hill",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1230725/u-of-g-researchers-bring-diverse-perspectives-to-parliament-hill.html",
-   "date": "2026-11-28T00:00:00+00:00",
-   "summary": "Three University of Guelph researchers are joining scientists from across Canada in Ottawa this week for Science Meets Parliament, an initiative that connects researchers with federal decision-makers . . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Manitoba - ‘Underrepresented and undervalued",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1230728/-underrepresented-and-undervalued-researchers-learners-aim-to-advance-equity-through-action.html",
-   "date": "2026-11-28T00:00:00+00:00",
-   "summary": "Not much is known about human milk. And wine gets substantially more funding."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Waterloo - Reimagining hockey in Canada through equity and belonging",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1230730/reimagining-hockey-in-canada-through-equity-and-belonging.html",
-   "date": "2026-11-28T00:00:00+00:00",
-   "summary": "As the fourth season of the Professional Women's Hockey League (PWHL) gets underway, featuring four new teams, there is a lot to celebrate when it comes to momentum of women's profession. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of New Brunswick - New Indigenous-led research highlights need, opportunity for more collaborative, culturally aware supports for survivors of gender-based violence",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1230732/new-indigenous-led-research-highlights-need-opportunity-for-more-collaborative-culturally-aware-supports-for-survivors-of-gender-based-violence.html",
-   "date": "2026-11-28T00:00:00+00:00",
-   "summary": "Indigenous women, Two-Spirit, and other gender-diverse individuals are at a significantly higher risk of experiencing gender-based violence. New Indigenous-led research carried out by Restigouche Fami. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Windsor - Scientists uncover hidden form of magnetism",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1231019/scientists-uncover-hidden-form-of-magnetism.html",
-   "date": "2026-11-28T00:00:00+00:00",
-   "summary": "A material studied by scientists for decades has revealed a surprising secret: it exhibits an unusual form of magnetism that challenges conventional understanding of how magnetic materials behave.. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Aurora College - Students welcome plan to revive Aurora College social work program — but say it should be in Fort Smith",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1230898/students-welcome-plan-to-revive-aurora-college-social-work-program-but-say-it-should-be-in-fort-smith.html",
-   "date": "2026-11-28T00:00:00+00:00",
-   "summary": "Aurora College - Students welcome plan to revive Aurora College social work program — but say it should be in Fort Smith"
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "John Abbott College Foundation - John Abbott College Foundation raises more than $35,000 in Annual Online Auction",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1231074/john-abbott-college-foundation-raises-more-than-35-000-in-annual-online-auction.html",
-   "date": "2026-11-28T00:00:00+00:00",
-   "summary": "The John Abbott College Foundation is proud to announce that its seventh annual online auction raised $35,324 in support of John Abbott College students."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "St. Clair College - Business students raise nearly $7K through Chics 4 A Cure fundraiser",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1231028/business-students-raise-nearly-7k-through-chics-4-a-cure-fundraiser.html",
-   "date": "2026-11-28T00:00:00+00:00",
-   "summary": "Students in the Business - Marketing program are celebrating a big donation to the Windsor Cancer Centre Foundation.As a class project for their Program and Event class, students had an opportun. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Durham College - Durham College connects with community partners to create a new opportunities for Black youth",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1230736/durham-college-connects-with-community-partners-to-create-a-new-opportunities-for-black-youth.html",
-   "date": "2026-11-28T00:00:00+00:00",
-   "summary": "Through creative learning, mentorship, and hands-on experiences, a new community partnership is helping Black youth in Durham Region explore their interests, build confidence, and discover new possibi. . ."
   },
   {
    "source": "aptn",
@@ -2015,6 +2037,17 @@
    "summary": "The stories shock as much for their frequency as their cruelty. A Jewish secondary school student reports that a classmate said he wanted to build a gas chamber and chain up Jews. Another describes classmates and teaching assistants making Holocaust jokes. Yet another was told “welcome to your gas chamber” by someone …"
   },
   {
+   "source": "edcan",
+   "source_name": "EdCan Network",
+   "category": "education",
+   "region": "Canada",
+   "type": "blog",
+   "title": "Resonant Teaching in the Age of AI | EdCan Network",
+   "url": "https://www.edcan.ca/articles/resonant-teaching-in-the-age-of-ai/",
+   "date": "2026-11-17T22:43:49+00:00",
+   "summary": "We need to think more about the value of what we are doing than the velocity of getting it done Everybody’s talking about AI. Wherever I have been in the […]"
+  },
+  {
    "source": "govuk-dfe",
    "source_name": "GOV.UK – Department for Education news",
    "category": "policy",
@@ -2202,17 +2235,6 @@
    "summary": "Dynamic neural networks that grow and shrink at runtime are difficult to build with current ML frameworks, requiring orders of magnitude more memory than occupied by live weights. The authors propose Plastax, a jax-compatible library for building neural networks that grow, shrink and change at the individual connectio…"
   },
   {
-   "source": "govuk-dfe",
-   "source_name": "GOV.UK – Department for Education news",
-   "category": "policy",
-   "region": "UK",
-   "type": "news",
-   "title": "New online tool to help parents choose the right school",
-   "url": "https://www.gov.uk/government/news/new-online-tool-to-help-parents-choose-the-right-school",
-   "date": "2026-11-13T10:19:00+00:00",
-   "summary": "As primary school applications open, new digital tool brings information including attendance, attainment and wider offers like breakfast clubs into one place."
-  },
-  {
    "source": "aihub",
    "source_name": "AIhub",
    "category": "institute",
@@ -2343,17 +2365,6 @@
    "url": "https://aihub.org/2026/11/10/ai100-longitudinal-study-examines-how-ai-has-entered-the-mainstream/",
    "date": "2026-11-10T14:08:25+00:00",
    "summary": "Image by Michi Turner, and taken from the cover of the report. The One Hundred Year Study on Artificial Intelligence (AI100) is a longitudinal study that assesses AI’s development and societal impact. Reports are released once every five years, with the 2026 edition being the third in the series. The title of this yea…"
-  },
-  {
-   "source": "lcfi",
-   "source_name": "Leverhulme Centre for the Future of Intelligence (Cambridge)",
-   "category": "institute",
-   "region": "UK",
-   "type": "blog",
-   "title": "Drone Harms and Investigative Aesthetics - LCFI",
-   "url": "https://www.lcfi.ac.uk/news-events/event/drone-harms-and-investigative-aesthetics",
-   "date": "2026-11-10T14:05:57+00:00",
-   "summary": "Centre for Drones and Culture hybrid seminar, 2 December 2026 How can we make visible the human consequences of increasingly automated and remote forms of warfare? Bringing together investigative journalism, open-source intelligence, and visual storytelling, this event explores how emerging weapons technologies and AI…"
   },
   {
    "source": "aihub",
@@ -3060,17 +3071,6 @@
    "summary": "A new research project led by SRI Faculty Affiliate Syed Ishtiaque Ahmed is trying to fill that gap between how the world's leading AI models understand distress and how people actually experience it."
   },
   {
-   "source": "lcfi",
-   "source_name": "Leverhulme Centre for the Future of Intelligence (Cambridge)",
-   "category": "institute",
-   "region": "UK",
-   "type": "blog",
-   "title": "Report on AI in memorialisation - LCFI",
-   "url": "https://www.lcfi.ac.uk/news-events/news/report-on-ai-in-memorialisation",
-   "date": "2026-10-16T12:33:52+00:00",
-   "summary": "Recent advances in generative artificial intelligence (AI) have enabled new forms of memorialisation, testimony preservation and digital representation of the dead. While AI offers opportunities to improve access to testimony, strengthen archival work and support memorialisation efforts, it also introduces significant…"
-  },
-  {
    "source": "cas",
    "source_name": "Computing at School",
    "category": "education",
@@ -3379,6 +3379,17 @@
    "summary": "CIFAR is pleased to announce seven Canada CIFAR AI Chairs — six new and one renewed — who will join the 149 Chairs appointed at […] The post Canada’s AI network strengthens with new and renewed Canada CIFAR AI Chairs appeared first on CIFAR ."
   },
   {
+   "source": "edcan",
+   "source_name": "EdCan Network",
+   "category": "education",
+   "region": "Canada",
+   "type": "blog",
+   "title": "New Partnership With Western University | EdCan Network",
+   "url": "https://www.edcan.ca/articles/new-partnership-with-western-university/",
+   "date": "2026-10-05T22:54:54+00:00",
+   "summary": "How can education systems make sound decisions today when the social, technological and economic conditions young people will encounter tomorrow are increasingly difficult to anticipate? A new Western University-led research […]"
+  },
+  {
    "source": "ctf",
    "source_name": "Canadian Teachers' Federation",
    "category": "education",
@@ -3410,17 +3421,6 @@
    "url": "https://techpolicy.press/pennsylvania-is-a-swing-state-case-study-for-data-center-politics",
    "date": "2026-10-04T13:00:00+00:00",
    "summary": "Pennsylvania offers a particular case study in which to consider the political battle over data centers that is playing out across the United States and beyond. A new report from Data & Society, \"The AI Factory: Data Centers, Power, and Resistance in Late Industrial Pennsylvania,\" draws on a year and a half of fieldwo…"
-  },
-  {
-   "source": "techpolicy",
-   "source_name": "Tech Policy Press",
-   "category": "policy",
-   "region": "International",
-   "type": "news",
-   "title": "Why Social Media Platforms Should Adopt a 'Militant Democracy' Framework",
-   "url": "https://techpolicy.press/why-social-media-platforms-should-adopt-a-militant-democracy-framework",
-   "date": "2026-10-04T12:45:00+00:00",
-   "summary": "What should social media platforms do when the state itself becomes a threat to democracy? In a new paper published in the journal Information, Communication & Society, Daniel Kreiss and Lorcan Neill , both at the Hussman School of Journalism and Media and the Center for Information, Technology, and Public Life at the…"
   },
   {
    "source": "yt-vector",
@@ -3498,28 +3498,6 @@
    "url": "https://newsriver.animikii.com/archive/truth-depends-on-records/",
    "date": "2026-09-30T19:00:00+00:00",
    "summary": "Boozhoo News River Readers, September 30 is the National Day for Truth and Reconciliation and Orange Shirt Day in what is now called Canada. Phyllis Webstad was six years old when her orange shirt was taken from her at St. Joseph Mission Residential School. Every Child Matters began with her story, and with thousands …"
-  },
-  {
-   "source": "oecd-ai",
-   "source_name": "OECD.AI Policy Observatory blog",
-   "category": "policy",
-   "region": "International",
-   "type": "blog",
-   "title": "Bridging frameworks: How HAIP 2.0 supports interoperability with the EU AI Act",
-   "url": "https://oecd.ai/en/wonk/bridging-frameworks-how-haip-2-0-supports-interoperability-with-the-eu-ai-act",
-   "date": "2026-09-30T00:00:00+00:00",
-   "summary": "This blog article explores how HAIP 2.0 and the EU instruments intersect, where they diverge, and why their complementarity matters for effective AI governance."
-  },
-  {
-   "source": "maiei",
-   "source_name": "Montreal AI Ethics Institute",
-   "category": "community",
-   "region": "Canada",
-   "type": "blog",
-   "title": "The AI Ethics Brief #200: Who Is This For?",
-   "url": "https://montrealethics.ai/the-ai-ethics-brief-200-who-is-this-for/",
-   "date": "2026-09-29T19:05:10+00:00",
-   "summary": "On MAIEI’s founding question, the fragility that can accompany AI adoption, and the people institutions need to govern it. Source"
   },
   {
    "source": "ajl",
