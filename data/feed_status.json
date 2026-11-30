@@ -1,18 +1,18 @@
 {
- "generated": "2026-11-29T18:43:29+00:00",
+ "generated": "2026-11-30T23:27:15+00:00",
  "sources": {
   "mila": {
    "status": "ok",
    "method": "scraped",
    "feed": "https://mila.quebec/en/news",
-   "count": 4,
+   "count": 5,
    "undated": 0
   },
   "amii": {
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.amii.ca/updates-insights",
-   "count": 7,
+   "count": 6,
    "undated": 0
   },
   "vector": {
@@ -49,7 +49,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.obvia.ca/actualites",
-   "count": 9,
+   "count": 8,
    "undated": 0
   },
   "actua": {
@@ -62,7 +62,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.digitalmoment.org/news",
-   "count": 2,
+   "count": 1,
    "undated": 0
   },
   "fsc": {
@@ -114,7 +114,7 @@
    "status": "ok",
    "method": "feed",
    "feed": "https://newsriver.animikii.com/rss",
-   "count": 9
+   "count": 8
   },
   "fnigc": {
    "status": "ok",
@@ -232,7 +232,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.lcfi.ac.uk/",
-   "count": 1,
+   "count": 2,
    "undated": 0
   },
   "efi": {
@@ -258,7 +258,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.computingatschool.org.uk/forum-news-blogs",
-   "count": 6,
+   "count": 5,
    "undated": 0
   },
   "govuk-dfe": {
@@ -283,7 +283,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://digital-skills-jobs.europa.eu/en/latest/news",
-   "count": 5,
+   "count": 7,
    "undated": 0
   },
   "kicampus": {
@@ -319,9 +319,10 @@
   },
   "geist": {
    "status": "ok",
-   "method": "feed",
-   "feed": "https://www.michaelgeist.ca/feed/",
-   "count": 10
+   "method": "scraped",
+   "feed": "https://www.michaelgeist.ca/",
+   "count": 1,
+   "undated": 0
   },
   "betakit": {
    "status": "ok",

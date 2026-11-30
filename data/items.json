@@ -1,6 +1,268 @@
 {
  "items": [
   {
+   "id": "2e269a10bc",
+   "url": "https://www.youtube.com/shorts/1anQTM_bTs0",
+   "title": "Study Spots at #UofT St. George: Exam Season Edition",
+   "publisher": "Schwartz Reisman Institute (YouTube)",
+   "author": "",
+   "date": "2026-11-27",
+   "summary": "Need a quiet space to review your lecture notes? How about a comfortable place to tackle assignments? Check out these study spots on U of T's St. George campus to help you crush exam season. 📚",
+   "topics": [
+    "post-secondary",
+    "research",
+    "stem-outreach"
+   ],
+   "region": "Canada",
+   "kind": "video",
+   "week": "2026-W48",
+   "via": "feed"
+  },
+  {
+   "id": "d7755932c9",
+   "url": "https://betakit.com/meet-the-teen-founders-turning-wealth-mogging-into-a-fast-growing-startup/",
+   "title": "Meet the teen founders turning wealth mogging into a fast-growing startup",
+   "publisher": "BetaKit",
+   "author": "",
+   "date": "2026-11-27",
+   "summary": "LarpGPT and its AI-powered social game has crossed a million users and closed $1 million USD. The post Meet the teen founders turning wealth mogging into a fast-growing startup first appeared on BetaKit .",
+   "topics": [
+    "funding",
+    "youth"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W48",
+   "via": "feed"
+  },
+  {
+   "id": "d393b8c9c9",
+   "url": "https://theconversation.com/ai-could-be-used-to-write-your-childs-report-is-this-a-problem-297517",
+   "title": "AI could be used to write your child’s report. Is this a problem?",
+   "publisher": "The Conversation Canada – AI",
+   "author": "",
+   "date": "2026-11-26",
+   "summary": "Currently, there is no consistent national guidance for AI use in school reports.",
+   "topics": [
+    "education-k12",
+    "research"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W48",
+   "via": "feed"
+  },
+  {
+   "id": "a3894a1164",
+   "url": "https://theconversation.com/using-ai-to-hunt-for-black-friday-bargains-that-great-deal-might-not-exist-297299",
+   "title": "Using AI to hunt for Black Friday bargains? That ‘great deal’ might not exist",
+   "publisher": "The Conversation Canada – AI",
+   "author": "",
+   "date": "2026-11-26",
+   "summary": "AI might be able to save you time researching Black Friday deals. But it can also hallucinate the answers.",
+   "topics": [
+    "black-communities",
+    "research"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W48",
+   "via": "feed"
+  },
+  {
+   "id": "2ed7f86f8b",
+   "url": "https://betakit.com/closing-canadas-ai-adoption-gap-starts-with-talent-and-ai-literacy/",
+   "title": "Closing Canada’s AI adoption gap starts with talent and AI literacy",
+   "publisher": "BetaKit",
+   "author": "",
+   "date": "2026-11-26",
+   "summary": "TECHNATION’s Kevin d’Entremont on how Canadian businesses can build the talent to put AI to work. The post Closing Canada’s AI adoption gap starts with talent and AI literacy first appeared on BetaKit .",
+   "topics": [
+    "literacy"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W48",
+   "via": "feed"
+  },
+  {
+   "id": "c35dc55791",
+   "url": "https://srinstitute.utoronto.ca/news/the-role-of-ai-in-science",
+   "title": "The role of AI in science: Rethinking evidence, discovery, and human judgment",
+   "publisher": "Schwartz Reisman Institute (U of T)",
+   "author": "",
+   "date": "2026-11-25",
+   "summary": "Seated from left to right: Panelists Kathleen A. Creel , Sina Fazelpour , Alán Aspuru-Guzik , Karina Vold and Rosa Cao discussed the role of AI in scientific discovery at  the fourth annual Technophilosophy September Soiree. Learning from machines: Rethinking AI’s role in scientific discovery What role—if any—will art…",
+   "topics": [
+    "indigenous",
+    "creative",
+    "research"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W48",
+   "via": "feed"
+  },
+  {
+   "id": "d1e8951397",
+   "url": "https://theconversation.com/is-ai-assisted-thinking-devaluing-business-degrees-297066",
+   "title": "Is AI-assisted thinking devaluing business degrees?",
+   "publisher": "The Conversation Canada – AI",
+   "author": "",
+   "date": "2026-11-25",
+   "summary": "Rethinking teaching around what students can reason through, decide and defend for themselves is an avenue for business schools to explore now that AI is making plausible answers easier to produce.",
+   "topics": [
+    "education-k12"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W48",
+   "via": "feed"
+  },
+  {
+   "id": "ea51681f42",
+   "url": "https://theconversation.com/voting-rights-for-ai-the-research-behind-an-unsettling-idea-295036",
+   "title": "Voting rights for AI? The research behind an unsettling idea",
+   "publisher": "The Conversation Canada – AI",
+   "author": "",
+   "date": "2026-11-25",
+   "summary": "If AI ever became conscious, it would acquire moral rights – with huge implications for democracy.",
+   "topics": [
+    "ethics",
+    "research"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W48",
+   "via": "feed"
+  },
+  {
+   "id": "18112f2c9a",
+   "url": "https://www.raspberrypi.org/blog/who-is-weird-thoughts-on-teaching-with-generative-ai-tools/",
+   "title": "Who is WEIRD? On teaching, generative AI tools, and cultural bias",
+   "publisher": "Raspberry Pi Foundation blog (Experience AI)",
+   "author": "",
+   "date": "2026-11-24",
+   "summary": "Teaching is one of the most creative professions, and that creativity is reflected in the many innovative ways educators use generative AI tools in education. Many of us are experimenting with AI tools to help draft lesson plans, adapt activities for different learners, create code examples, and reduce some of the rep…",
+   "topics": [
+    "teachers",
+    "ethics",
+    "creative"
+   ],
+   "region": "UK",
+   "kind": "news",
+   "week": "2026-W48",
+   "via": "feed"
+  },
+  {
+   "id": "4b11bb569f",
+   "url": "https://brief.montrealethics.ai/p/the-ai-ethics-brief-204-surveillance",
+   "title": "The AI Ethics Brief #204: Surveillance Pricing Reaches Parliament",
+   "publisher": "The AI Ethics Brief (MAIEI newsletter)",
+   "author": "",
+   "date": "2026-11-24",
+   "summary": "MAIEI testifies to ETHI on AI in algorithmic pricing, as SAIER Volume 8 chapters take up participation, military AI and labour.",
+   "topics": [
+    "policy",
+    "ethics",
+    "workforce"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W48",
+   "via": "feed"
+  },
+  {
+   "id": "5134da0f72",
+   "url": "https://montrealethics.ai/the-ai-ethics-brief-204-surveillance-pricing-reaches-parliament/",
+   "title": "The AI Ethics Brief #204: Surveillance Pricing Reaches Parliament",
+   "publisher": "Montreal AI Ethics Institute",
+   "author": "",
+   "date": "2026-11-24",
+   "summary": "Introducing the State of AI Ethics Report, Volume 8 (2026) Source",
+   "topics": [
+    "policy",
+    "ethics",
+    "research"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W48",
+   "via": "feed"
+  },
+  {
+   "id": "50b2d41806",
+   "url": "https://theconversation.com/us-schools-are-moving-away-from-ai-in-google-searches-should-australia-do-the-same-297160",
+   "title": "US schools are moving away from AI in Google searches. Should Australia do the same?",
+   "publisher": "The Conversation Canada – AI",
+   "author": "",
+   "date": "2026-11-24",
+   "summary": "Google says its search function cannot be separated from artificial intelligence tools. This raises serious questions about student learning.",
+   "topics": [
+    "education-k12"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W48",
+   "via": "feed"
+  },
+  {
+   "id": "f09390eea7",
+   "url": "https://montrealethics.ai/ai-policy-corner-artificial-intelligence-literacy-and-inclusion-act/",
+   "title": "AI Policy Corner: Artificial Intelligence Literacy and Inclusion Act",
+   "publisher": "Montreal AI Ethics Institute",
+   "author": "",
+   "date": "2026-11-23",
+   "summary": "✍️By Gitali Teckchandani Gitali is an undergraduate student in Environmental Geosciences, as well as an Undergraduate Affiliate at the Governance and Responsible AI Lab (GRAIL), Purdue University. 📌 Editor’s Note: This article is part of our AI Policy Corner series, a collaboration between the Montreal AI Ethics Insti…",
+   "topics": [
+    "policy",
+    "education-k12",
+    "post-secondary",
+    "ethics",
+    "literacy"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W48",
+   "via": "feed"
+  },
+  {
+   "id": "7658d72ae5",
+   "url": "https://www.youtube.com/watch?v=DdfUKoB2Tq0",
+   "title": "Could Phenomenal Reports Lead to Better Multi-Agent Collaboration? | Philippe Beaudoin",
+   "publisher": "Vector Institute (YouTube)",
+   "author": "",
+   "date": "2026-11-23",
+   "summary": "Watch Philippe Beaudoin explore a controversial question in artificial intelligence: should AI agents use emotion words? Discover how \"phenomenal reports\" could fundamentally improve multi-agent collaboration and human-AI interaction. Traditionally, AI agents are trained to avoid \"phenomenal verbs\"—like expressing sad…",
+   "topics": [
+    "funding",
+    "research",
+    "workforce"
+   ],
+   "region": "Canada",
+   "kind": "video",
+   "week": "2026-W48",
+   "via": "feed"
+  },
+  {
+   "id": "f8c264635b",
+   "url": "https://aihub.org/2026/11/23/state-of-ai-ethics-2026-report-released/",
+   "title": "State of AI Ethics 2026 report released",
+   "publisher": "AIhub",
+   "author": "",
+   "date": "2026-11-23",
+   "summary": "Image taken from front cover of the report. Distorted Fish School II by Lone Thomasky & Bits&Bäume / Better Images of AI / CC BY 4.0. Published yearly, the State of AI Ethics Report (SAIER) provides a snapshot of the field, with the 2026 edition containing contributions from 91 researchers, practitioners, organisers, …",
+   "topics": [
+    "education-k12",
+    "ethics",
+    "research"
+   ],
+   "region": "International",
+   "kind": "news",
+   "week": "2026-W48",
+   "via": "feed"
+  },
+  {
    "id": "4fdaa1c281",
    "url": "https://theconversation.com/who-gets-to-decide-whether-an-ai-data-centre-has-a-social-licence-to-operate-295729",
    "title": "Who gets to decide whether an AI data centre has a ‘social licence’ to operate?",
