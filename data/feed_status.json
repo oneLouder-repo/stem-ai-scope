@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T23:27:15+00:00",
+ "generated": "2026-12-02T08:02:28+00:00",
  "sources": {
   "mila": {
    "status": "ok",
@@ -12,7 +12,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.amii.ca/updates-insights",
-   "count": 6,
+   "count": 7,
    "undated": 0
   },
   "vector": {
@@ -49,7 +49,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.obvia.ca/actualites",
-   "count": 8,
+   "count": 0,
    "undated": 0
   },
   "actua": {
@@ -232,7 +232,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.lcfi.ac.uk/",
-   "count": 2,
+   "count": 3,
    "undated": 0
   },
   "efi": {
@@ -319,10 +319,9 @@
   },
   "geist": {
    "status": "ok",
-   "method": "scraped",
-   "feed": "https://www.michaelgeist.ca/",
-   "count": 1,
-   "undated": 0
+   "method": "feed",
+   "feed": "https://www.michaelgeist.ca/feed/",
+   "count": 10
   },
   "betakit": {
    "status": "ok",
@@ -337,11 +336,10 @@
    "count": 12
   },
   "enc": {
-   "status": "ok",
-   "method": "scraped",
-   "feed": "https://educationnewscanada.com/",
-   "count": 10,
-   "undated": 0
+   "status": "error",
+   "feed": null,
+   "count": 0,
+   "error": "scrape: <urlopen error timed out>"
   },
   "academica": {
    "status": "ok",
@@ -365,7 +363,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://oecd.ai/en/wonk",
-   "count": 3,
+   "count": 4,
    "undated": 0
   },
   "yt-mila": {
@@ -384,7 +382,7 @@
    "status": "ok",
    "method": "feed",
    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFCbqKIQ-8mca0zmMVziAfg",
-   "count": 6
+   "count": 5
   },
   "yt-cifar": {
    "status": "ok",
