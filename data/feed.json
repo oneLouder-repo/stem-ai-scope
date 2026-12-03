@@ -1,16 +1,27 @@
 {
- "generated": "2026-12-02T08:02:28+00:00",
+ "generated": "2026-12-03T12:40:26+00:00",
  "items": [
   {
-   "source": "academica",
-   "source_name": "Academica Top Ten",
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Recession Indicator, Art World Edition",
+   "url": "https://hyperallergic.com/recession-indicator-art-world-edition/",
+   "date": "2026-12-03T11:00:00+00:00",
+   "summary": "Why did the US stop tracking the art economy, and what do we do? Plus, dispatches from Miami Art Week, and two millennia of magic."
+  },
+  {
+   "source": "betakit",
+   "source_name": "BetaKit",
    "category": "policy",
    "region": "Canada",
    "type": "news",
-   "title": "BC suspends student loan eligibility for private online, hybrid programs",
-   "url": "https://academica.ca/top-ten/bc-suspends-student-loan-eligibility-for-private-online-hybrid-programs/",
-   "date": "2026-12-02T05:00:00+00:00",
-   "summary": "Government of British Columbia Comptroller General Nicole Wright has announced the suspension of student loans for private online and hybrid institutions, citing “serious concerns” with the programs. BC Finance Minister Peter Milobar stated that institutions have been notified of the suspension and clarified that stud…"
+   "title": "More Canadian founders are building at home. The next question is where they sell",
+   "url": "https://betakit.com/more-canadian-founders-are-building-at-home-the-next-question-is-where-they-sell/",
+   "date": "2026-12-03T11:00:00+00:00",
+   "summary": "Canadian founders are increasingly choosing home over Europe. Al Vigier argues headquarters don’t tell the full story. The post More Canadian founders are building at home. The next question is where they sell first appeared on BetaKit ."
   },
   {
    "source": "academica",
@@ -18,10 +29,10 @@
    "category": "policy",
    "region": "Canada",
    "type": "news",
-   "title": "Postsecondary institutions host events for International Day of Persons with Disabilities",
-   "url": "https://academica.ca/top-ten/postsecondary-institutions-host-events-for-international-day-of-persons-with-disabilities/",
-   "date": "2026-12-02T05:00:00+00:00",
-   "summary": "Postsecondary institutions across Canada are planning accessibility-focused events for the International Day of Persons with Disabilities on December 3. Saint Mary’s University is hosting an accessibility week with events such as pet therapy, sessions on creating accessible documents, and an assistive gear demo. The U…"
+   "title": "CONSUP endorses, shares alcohol policy guiding framework for universities",
+   "url": "https://academica.ca/top-ten/consup-endorses-shares-alcohol-policy-guiding-framework-for-universities/",
+   "date": "2026-12-03T05:00:00+00:00",
+   "summary": "The Council of Nova Scotia University Presidents has officially endorsed and shared the Nova Scotia Post-Secondary Alcohol Policy Guiding Framework with the goal of reducing alcohol-related harm on campus. The framework is designed to help institutions review and strengthen their alcohol policies and identify prioriti…"
   },
   {
    "source": "academica",
@@ -29,10 +40,10 @@
    "category": "policy",
    "region": "Canada",
    "type": "news",
-   "title": "George Brown launches Social Service Worker – Gender-Based Violence program",
-   "url": "https://academica.ca/top-ten/george-brown-launches-social-service-worker-gender-based-violence-program/",
-   "date": "2026-12-02T05:00:00+00:00",
-   "summary": "George Brown Polytechnic has launched the Social Service Worker – Gender-Based Violence diploma program, which it says is the first of its kind in Ontario. This program will combine classroom learning and field experience to prepare students to support those impacted by gender-based violence. Students will learn about…"
+   "title": "Allegations of grade-buying in ON for-profit private schools: Globe and Mail",
+   "url": "https://academica.ca/top-ten/allegations-of-grade-buying-in-on-for-profit-private-schools-globe-and-mail/",
+   "date": "2026-12-03T05:00:00+00:00",
+   "summary": "A recent Globe and Mail investigation into for-profit private secondary schools in Ontario has found a “pattern of improbable grades” among secondary students. The Globe and Mail spoke to several teachers and guidance counsellors who outlined inconsistencies in private school report cards relating to teacher names, nu…"
   },
   {
    "source": "academica",
@@ -40,10 +51,10 @@
    "category": "policy",
    "region": "Canada",
    "type": "news",
-   "title": "Reflecting on a people-focused approach to AI in higher education: Opinion",
-   "url": "https://academica.ca/top-ten/reflecting-on-a-people-focused-approach-to-ai-in-higher-education-opinion/",
-   "date": "2026-12-02T05:00:00+00:00",
-   "summary": "Georgian College President Kevin Weaver recently wrote an article discussing Georgian’s approach to AI in higher education. Weaver explains that the college uses a people-first approach where students learn critical thinking alongside AI skills. He explains that the careers students enter are evolving alongside AI, wi…"
+   "title": "NSCADU receives $1M from Joyce Family Foundation for entrance bursaries",
+   "url": "https://academica.ca/top-ten/nscadu-receives-1m-from-joyce-family-foundation-for-entrance-bursaries/",
+   "date": "2026-12-03T05:00:00+00:00",
+   "summary": "NSCAD University has received a $1 million gift from The Joyce Family Foundation to establish entrance bursaries at the institution. The renewable bursaries will be available to two first-year students each year who have overcome “significant personal or financial barriers” to pursuing their education, and will provid…"
   },
   {
    "source": "academica",
@@ -51,10 +62,10 @@
    "category": "policy",
    "region": "Canada",
    "type": "news",
-   "title": "TRU student newspaper updates format with return to traditional broadsheet",
-   "url": "https://academica.ca/top-ten/tru-student-newspaper-updates-format-with-return-to-traditional-broadsheet/",
-   "date": "2026-12-02T05:00:00+00:00",
-   "summary": "Thompson Rivers University’s student newspaper the Omega will return to being published in a traditional broadsheet format. In this format, it will be published every two weeks to ensure that it reflects current stories and events. The Omega editor in chief Adesire Ajayi-Smith explained that student journalists said t…"
+   "title": "RDP receives $1M from BGIS towards Campus Energy Living Lab",
+   "url": "https://academica.ca/top-ten/rdp-receives-1m-from-bgis-towards-campus-energy-living-lab/",
+   "date": "2026-12-03T05:00:00+00:00",
+   "summary": "Red Deer Polytechnic has received $1M from BGIS Global Integrated Solutions Canada LP for the polytechnic’s Campus Energy Living Lab. The two partners will embark on a five-year research and development initiative, where they will work together in project areas including energy optimization, digital energy storage, an…"
   },
   {
    "source": "academica",
@@ -62,10 +73,10 @@
    "category": "policy",
    "region": "Canada",
    "type": "news",
-   "title": "SLC launches Leadership in Long-Term Care Ontario College Graduate Certificate",
-   "url": "https://academica.ca/top-ten/slc-launches-leadership-in-long-term-care-ontario-college-graduate-certificate/",
-   "date": "2026-12-02T05:00:00+00:00",
-   "summary": "St Lawrence College has launched the Leadership in Long-Term Care Ontario College Graduate Certificate. Students in this program will prepare to lead in the long-term care sector by developing skills in areas such as infection prevention and control, financial oversight, and regulatory compliance. The program is offer…"
+   "title": "Holland College, CAF NCMSTEP partner on paid education, training",
+   "url": "https://academica.ca/top-ten/holland-college-caf-ncmstep-partner-on-paid-education-training/",
+   "date": "2026-12-03T05:00:00+00:00",
+   "summary": "Holland College has partnered with the Canadian Armed Forces (CAF) Non-Commissioned Member Subsidized Training and Education Plan (NCMSTEP). This partnership will enable eligible CAF applicants to access paid education and training in eligible programs aligned with military occupations. Seven programs are now approved…"
   },
   {
    "source": "academica",
@@ -73,10 +84,10 @@
    "category": "policy",
    "region": "Canada",
    "type": "news",
-   "title": "Cégep de Lanaudière announces two double DEC programs",
-   "url": "https://academica.ca/top-ten/cegep-de-lanaudiere-announces-two-double-dec-programs/",
-   "date": "2026-12-02T05:00:00+00:00",
-   "summary": "The Cégep de Lanaudière à Joliette will begin offering two new double diplôme d’études collégiales programs starting next Fall. The natural science and visual arts double DEC program will help students to develop their scientific rigor and creative expression. The second double DEC program will combine science, comput…"
+   "title": "VST launches new TFE website that will serve as a central hub",
+   "url": "https://academica.ca/top-ten/vst-launches-new-tfe-website-that-will-serve-as-a-central-hub/",
+   "date": "2026-12-03T05:00:00+00:00",
+   "summary": "Vancouver School of Theology has launched its new Theological Field Education (TFE) website. This website will serve as a central hub where TFE students, supervisors, and learning communities can communicate and find information and resources. It is part of the school’s goal of strengthening and renewing its TFE progr…"
   },
   {
    "source": "academica",
@@ -84,10 +95,10 @@
    "category": "policy",
    "region": "Canada",
    "type": "news",
-   "title": "MtA to release new spirit song: “Go Mounties!”",
-   "url": "https://academica.ca/top-ten/mta-to-release-new-spirit-song-go-mounties/",
-   "date": "2026-12-02T05:00:00+00:00",
-   "summary": "Mount Allison Music faculty members James Kalyn and Jennie Del Motte are preparing for the first live performance of their new spirit song: “Go Mounties!” Written as an athletics spirit march, the song’s lyrics describe the experience of being at the university. “I just started hearing the tune in my head ‘Go Mounties…"
+   "title": "MacEwan, Francis Winspear Centre for Music strengthen relationship through MOU",
+   "url": "https://academica.ca/top-ten/macewan-francis-winspear-centre-for-music-strengthen-relationship-through-mou/",
+   "date": "2026-12-03T05:00:00+00:00",
+   "summary": "MacEwan University and the Francis Winspear Centre for Music have signed a memorandum of understanding that will build on their longstanding relationship. The MOU places a focus on lifelong learning and artistic and creative development. “Students will benefit from our increased cooperation as will the Edmonton arts c…"
   },
   {
    "source": "academica",
@@ -95,10 +106,10 @@
    "category": "policy",
    "region": "Canada",
    "type": "news",
-   "title": "Concordia formalizes involvement in Project 89",
-   "url": "https://academica.ca/top-ten/concordia-formalizes-involvement-in-project-89/",
-   "date": "2026-12-02T05:00:00+00:00",
-   "summary": "Concordia University has formalized its involvement in Project 89. Under this initiative, the Government of Vietnam’s Ministry of Education and Training is offering funding for Vietnamese students to pursue doctoral studies at international universities like Concordia. Students will receive up to $25K USD for tuition,…"
+   "title": "UVic District Energy Plant Electrification Project delayed",
+   "url": "https://academica.ca/top-ten/uvic-district-energy-plant-electrification-project-delayed/",
+   "date": "2026-12-03T05:00:00+00:00",
+   "summary": "A delay to the University of Victoria’s District Energy Plant Electrification Project has reportedly put $2M in clean energy funding at risk. At a recent UVic Board of Governors meeting, the Facilities Management team shared that the project is potentially six months behind schedule. The Times Colonist explains that t…"
   },
   {
    "source": "academica",
@@ -106,10 +117,538 @@
    "category": "policy",
    "region": "Canada",
    "type": "news",
-   "title": "UAlberta lab fire results in building closure",
-   "url": "https://academica.ca/top-ten/ualberta-lab-fire-results-in-building-closure/",
-   "date": "2026-12-02T05:00:00+00:00",
-   "summary": "A fire in the University of Alberta’s Chemical and Materials Engineering building resulted in the closure of the building on Friday. The fire broke out in an empty lab on the fourth floor of the building on November 27th and was extinguished by Edmonton Fire Rescue Services. All floors but the third, fourth, and fifth…"
+   "title": "St Clair launches Financial Futures through Food initiative",
+   "url": "https://academica.ca/top-ten/st-clair-launches-financial-futures-through-food-initiative/",
+   "date": "2026-12-03T05:00:00+00:00",
+   "summary": "St Clair College’s Community Integration through Cooperative Education (CICE) program has launched the Financial Futures through Food initiative. Through this initiative, students with intellectual and developmental disabilities will have more opportunities to gain employment skills, build their confidence, and streng…"
+  },
+  {
+   "source": "academica",
+   "source_name": "Academica Top Ten",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "UBC celebrates downtown campus anniversary with updates to campus exterior",
+   "url": "https://academica.ca/top-ten/ubc-celebrates-downtown-campus-anniversary-with-updates-to-campus-exterior/",
+   "date": "2026-12-03T05:00:00+00:00",
+   "summary": "The University of British Columbia is celebrating the 25-year anniversary of its downtown campus with plans for a new campus exterior and other changes. The university will have a relocated entrance marked with a sculptural obelisk, as well as improvements that include new signage and changes to the interior arrival a…"
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Calgary - In Memoriam: Dr. Janet Storch, Faculty of Nursing",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1232099/in-memoriam-dr-janet-storch-faculty-of-nursing.html",
+   "date": "2026-12-03T00:00:00+00:00",
+   "summary": "Arespected leader, scholar and advocate for ethical nursing practice, Dr. Janet Storch, PhD, served as dean of the University of Calgary's Faculty of Nursing from 1990 to 1995. During her distingu. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "McMaster University - McMaster Engineering graduate receives prestigious White Rose scholarship",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1231845/mcmaster-engineering-graduate-receives-prestigious-white-rose-scholarship-.html",
+   "date": "2026-12-03T00:00:00+00:00",
+   "summary": "McMaster Engineering graduate Kailin Chu has been selected as the university's first recipient of the 2026 White Rose scholarship, created to empower the next generation of women in engineerin. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Regina - U of R welcomes $8-million research chair focused on real-world, AI-powered environmental intelligence",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1232058/u-of-r-welcomes-8-million-research-chair-focused-on-real-world-ai-powered-environmental-intelligence-.html",
+   "date": "2026-12-03T00:00:00+00:00",
+   "summary": "Every day, gaps between information and action across industries cause economic and human harm. In agriculture, diseases destroy crops before they're discovered. In mining, workers face exposure t. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Kwantlen Polytechnic University - Distinguished researcher joins KPU as BC Regional Innovation Chair in Sustainable Horticulture",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1232100/distinguished-researcher-joins-kpu-as-bc-regional-innovation-chair-in-sustainable-horticulture.html",
+   "date": "2026-12-03T00:00:00+00:00",
+   "summary": "Supporting local growers and industry through sustainable horticulture will be a core focus of a new researcher joining Kwantlen Polytechnic University (KPU).Dr. Ze-Chun Yuan's research fo. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Vancouver Island University - VIU researcher mapping tumours to help improve cancer treatment",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1232125/viu-researcher-mapping-tumours-to-help-improve-cancer-treatment.html",
+   "date": "2026-12-03T00:00:00+00:00",
+   "summary": "A Vancouver Island University (VIU) researcher is building advanced imaging technology to uncover clues that could lead to better and more effective cancer treatment.Dr. Kyle Duncan uses advan. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Queen",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1232106/farming-support-improves-health-of-young-children-in-hiv-affected-kenyan-families.html",
+   "date": "2026-12-03T00:00:00+00:00",
+   "summary": "World AIDS Day is marked on Dec. 1, and an international research team led by Dr. Lisa Butler, Professor and Tier 1 Canada Research Chair in Global Health Equity at Queen's University, has fou. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Champlain College Saint-Lambert - Champlain Saint-Lambert Nursing Candidates Achieve 100% Pass Rate on Provincial Professional Examination",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1232141/champlain-saint-lambert-nursing-candidates-achieve-100-pass-rate-on-provincial-professional-examination.html",
+   "date": "2026-12-03T00:00:00+00:00",
+   "summary": "Champlain College Saint-Lambert is proud to announce that all 29 of its Nursing candidates successfully passed the September 29, 2026, professional examination administered by the Ordre des infirmièr. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Canadore College - Canadore College Alum Mair Greenfield Receives Prestigious Premier",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1231828/canadore-college-alum-mair-greenfield-receives-prestigious-premier-s-award.html",
+   "date": "2026-12-03T00:00:00+00:00",
+   "summary": "Canadore College is proud to congratulate alum Mair Greenfield, who received a prestigious 2026 Premier's Award at a gala celebration in Toronto on November 30. The award recognizes her outstandin. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Georgian College - Georgian College graduate Theresa Morrison honoured with 2026 Premier",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1231737/georgian-college-graduate-theresa-morrison-honoured-with-2026-premier-s-award.html",
+   "date": "2026-12-03T00:00:00+00:00",
+   "summary": "Georgian College graduate Theresa Morrison has been honoured with a 2026 Premier's Award in recognition of her leadership, community contributions and work as founder and executive director of Bri. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Conestoga College - Conestoga graduate receives 2026 Premier",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1231872/conestoga-graduate-receives-2026-premier-s-award-and-award-of-excellence.html",
+   "date": "2026-12-03T00:00:00+00:00",
+   "summary": "Dianne McLeod, a two-time Conestoga graduate and chief executive officer of the Cambridge Food Bank, has been honoured with a 2026 Premier's Award for her leadership in advancing food security, co. . ."
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "‘We have to mobilize’: Grassroots movement calls for more action on tackling addictions crisis in Yukon",
+   "url": "https://www.aptnnews.ca/national-news/we-have-to-mobilize-grassroots-movement-calls-for-more-action-on-tackling-addictions-crisis-in-yukon/",
+   "date": "2026-12-02T23:59:37+00:00",
+   "summary": "Concerns over overdose deaths prompt community gathering The post ‘We have to mobilize’: Grassroots movement calls for more action on tackling addictions crisis in Yukon appeared first on APTN News ."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Rankin Inlet endures another outage as power plant repairs continue",
+   "url": "https://nunatsiaq.com/stories/article/rankin-inlet-endures-another-outage-as-power-plant-repairs-continue/",
+   "date": "2026-12-02T23:02:48+00:00",
+   "summary": "Rankin Inlet is partially without electricity again Wednesday. The outage comes just two days after power was restored, following a four-day outage. In a Wednesday afternoon Facebook post, Qulliq Energy Corp."
+  },
+  {
+   "source": "conversation-ca-ai",
+   "source_name": "The Conversation Canada – AI",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "A large new data centre in the heart of the Amazon rainforest speaks to ongoing extractivist pressure on Brazil",
+   "url": "https://theconversation.com/a-large-new-data-centre-in-the-heart-of-the-amazon-rainforest-speaks-to-ongoing-extractivist-pressure-on-brazil-297719",
+   "date": "2026-12-02T22:58:19+00:00",
+   "summary": "The new data centre will use as much energy as a small city and use 600 million litres of water per year – without providing any scientific or technological benefits to Brazil"
+  },
+  {
+   "source": "govuk-dfe",
+   "source_name": "GOV.UK – Department for Education news",
+   "category": "policy",
+   "region": "UK",
+   "type": "news",
+   "title": "New CCTV pilot and guidance to keep children safe in nurseries",
+   "url": "https://www.gov.uk/government/news/new-cctv-pilot-and-guidance-to-keep-children-safe-in-nurseries",
+   "date": "2026-12-02T22:30:02+00:00",
+   "summary": "New guidance tells nursery staff to keep personal phones away from children and never upload identifiable photos of children to AI tools."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Iqaluit residents face gun, drug charges",
+   "url": "https://nunatsiaq.com/stories/article/iqaluit-residents-face-gun-drug-charges/",
+   "date": "2026-12-02T22:03:20+00:00",
+   "summary": "Police have charged an Iqaluit man and woman with drug and firearm offences, following an investigation into reports of gunshots in the Joamie Court neighbourhood shortly after midnight on Nov. 5."
+  },
+  {
+   "source": "betakit",
+   "source_name": "BetaKit",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Cyber(attack) Monday",
+   "url": "https://betakit.com/cyberattack-monday/",
+   "date": "2026-12-02T22:00:00+00:00",
+   "summary": "Plus: Warren Buffett’s Canadian successor. The post Cyber(attack) Monday first appeared on BetaKit ."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "On World AIDS Day, Jenny Holzer Remembered the Artists We’ve Lost",
+   "url": "https://hyperallergic.com/on-world-aids-day-jenny-holzer-remembered-the-artists-weve-lost/",
+   "date": "2026-12-02T21:58:35+00:00",
+   "summary": "The conceptual artist was among the first artists to put her work on the screens in Times Square. Four decades later, she's back with a new installation."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Why Did the US Stop Tracking Its Trillion-Dollar Creative Economy?",
+   "url": "https://hyperallergic.com/why-did-the-us-stop-tracking-its-trillion-dollar-creative-economy/",
+   "date": "2026-12-02T21:43:38+00:00",
+   "summary": "The federal government scrapped a major source of economic data on the arts, leaving creative workers without a crucial tool to protect their interests and build political power."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Artists Run Miami — And Not Just During Art Week",
+   "url": "https://hyperallergic.com/artists-run-miami-and-not-just-during-art-week/",
+   "date": "2026-12-02T21:27:31+00:00",
+   "summary": "Desur’s first exhibition chronicles the DIY spaces and artist-run projects that sustain the city’s robust and supportive ecosystem year-round."
+  },
+  {
+   "source": "afrotech",
+   "source_name": "AfroTech",
+   "category": "black",
+   "region": "International",
+   "type": "news",
+   "title": "Following Anthropic's IPO, Rev. Al Sharpton Calls For More Inclusion To Ensure 'Qualified Minority-Owned Investment Banks Have Meaningful Opportunities' - AfroTech",
+   "url": "https://afrotech.com/following-anthropics-ipo-al-sharpton-calls-for-more-inclusion",
+   "date": "2026-12-02T21:05:43+00:00",
+   "summary": "Following Anthropic's IPO, Rev. Al Sharpton calls for more inclusion with participation from \"qualified minority-owned investment banks.\""
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "York Landing Elder stranded in northern Manitoba, feels abandoned by his community and federal government",
+   "url": "https://www.aptnnews.ca/national-news/york-landing-elder-stranded-in-northern-manitoba-feels-abandoned-by-his-community-and-federal-government/",
+   "date": "2026-12-02T20:45:13+00:00",
+   "summary": "A First Nations Elder in northern Manitoba says he’s been left stranded and homeless after... The post York Landing Elder stranded in northern Manitoba, feels abandoned by his community and federal government appeared first on APTN News ."
+  },
+  {
+   "source": "betakit",
+   "source_name": "BetaKit",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Shopify engineering leader Farhan Thawar joins Wealthsimple",
+   "url": "https://betakit.com/shopify-engineering-leader-farhan-thawar-joins-wealthsimple/",
+   "date": "2026-12-02T20:29:31+00:00",
+   "summary": "After more than 7 years at Shopify, Thawar is becoming Wealthsimple’s first CTOO. The post Shopify engineering leader Farhan Thawar joins Wealthsimple first appeared on BetaKit ."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "The 10 Best London Exhibitions of 2026",
+   "url": "https://hyperallergic.com/the-10-best-london-exhibitions-of-2026/",
+   "date": "2026-12-02T20:25:11+00:00",
+   "summary": "Hurvin Anderson’s diasporic memoryscapes, a new way into James McNeill Whistler’s musical paintings, Richard Dadd’s Victorian fairytales, and more."
+  },
+  {
+   "source": "betakit",
+   "source_name": "BetaKit",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Waabi’s autonomous trucks are now delivering cement for data centres in Texas",
+   "url": "https://betakit.com/waabis-autonomous-trucks-are-now-delivering-cement-for-data-centres-in-texas/",
+   "date": "2026-12-02T19:03:57+00:00",
+   "summary": "The Toronto-based autonomous truck company has signed a partnership with Denver AI infrastructure company Crusoe. The post Waabi’s autonomous trucks are now delivering cement for data centres in Texas first appeared on BetaKit ."
+  },
+  {
+   "source": "animikii",
+   "source_name": "Animikii News River",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "newsletter",
+   "title": "Exploring alternative and appropriate technologies",
+   "url": "https://newsriver.animikii.com/archive/exploring-alternative-and-appropriate-technologies/",
+   "date": "2026-12-02T19:00:00+00:00",
+   "summary": "Boozhoo News River Readers, It’s the first week of December 🥳 We’re looking ahead, looking back, and also trying to stay rooted here in the present. We know you’re busy - let’s get straight to the news! The Big Picture: How critically are we thinking about when AI is actually necessary to use? Are we exploring all via…"
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "10 NADA Miami Booths That Revel in the Art of Being Human",
+   "url": "https://hyperallergic.com/10-nada-miami-booths-that-revel-in-the-art-of-being-human/",
+   "date": "2026-12-02T18:50:30+00:00",
+   "summary": "The 24th edition of this annual fair is packed with work that reminds us it’s a privilege to experience real, messy life."
+  },
+  {
+   "source": "betakit",
+   "source_name": "BetaKit",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Jean-Michel Lemieux rejoins Shopify after exec stint at Spellbook",
+   "url": "https://betakit.com/jean-michel-lemieux-rejoins-shopify-after-exec-stint-at-spellbook/",
+   "date": "2026-12-02T17:43:24+00:00",
+   "summary": "Lemieux joined Shopify in 2015, serving as CTO from 2019 to 2021. The post Jean-Michel Lemieux rejoins Shopify after exec stint at Spellbook first appeared on BetaKit ."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "The Everyday Spells and Curses of the Ancient World",
+   "url": "https://hyperallergic.com/the-everyday-spells-and-curses-of-the-ancient-world/",
+   "date": "2026-12-02T17:03:33+00:00",
+   "summary": "Spanning more than two millennia, \"Cursed!\" examines the central role of magic in societies across the Eastern Mediterranean."
+  },
+  {
+   "source": "yt-sri",
+   "source_name": "Schwartz Reisman Institute (YouTube)",
+   "category": "video",
+   "region": "Canada",
+   "type": "youtube",
+   "title": "Happy Holidays from #UofT ❄️",
+   "url": "https://www.youtube.com/watch?v=b-s3KaIv2a4",
+   "date": "2026-12-02T16:01:59+00:00",
+   "summary": "As students wrap up exams, finish final practices, and pack their bags to head home for the winter break, we want to wish the entire University of Toronto community a safe, restful, and happy holiday season. Take time to unwind and recharge with family and friends, because when we return in 2027, our three campuses wi…"
+  },
+  {
+   "source": "yt-sri",
+   "source_name": "Schwartz Reisman Institute (YouTube)",
+   "category": "video",
+   "region": "Canada",
+   "type": "youtube",
+   "title": "Happy Holidays from #UofT ❄️",
+   "url": "https://www.youtube.com/shorts/XfT--QVc3Fk",
+   "date": "2026-12-02T16:01:49+00:00",
+   "summary": "As students wrap up classes, finish final practices, and pack their bags to head home for the winter break, we want to wish the entire University of Toronto community a safe, restful, and happy holiday season. Take time to unwind and recharge with family and friends, because when we return in 2027, our three campuses …"
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Why Did an Amazonian Indigenous Group Partner With Refik Anadol on AI Art?",
+   "url": "https://hyperallergic.com/why-did-an-amazonian-indigenous-group-partner-with-refik-anadol-on-ai-art/",
+   "date": "2026-12-02T16:00:00+00:00",
+   "summary": "Leaders of Brazil’s Yawanawa people and the artist share their views on working with a technology that many say threatens Indigenous lands and the environment."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "GN holds consultation for proposed cannabis store in Rankin Inlet",
+   "url": "https://nunatsiaq.com/stories/article/gn-holds-consultation-for-proposed-cannabis-store-in-rankin-inlet/",
+   "date": "2026-12-02T15:30:01+00:00",
+   "summary": "The Finance Department has scheduled a community consultation for a proposed cannabis store in Rankin Inlet. Nuna Cannabis Store Inc. recently applied to open a location at 17-24 Ipiktuq St."
+  },
+  {
+   "source": "afrotech",
+   "source_name": "AfroTech",
+   "category": "black",
+   "region": "International",
+   "type": "news",
+   "title": "6-Year-Old Miss Shirley Makes History As Children's Footwear Brand Stride Rite’s First-Ever Child Influencer Collaborator - AfroTech",
+   "url": "https://afrotech.com/6-year-old-miss-shirley-makes-history-as-childrens-footwear-brand-stride-rites-first-ever-child-influencer-collaborator",
+   "date": "2026-12-02T15:24:15+00:00",
+   "summary": "Six-year-old Miss Shirley, born La'Riyah Tucker, makes history as Stride Rite's first child influencer collaborator."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Meet the Recipients of the 2026 Warhol Foundation Arts Writers Grant",
+   "url": "https://hyperallergic.com/meet-the-recipients-of-the-2026-warhol-foundation-arts-writers-grant/",
+   "date": "2026-12-02T15:00:00+00:00",
+   "summary": "Former Hyperallergic staff writer Allison C. Meier and regular contributor Damien Davis are among 31 writers receiving the award."
+  },
+  {
+   "source": "conversation-ca-ai",
+   "source_name": "The Conversation Canada – AI",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "DWP hack: data may not have been stolen, but the damage was done in other ways",
+   "url": "https://theconversation.com/dwp-hack-data-may-not-have-been-stolen-but-the-damage-was-done-in-other-ways-298032",
+   "date": "2026-12-02T14:57:58+00:00",
+   "summary": "No personal data appears to have been taken in the attack, but the real cost still falls on ordinary people."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Rankin Inlet co-op makes final move to officially take over Siniktarvik Hotel",
+   "url": "https://nunatsiaq.com/stories/article/rankin-inlet-co-op-makes-final-move-to-officially-take-over-siniktarvik-hotel/",
+   "date": "2026-12-02T14:30:08+00:00",
+   "summary": "Rankin Inlet’s Kissarvik Co-op is now officially full owner of the hamlet’s Siniktarvik Hotel, even on paper."
+  },
+  {
+   "source": "mila",
+   "source_name": "Mila – Quebec AI Institute (news)",
+   "category": "institute",
+   "region": "Canada",
+   "type": "blog",
+   "title": "A Fifth Edition for the Mila EDI Scholarship Program | Mila",
+   "url": "https://mila.quebec/en/news/a-fifth-edition-for-the-mila-edi-scholarship-program",
+   "date": "2026-12-02T14:13:08+00:00",
+   "summary": "Mila launch the fifth edition of its Equity, Diversity and Inclusion (EDI) Scholarship Program. Once again this year, we are promoting two flagship streams to transform the ecosystem: Women in AI and EDI in Research."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Rankin Inlet asked to conserve power ‘until further notice’",
+   "url": "https://nunatsiaq.com/stories/article/rankin-inlet-asked-to-conserve-power-until-further-notice/",
+   "date": "2026-12-02T13:42:11+00:00",
+   "summary": "The lights are back on in Rankin Inlet but efforts to conserve power continue Wednesday morning as crews continue repairs to the hamlet’s generating station."
+  },
+  {
+   "source": "conversation-ca-ai",
+   "source_name": "The Conversation Canada – AI",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Where the name artificial intelligence came from and why super intelligence is something else altogether",
+   "url": "https://theconversation.com/where-the-name-artificial-intelligence-came-from-and-why-super-intelligence-is-something-else-altogether-294632",
+   "date": "2026-12-02T13:35:53+00:00",
+   "summary": "Cybernetics, machine intelligence, superintelligence and artificial intelligence are not the same things."
+  },
+  {
+   "source": "conversation-ca-ai",
+   "source_name": "The Conversation Canada – AI",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "AI is not ‘gutting’ Canada’s tech sector, it is transforming it",
+   "url": "https://theconversation.com/ai-is-not-gutting-canadas-tech-sector-it-is-transforming-it-296205",
+   "date": "2026-12-02T13:04:42+00:00",
+   "summary": "Some areas of Canada’s tech sector are shrinking, while others are growing. This changing landscape may require workers to gain new skills."
+  },
+  {
+   "source": "govuk-dfe",
+   "source_name": "GOV.UK – Department for Education news",
+   "category": "policy",
+   "region": "UK",
+   "type": "news",
+   "title": "DfE Update 2 December 2026",
+   "url": "https://www.gov.uk/government/publications/dfe-update-2-december-2026",
+   "date": "2026-12-02T13:00:00+00:00",
+   "summary": "Latest information and actions from the Department for Education about funding, assurance and resource management, for academies, local authorities and further education providers."
+  },
+  {
+   "source": "geist",
+   "source_name": "Michael Geist (law & tech policy)",
+   "category": "policy",
+   "region": "Canada",
+   "type": "blog",
+   "title": "Fixing the Safe Social Media Act: My Appearance Before the Canadian Heritage Committee on Bill C-34",
+   "url": "https://www.michaelgeist.ca/2026/12/fixing-the-safe-social-media-act-my-appearance-before-the-canadian-heritage-committee-on-bill-c-34/?utm_source=rss&utm_medium=rss&utm_campaign=fixing-the-safe-social-media-act-my-appearance-before-the-canadian-heritage-committee-on-bill-c-34",
+   "date": "2026-12-02T12:45:56+00:00",
+   "summary": "The Standing Committee on Canadian Heritage has been holding hearings on Bill C-34. The room was packed for Minister Mark Miller yesterday, but after his hour concluded, I appeared on a two-hour panel that touched on a wide range of issues and concerns. My opening remarks, posted below in video and text form, focused …"
+  },
+  {
+   "source": "betakit",
+   "source_name": "BetaKit",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "GovAI wants to speed up municipal governments with AI agents",
+   "url": "https://betakit.com/govai-wants-to-speed-up-municipal-governments-with-ai-agents/",
+   "date": "2026-12-02T12:00:00+00:00",
+   "summary": "AI work platform has secured $10 million USD Series A, bringing total funding to $18 million. The post GovAI wants to speed up municipal governments with AI agents first appeared on BetaKit ."
+  },
+  {
+   "source": "aihub",
+   "source_name": "AIhub",
+   "category": "institute",
+   "region": "International",
+   "type": "blog",
+   "title": "Has AI really changed math forever?",
+   "url": "https://aihub.org/2026/12/02/has-ai-really-changed-math-forever/",
+   "date": "2026-12-02T11:30:55+00:00",
+   "summary": "Ravi Vakil. Photo credit: Andrew Brodhead. By Taylor Kubota In September, OpenAI announced that it had used autonomous agents to solve one of the $1 million Millennium Prize Problems posed by the Clay Mathematics Institute. If it holds up, this is a momentous occasion for math and for AI. This advance and other simila…"
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Indigenous physicians association urges Parliament to reject Bill C-39",
+   "url": "https://www.aptnnews.ca/national-news/indigenous-physicians-association-urges-parliament-to-reject-bill-c-39/",
+   "date": "2026-12-02T11:00:04+00:00",
+   "summary": "‘Our communities are not sacrifice zones’ says open letter. The post Indigenous physicians association urges Parliament to reject Bill C-39 appeared first on APTN News ."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "An Art Show for Emmett Till",
+   "url": "https://hyperallergic.com/an-art-show-for-emmett-till/",
+   "date": "2026-12-02T11:00:00+00:00",
+   "summary": "Photographers and artists imagine Till’s life, Visual AIDS marks three decades of advocacy, and the White House installs a bizarre hologram Christmas tree."
+  },
+  {
+   "source": "betakit",
+   "source_name": "BetaKit",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "“Step in the right direction”: More tech founders stayed in Canada to build in 2025, report finds",
+   "url": "https://betakit.com/step-in-the-right-direction-more-tech-founders-stayed-in-canada-to-build-in-2025-report-finds/",
+   "date": "2026-12-02T11:00:00+00:00",
+   "summary": "Leaders Fund estimates fewer Canadians chose to build companies in Europe, but US share stayed steady. The post “Step in the right direction”: More tech founders stayed in Canada to build in 2025, report finds first appeared on BetaKit ."
   },
   {
    "source": "conversation-ca-ai",
@@ -233,6 +772,17 @@
    "summary": "People in Iqaluit are invited to see this year’s unveiling of holiday lights at the legislative assembly. The lighting ceremony is scheduled for Thursday evening, officials with the legislative assembly announced Tuesday."
   },
   {
+   "source": "ainow",
+   "source_name": "AI Now Institute",
+   "category": "community",
+   "region": "International",
+   "type": "blog",
+   "title": "AI Now Team Updates",
+   "url": "https://ainowinstitute.org/news/announcement/ai-now-team-updates-3",
+   "date": "2026-12-01T20:27:25+00:00",
+   "summary": "The AI Now team has grown over the past few months. To build up programmatic and operational support, we are excited to welcome three new staff members: Aashna Agarwal, Program Associate, Cynthia Burns, Senior Operations Director, and Catherine Foley, Communications Associate. We’re also excited to welcome three new f…"
+  },
+  {
    "source": "ecampus",
    "source_name": "eCampusOntario",
    "category": "education",
@@ -308,28 +858,6 @@
    "url": "https://nunatsiaq.com/stories/article/nutrition-north-to-expand-to-more-communities-subsidize-more-foods/",
    "date": "2026-12-01T19:19:24+00:00",
    "summary": "More communities and more foods will be eligible for Nutrition North as part of a retooling of the federal subsidy program, Northern and Arctic Affairs Minister Rebecca Chartrand announced Tuesday in a news conference."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "The Children of Gaza Are Whispering in Your Ear",
-   "url": "https://hyperallergic.com/the-children-of-gaza-are-whispering-in-your-ear/",
-   "date": "2026-12-01T19:06:51+00:00",
-   "summary": "Bringing together the voices of Palestinian children, Mohammed Salem’s indelible photo of a woman holding the body of her five-year-old niece in Gaza, and uncomfortable images of IDF soldiers, an exhibition in London does not let you turn away."
-  },
-  {
-   "source": "afrotech",
-   "source_name": "AfroTech",
-   "category": "black",
-   "region": "International",
-   "type": "news",
-   "title": "Savannah James' Skincare Company Is Working On A New Clinical Study With The Howard University College Of Medicine - AfroTech",
-   "url": "https://afrotech.com/savannah-james-skincare-company-is-working-with-howard-university",
-   "date": "2026-12-01T18:44:25+00:00",
-   "summary": "Savannah James' skincare company is working on a new clinical trial with Howard University's Department of Dermatology."
   },
   {
    "source": "betakit",
@@ -420,17 +948,6 @@
    "summary": "Independent researchers cannot access private conversations with chatbots like X’s Grok and Meta AI – but platforms themselves can."
   },
   {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "MacKenzie Scott Gifts $20M to Heard Museum in Phoenix",
-   "url": "https://hyperallergic.com/mackenzie-scott-gifts-20m-to-heard-museum-in-phoenix/",
-   "date": "2026-12-01T16:50:22+00:00",
-   "summary": "The donation from the writer, philanthropist, and former spouse of Jeff Bezos is the largest in the nearly 100-year history of the institution dedicated to American Indian art."
-  },
-  {
    "source": "betakit",
    "source_name": "BetaKit",
    "category": "policy",
@@ -462,28 +979,6 @@
    "url": "https://www.youtube.com/watch?v=IF-qE74pWc8",
    "date": "2026-12-01T16:28:15+00:00",
    "summary": "Meet the heart behind Upper Bound ❤️ While everyone else is talking about the \"Artificial\" in AI, at Amii, we’re focused on the human side of Intelligence. That’s why we build an entire four-day experience that’s for everyone. From personally inviting every speaker to engaging local artists for our visual assets, our …"
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Pantone Washes Away Sins of Yesteryear With “Aqua Splash”",
-   "url": "https://hyperallergic.com/pantone-washes-away-sins-of-yesteryear-with-aqua-splash/",
-   "date": "2026-12-01T16:10:12+00:00",
-   "summary": "Evoking Taco Bell’s Baja Blast, chunky statement necklaces, and a sunlit chlorine pool, the new color of the year is a welcome upgrade from “Cloud Dancer.”"
-  },
-  {
-   "source": "afrotech",
-   "source_name": "AfroTech",
-   "category": "black",
-   "region": "International",
-   "type": "news",
-   "title": "The Woman Behind AI Persona Emma Says She's Being Compensated For Licensing Her Likeness To Nuance Labs - AfroTech",
-   "url": "https://afrotech.com/black-woman-behind-ai-persona-emma-speaks-out",
-   "date": "2026-12-01T15:36:13+00:00",
-   "summary": "Courtney Goffney, the woman behind Nuance Labs' Black woman AI persona, details guardrails and licensing her likeness."
   },
   {
    "source": "yt-rpf",
@@ -563,17 +1058,6 @@
    "summary": "ATPN and Sportsnet will broadcast three National Hockey League games in Inuktitut on Saturday nights this season."
   },
   {
-   "source": "betakit",
-   "source_name": "BetaKit",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Gaiia adds $22.5 million USD in Series B funding as it aims to build “one-stop shop” for telecom providers",
-   "url": "https://betakit.com/gaiia-adds-22-5-million-usd-in-series-b-funding-as-it-aims-to-build-one-stop-shop-for-telecom-providers/",
-   "date": "2026-12-01T14:00:00+00:00",
-   "summary": "Québec City-based Oxio spinout found large communications service providers came calling quicker than expected. The post Gaiia adds $22.5 million USD in Series B funding as it aims to build “one-stop shop” for telecom providers first appeared on BetaKit ."
-  },
-  {
    "source": "geist",
    "source_name": "Michael Geist (law & tech policy)",
    "category": "policy",
@@ -618,17 +1102,6 @@
    "summary": "Northern and Arctic Affairs Minister Rebecca Chartrand is set to announce long-awaited reforms to the federal Nutrition North food subsidy program Tuesday. Chartrand will make the announcement at 12:30 p.m."
   },
   {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Opportunities in December 2026",
-   "url": "https://hyperallergic.com/opportunities-in-december-2026/",
-   "date": "2026-12-01T13:00:00+00:00",
-   "summary": "Residencies, fellowships, grants, and open calls from the Vilcek Foundation, Ucross, the University of Michigan and more in our monthly list of opportunities for artists, writers, and art workers."
-  },
-  {
    "source": "aihub",
    "source_name": "AIhub",
    "category": "institute",
@@ -651,28 +1124,6 @@
    "summary": "ICDAAI 2027 invites original research on Digital Agriculture and Artificial Intelligence. Papers and abstracts are due on 15 December 2026. Accepted full and doctoral-forum papers will be published by Springer in Lecture Notes in Networks and Systems."
   },
   {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Why Boycott Art Basel Miami?",
-   "url": "https://hyperallergic.com/why-boycott-art-basel-miami/",
-   "date": "2026-12-01T11:00:00+00:00",
-   "summary": "An explainer about the artist boycott, introducing the Venice Biennale’s next curator, and a Vermeer expert casts authenticity doubts."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "The Bennett Prize Names 10 Finalists for the $75,000 Award for Women Figurative Realist Painters",
-   "url": "https://hyperallergic.com/the-bennett-prize-names-10-finalists-for-the-75-000-award-for-women-figurative-realist-painters/",
-   "date": "2026-12-01T10:45:00+00:00",
-   "summary": "The fifth round marks a decade of the prize with a five-member jury and entrants from 47 states and DC."
-  },
-  {
    "source": "conversation-ca-ai",
    "source_name": "The Conversation Canada – AI",
    "category": "policy",
@@ -693,17 +1144,6 @@
    "url": "https://oecd.ai/en/wonk/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework",
    "date": "2026-12-01T00:00:00+00:00",
    "summary": "This blog post is the second in a series exploring the HAIP Reporting Framework 2.0. This article focuses on how organisations are governing agentic AI."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "How Not to Write an Art-World Memoir",
-   "url": "https://hyperallergic.com/how-not-to-write-an-art-world-memoir/",
-   "date": "2026-11-30T23:22:59+00:00",
-   "summary": "Lowery Stokes Sims reads Richard Powell’s “Colorstruck!,” a nepo-baby-turned-photographer’s disappointing memoir, and Jack Halberstam’s architecture for a better world."
   },
   {
    "source": "nunatsiaq",
@@ -748,17 +1188,6 @@
    "url": "https://www.youtube.com/shorts/XSjK6ttBSgo",
    "date": "2026-11-30T23:06:31+00:00",
    "summary": "There is a quiet revolution going on in healthcare. Artificial intelligence is changing our understanding of treating disease and helping patients. But according to Amii Fellow and Canada CIFAR AI Chair Amber Simpson, it’s only the beginning. On this episode of Approximately Correct, Simpson explores how machine learn…"
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "An Artist-Centered Guide to Miami Art Week 2026",
-   "url": "https://hyperallergic.com/an-artist-centered-guide-to-miami-art-week-2026/",
-   "date": "2026-11-30T23:00:01+00:00",
-   "summary": "Marking this year’s focus on protest and advocacy, here’s our round-up of shows, performances, programs, and other events to keep you connected with the local scene."
   },
   {
    "source": "yt-amii",
@@ -816,17 +1245,6 @@
    "summary": "How do you build a robot that had empathy? On this episode of Approximately Correct, Amii Fellow Angelica Lim discusses the complex world of social robotics. As the director of the ROSIE Lab at Simon Fraser University, Lim is focused on making robots friendlier, more fun, and more useful, allowing them to interact wit…"
   },
   {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Why Boycott Art Basel Miami Beach and Why Now",
-   "url": "https://hyperallergic.com/why-boycott-art-basel-miami-beach-and-why-now/",
-   "date": "2026-11-30T22:12:06+00:00",
-   "summary": "Every year, we are expected to embrace billion-dollar branded takeovers as if their success were our own, even as our communities face precarity and political persecution."
-  },
-  {
    "source": "yt-amii",
    "source_name": "Amii (YouTube)",
    "category": "video",
@@ -858,17 +1276,6 @@
    "url": "https://www.youtube.com/shorts/k_DRL9DIFkc",
    "date": "2026-11-30T22:01:06+00:00",
    "summary": "How do you build a robot that had empathy? On this episode of Approximately Correct, Amii Fellow Angelica Lim discusses the complex world of social robotics. As the director of the ROSIE Lab at Simon Fraser University, Lim is focused on making robots friendlier, more fun, and more useful, allowing them to interact wit…"
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "NASA Launches Tony Oursler Artwork Into Outer Space",
-   "url": "https://hyperallergic.com/nasa-launches-tony-oursler-artwork-into-outer-space/",
-   "date": "2026-11-30T21:56:28+00:00",
-   "summary": "The new media artist’s embroidered patch is affixed to a light fixture in a spacecraft for a mission with almost as many co-sponsors as there are planets in our solar system."
   },
   {
    "source": "nunatsiaq",
@@ -904,17 +1311,6 @@
    "summary": "Canadian North flight attendants have reached a tentative deal with the airline, avoiding a strike... The post Strike avoided for now as Canadian North flight attendants reach early agreement appeared first on APTN News ."
   },
   {
-   "source": "betakit",
-   "source_name": "BetaKit",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Atlantic Canada startup news publication Entrevestor finds new owner",
-   "url": "https://betakit.com/atlantic-canada-startup-news-publication-entrevestor-finds-new-owner/",
-   "date": "2026-11-30T20:14:44+00:00",
-   "summary": "Joel Goodman, former VP of publishing at Toronto’s Core Media, to take over as publisher. The post Atlantic Canada startup news publication Entrevestor finds new owner first appeared on BetaKit ."
-  },
-  {
    "source": "aptn",
    "source_name": "APTN News",
    "category": "indigenous",
@@ -924,28 +1320,6 @@
    "url": "https://www.aptnnews.ca/national-news/beyond-time-ottawa-lists-mackenzie-valley-highway-as-project-of-national-interest/",
    "date": "2026-11-30T20:08:17+00:00",
    "summary": "The federal government on Friday prioritized construction of a critical road in the Northwest Territories... The post ‘Beyond time’: Ottawa lists Mackenzie Valley Highway as project of national interest appeared first on APTN News ."
-  },
-  {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "En entretien : l’honorable Mandy Gull-Masty",
-   "url": "https://www.aptnnews.ca/reportages/en-entretien-lhonorable-mandy-gull-masty/",
-   "date": "2026-11-30T19:34:59+00:00",
-   "summary": "Cela fait maintenant un an que Mandy Gull-Masty tient le rôle de la ministre fédérale... The post En entretien : l’honorable Mandy Gull-Masty appeared first on APTN News ."
-  },
-  {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Survivants de Louvicourt: le juge a tranché",
-   "url": "https://www.aptnnews.ca/reportages/survivants-de-louvicourt-le-juge-a-tranche/",
-   "date": "2026-11-30T19:32:02+00:00",
-   "summary": "Le juge de la cour supérieure du Québec a tranché dans la cause opposant les... The post Survivants de Louvicourt: le juge a tranché appeared first on APTN News ."
   },
   {
    "source": "conversation-ca-ai",
@@ -970,17 +1344,6 @@
    "summary": ""
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Flight attendants reach tentative agreement with Canadian North",
-   "url": "https://nunatsiaq.com/stories/article/flight-attendants-reach-tentative-agreement-with-canadian-north/",
-   "date": "2026-11-30T18:30:23+00:00",
-   "summary": "A strike by Canadian North’s approximately 200 flight attendants may be averted as the CUPE 8111 members prepare to vote on a tentative agreement that was reached Saturday."
-  },
-  {
    "source": "govuk-dfe",
    "source_name": "GOV.UK – Department for Education news",
    "category": "policy",
@@ -1003,17 +1366,6 @@
    "summary": "Government sets out reforms throughout primary and secondary school, ensuring testing keeps pace with the once-in-a-generation curriculum overhaul, helps children master foundational knowledge and provides strong pathways fo…"
   },
   {
-   "source": "betakit",
-   "source_name": "BetaKit",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "How Vaughan’s industrial leaders are shaping startup growth",
-   "url": "https://betakit.com/how-vaughans-industrial-leaders-are-shaping-startup-growth/",
-   "date": "2026-11-30T17:00:00+00:00",
-   "summary": "Beyond Accelerators: Vaughan’s industrial ecosystem is creating new ways for high-potential companies to scale. The post How Vaughan’s industrial leaders are shaping startup growth first appeared on BetaKit ."
-  },
-  {
    "source": "govuk-dfe",
    "source_name": "GOV.UK – Department for Education news",
    "category": "policy",
@@ -1023,17 +1375,6 @@
    "url": "https://www.gov.uk/government/publications/letter-to-ofqual-gcse-reform",
    "date": "2026-11-30T15:57:02+00:00",
    "summary": "The Secretary of State’s letter to Ofqual outlining policy steers for the upcoming reforms to GCSEs."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "ᐸᓯᔭᒃᓴᙳᖅᑎᑦᑎᔾᔮᙱᑦᑐᑦ ᐸᓖᓯᓂ ᖁᑭᖅᓴᓚᐅᖅᑎᓪᓗᒋᑦ ᓴᓪᓗᐃᑦᓂ",
-   "url": "https://nunatsiaq.com/stories/article/no-charges-to-be-laid-against-police-in-salluit-shooting_inuk/",
-   "date": "2026-11-30T15:30:48+00:00",
-   "summary": "For the English version of this story, please see No charges to be laid against police in 2024 Salluit shooting."
   },
   {
    "source": "conversation-ca-ai",
@@ -1067,61 +1408,6 @@
    "url": "https://www.michaelgeist.ca/2026/11/multiple-violations-no-penalties-why-the-crtcs-rulings-against-bell-rogers-and-telus-wont-stop-the-next-prohibited-wireless-charge/?utm_source=rss&utm_medium=rss&utm_campaign=multiple-violations-no-penalties-why-the-crtcs-rulings-against-bell-rogers-and-telus-wont-stop-the-next-prohibited-wireless-charge",
    "date": "2026-11-30T13:46:18+00:00",
    "summary": "The CRTC released three wireless decisions on Friday finding that Bell, Rogers and Telus committed multiple consumer protection violations, but it ordered no penalties or customer refunds. The decisions confirm that all three companies charged prohibited fees and that Bell violated the Wireless Code by selling phones …"
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Tribunal orders action after years of water shortages at Puvirnituq health centre",
-   "url": "https://nunatsiaq.com/stories/article/tribunal-orders-action-after-years-of-water-shortages-at-puvirnituq-health-centre/",
-   "date": "2026-11-30T13:30:13+00:00",
-   "summary": "Health-care workers in Puvirnituq who went months without reliable access to running water, showers and functioning toilets could see improvements following a recent ruling by Quebec’s Administrative Labour Tribunal."
-  },
-  {
-   "source": "betakit",
-   "source_name": "BetaKit",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Who will fund Canada’s sovereign space and defence ambitions?",
-   "url": "https://betakit.com/who-will-fund-canadas-sovereign-space-and-defence-ambitions/",
-   "date": "2026-11-30T13:00:00+00:00",
-   "summary": "Dominion Dynamics, Telesat, and Kepler CEOs discuss their ideal financial relationship with the feds at DEPLOY. The post Who will fund Canada’s sovereign space and defence ambitions? first appeared on BetaKit ."
-  },
-  {
-   "source": "betakit",
-   "source_name": "BetaKit",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Kepler’s $430-million USD Series D launches Canadian space tech into a new orbit",
-   "url": "https://betakit.com/keplers-430-million-usd-series-d-launches-canadian-space-tech-into-a-new-orbit/",
-   "date": "2026-11-30T12:00:00+00:00",
-   "summary": "Private investors and Crown corps back newly minted unicorn in landmark Canadian space and defence tech fundraise. The post Kepler’s $430-million USD Series D launches Canadian space tech into a new orbit first appeared on BetaKit ."
-  },
-  {
-   "source": "betakit",
-   "source_name": "BetaKit",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Grey Matter unveils depression-fighting ultrasound helmet as it gears up for clinical trial",
-   "url": "https://betakit.com/grey-matter-unveils-depression-fighting-ultrasound-helmet-as-it-gears-up-for-clinical-trial/",
-   "date": "2026-11-30T11:00:00+00:00",
-   "summary": "Weston-backed Sunnybrook licensee wants to treat brain disorders with sound from the comfort of your home. The post Grey Matter unveils depression-fighting ultrasound helmet as it gears up for clinical trial first appeared on BetaKit ."
-  },
-  {
-   "source": "betakit",
-   "source_name": "BetaKit",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Edmonton’s (nano)tech boom",
-   "url": "https://betakit.com/edmontons-nanotech-boom/",
-   "date": "2026-11-30T10:00:00+00:00",
-   "summary": "Plus: Canada hands out AI compute cash. The post Edmonton’s (nano)tech boom first appeared on BetaKit ."
   },
   {
    "source": "aihub",
@@ -1179,28 +1465,6 @@
    "summary": "Modernised curriculum to help young people navigate a fast-changing, technological world, with digital, media and financial literacy embedded throughout and new, compulsory citizenship from primary school."
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Clare’s Law could be tool to prevent gender-based violence",
-   "url": "https://nunatsiaq.com/stories/article/clares-law-could-be-tool-to-prevent-gender-based-violence/",
-   "date": "2026-11-28T16:30:23+00:00",
-   "summary": "Clare’s Law has been adopted by seven provinces in Canada. Nunavut, however, is not one of them despite calls from advocates as well as talk about it in the legislative assembly in 2020 and 2023."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "News quiz Nov. 28 | Lost in the sauce",
-   "url": "https://nunatsiaq.com/stories/article/news-quiz-nov-28-lost-in-the-sauce/",
-   "date": "2026-11-28T15:30:11+00:00",
-   "summary": "Another week, another quiz. Have you been following the news? Read on and find out! 1. The Kotierk family of Iqaluit was the reigning champion two nights in a row on Family Feud Canada. What factoid did Jessica Kotierk share during the Nov."
-  },
-  {
    "source": "govuk-dfe",
    "source_name": "GOV.UK – Department for Education news",
    "category": "policy",
@@ -1210,17 +1474,6 @@
    "url": "https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart",
    "date": "2026-11-28T10:41:27+00:00",
    "summary": "Dedicated time for reading for pleasure embedded across primary and secondary to capture a love of reading, with new statutory reading check in year 8"
-  },
-  {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "APTN Nouvelles nationales – 27 novembre 2026",
-   "url": "https://www.aptnnews.ca/featured/aptn-nouvelles-nationales-27-novembre-2026/",
-   "date": "2026-11-27T23:30:16+00:00",
-   "summary": "Ce soir, à APTN Nouvelles nationales, le bureau du coroner du Québec demande l’aide du... The post APTN Nouvelles nationales – 27 novembre 2026 appeared first on APTN News ."
   },
   {
    "source": "yt-sri",
@@ -1234,6 +1487,17 @@
    "summary": "Need a quiet space to review your lecture notes? How about a comfortable place to tackle assignments? Check out these study spots on U of T's St. George campus to help you crush exam season. 📚"
   },
   {
+   "source": "obvia",
+   "source_name": "OBVIA – Observatoire international sur les impacts sociétaux de l'IA",
+   "category": "community",
+   "region": "Canada",
+   "type": "blog",
+   "title": "« La Bataille de l'IA » : l'Obvia outille plus de 175 militantes de la FIQ",
+   "url": "https://www.obvia.ca/actualites/la-bataille-de-lia-lobvia-outille-plus-de-175-militantes-de-la-fiq",
+   "date": "2026-11-27T12:00:00+00:00",
+   "summary": "Cette activité participative visait à outiller les militantes pour mieux comprendre les systèmes d'IA et les enjeux sociétaux, éthiques et environnementaux qu’ils soulèvent, tout en développant leur capacité à exercer un regard critique sur ces technologies."
+  },
+  {
    "source": "aihub",
    "source_name": "AIhub",
    "category": "institute",
@@ -1243,28 +1507,6 @@
    "url": "https://aihub.org/2026/11/27/aihub-monthly-digest-november-2026-embodied-ai-constraint-programming-and-ai100-report-released/",
    "date": "2026-11-27T10:43:55+00:00",
    "summary": "Welcome to our monthly digest, where you can catch up with any AIhub stories you may have missed, peruse the latest news, recap recent events, and more. This month, we hear from AI pioneer Gene Freuder about constraint programming, read the latest AI100 longitudinal study report, and join our trustees as they discuss …"
-  },
-  {
-   "source": "edcan",
-   "source_name": "EdCan Network",
-   "category": "education",
-   "region": "Canada",
-   "type": "blog",
-   "title": "The Thinking Classroom | EdCan Network",
-   "url": "https://www.edcan.ca/articles/the-thinking-classroom/",
-   "date": "2026-11-26T23:53:48+00:00",
-   "summary": "Last November, I watched a student named Marcus stare at a blank document for more than twenty minutes. The assignment was straightforward: write an opening paragraph about whether the municipality […]"
-  },
-  {
-   "source": "edcan",
-   "source_name": "EdCan Network",
-   "category": "education",
-   "region": "Canada",
-   "type": "blog",
-   "title": "Today's Kindergartners Will Be 29 in 2050. EdCan Wants Students Helping Design the Schools of That Future | EdCan Network",
-   "url": "https://www.edcan.ca/articles/todays-kindergartners-will-be-29-in-2050-edcan-wants-students-helping-design-the-schools-of-that-future/",
-   "date": "2026-11-26T22:23:37+00:00",
-   "summary": "TORONTO, ON, November 26, 2026 – A child who started kindergarten this fall will be 29 years old in 2050. Many of the schools being planned across Canada right now […]"
   },
   {
    "source": "fsc",
@@ -1366,28 +1608,6 @@
    "summary": "The AIhub coffee corner captures the musings of AI experts over a short conversation. Joining the conversation this time are: Rina Dechter (University of California, Irvine), Tom Dietterich (Oregon State University), Sabine Hauert (University of Bristol), Hadi Hosseini (Penn State University) and Marija Slavkovik (Uni…"
   },
   {
-   "source": "conversation-ca-ai",
-   "source_name": "The Conversation Canada – AI",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Using AI to hunt for Black Friday bargains? That ‘great deal’ might not exist",
-   "url": "https://theconversation.com/using-ai-to-hunt-for-black-friday-bargains-that-great-deal-might-not-exist-297299",
-   "date": "2026-11-26T02:08:59+00:00",
-   "summary": "AI might be able to save you time researching Black Friday deals. But it can also hallucinate the answers."
-  },
-  {
-   "source": "conversation-ca-ai",
-   "source_name": "The Conversation Canada – AI",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "76% of Australians are struggling to tell apart real and AI content – new report",
-   "url": "https://theconversation.com/76-of-australians-are-struggling-to-tell-apart-real-and-ai-content-new-report-296952",
-   "date": "2026-11-25T23:40:03+00:00",
-   "summary": "The challenge is not just that AI-generated content is becoming more realistic. It’s that many people are unsure whether they’re able to recognise it at all."
-  },
-  {
    "source": "animikii",
    "source_name": "Animikii News River",
    "category": "indigenous",
@@ -1441,28 +1661,6 @@
    "url": "https://www.michaelgeist.ca/2026/11/the-bill-c-22-surveillance-map-public-safety-wants-providers-to-keep-location-data-they-dont-collect-or-retain-today/?utm_source=rss&utm_medium=rss&utm_campaign=the-bill-c-22-surveillance-map-public-safety-wants-providers-to-keep-location-data-they-dont-collect-or-retain-today",
    "date": "2026-11-25T16:33:37+00:00",
    "summary": "When I appeared before the House of Commons committee studying Bill C-22 in May, I warned that mandatory metadata retention would include cell tower data, creating the risk of a comprehensive surveillance map that could retroactively identify the locations of millions of Canadians. Yesterday, Public Safety officials e…"
-  },
-  {
-   "source": "conversation-ca-ai",
-   "source_name": "The Conversation Canada – AI",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Five reasons why we should still make things with our hands",
-   "url": "https://theconversation.com/five-reasons-why-we-should-still-make-things-with-our-hands-297451",
-   "date": "2026-11-25T16:32:14+00:00",
-   "summary": "Handmade crafts have survived centuries of technological progress and research shows that they contribute to improved wellbeing both individually and collectively."
-  },
-  {
-   "source": "conversation-ca-ai",
-   "source_name": "The Conversation Canada – AI",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "The efficiency paradox: why greener AI means more waste",
-   "url": "https://theconversation.com/the-efficiency-paradox-why-greener-ai-means-more-waste-297191",
-   "date": "2026-11-25T16:29:20+00:00",
-   "summary": "If AI makes firms more efficient and profitable, it encourages further investment and expansion."
   },
   {
    "source": "govuk-dfe",
@@ -1784,17 +1982,6 @@
    "summary": "Tech Policy Press fellow Lam Le , who's based in Hanoi, recently attended a conference in Bangkok called the Second Regional Networking Visit for Platform Workers in Asia, where she had the opportunity to meet workers and organizers and observe their discussions. In this episode, she speaks with Justin Hendrix about w…"
   },
   {
-   "source": "govuk-dfe",
-   "source_name": "GOV.UK – Department for Education news",
-   "category": "policy",
-   "region": "UK",
-   "type": "news",
-   "title": "Pupils learn money skills for real life in curriculum shake-up",
-   "url": "https://www.gov.uk/government/news/pupils-learn-money-skills-for-real-life-in-curriculum-shake-up",
-   "date": "2026-11-22T09:28:00+00:00",
-   "summary": "Pupils to learn money skills for real life in curriculum shake-up."
-  },
-  {
    "source": "aihub",
    "source_name": "AIhub",
    "category": "institute",
@@ -1815,17 +2002,6 @@
    "url": "https://www.youtube.com/watch?v=CzqhmxOjEKY",
    "date": "2026-11-20T14:31:54+00:00",
    "summary": "In this episode of the Hello World podcast, host James Robinson is joined by Raspberry Pi Foundation colleagues Andrew Csizmadia (Bebras Competition Manager) and Katharine Childs (Research Scientist and PhD student at the University of Glasgow) to explore why learning computing through touch, sight and experience is m…"
-  },
-  {
-   "source": "govuk-dfe",
-   "source_name": "GOV.UK – Department for Education news",
-   "category": "policy",
-   "region": "UK",
-   "type": "news",
-   "title": "Improvement notice issued to Suffolk County Council: May 2024",
-   "url": "https://www.gov.uk/government/publications/improvement-notice-issued-to-suffolk-county-council-may-2024",
-   "date": "2026-11-20T14:00:15+00:00",
-   "summary": "An improvement notice issued to Suffolk County Council following an Ofsted inspection in November 2023."
   },
   {
    "source": "rpf",
@@ -2037,15 +2213,15 @@
    "summary": "Long dormant, the state’s ability to revoke a corporation’s ability to operate has recently resurfaced as an option to rein in AI companies. Historically, corporations relied on direct state approval to exist. Governments individually approved the founding documents of corporations, known as charters, allowing them to…"
   },
   {
-   "source": "ainow",
-   "source_name": "AI Now Institute",
+   "source": "obvia",
+   "source_name": "OBVIA – Observatoire international sur les impacts sociétaux de l'IA",
    "category": "community",
-   "region": "International",
+   "region": "Canada",
    "type": "blog",
-   "title": "Military AI",
-   "url": "https://ainowinstitute.org/reports/public-good-private-gain/part-ii-business-structures-in-action-assessing-corporate-practices/military-ai",
-   "date": "2026-11-19T12:00:48+00:00",
-   "summary": "Defense contracts are a good proxy for company self-interest. Not only are they lucrative—the Pentagon recently awarded contracts up to $200 million to each company under review—they also allow companies to stay in the good graces of regulators, presumably less inclined to impose constraints on strategic partners. How…"
+   "title": "Quelle place pour l'IA à l'université ? L'Obvia accompagne une réflexion collective à l'Université Laval",
+   "url": "https://www.obvia.ca/actualites/quelle-place-pour-lia-a-luniversite-lobvia-accompagne-une-reflexion-collective-a-luniversite-laval",
+   "date": "2026-11-19T12:00:00+00:00",
+   "summary": "L’intégration de l'IA dans les pratiques universitaires soulève des questions qui appellent une réflexion collective. C’est dans cette optique que l’Université Laval a lancé le Forum sur l’intelligence artificielle, auquel l’Obvia a activement contribué."
   },
   {
    "source": "geist",
@@ -2125,28 +2301,6 @@
    "summary": "As we scramble to stay informed and ahead of AI’s place in education, is physical computing still important in computer science? According to the educators in our latest issue of Hello World, the answer is a resounding, “Yes!” Educators from all over the world shared how they use physical computing to make abstract co…"
   },
   {
-   "source": "geist",
-   "source_name": "Michael Geist (law & tech policy)",
-   "category": "policy",
-   "region": "Canada",
-   "type": "blog",
-   "title": "Jewish Students Are Telling the Same Story Everywhere But Only Canada Refuses To Listen",
-   "url": "https://www.michaelgeist.ca/2026/11/jewish-students-are-telling-the-same-story-everywhere-but-only-canada-refuses-to-listen/?utm_source=rss&utm_medium=rss&utm_campaign=jewish-students-are-telling-the-same-story-everywhere-but-only-canada-refuses-to-listen",
-   "date": "2026-11-18T13:00:21+00:00",
-   "summary": "The stories shock as much for their frequency as their cruelty. A Jewish secondary school student reports that a classmate said he wanted to build a gas chamber and chain up Jews. Another describes classmates and teaching assistants making Holocaust jokes. Yet another was told “welcome to your gas chamber” by someone …"
-  },
-  {
-   "source": "edcan",
-   "source_name": "EdCan Network",
-   "category": "education",
-   "region": "Canada",
-   "type": "blog",
-   "title": "Resonant Teaching in the Age of AI | EdCan Network",
-   "url": "https://www.edcan.ca/articles/resonant-teaching-in-the-age-of-ai/",
-   "date": "2026-11-17T22:43:49+00:00",
-   "summary": "We need to think more about the value of what we are doing than the velocity of getting it done Everybody’s talking about AI. Wherever I have been in the […]"
-  },
-  {
    "source": "maiei",
    "source_name": "Montreal AI Ethics Institute",
    "category": "community",
@@ -2213,17 +2367,6 @@
    "summary": "The HARMONMISSIONS project, supported by the Interreg Danube Region programme developed digital platforms for connecting and sharing knowledge for a more climate-resilient future."
   },
   {
-   "source": "edcan",
-   "source_name": "EdCan Network",
-   "category": "education",
-   "region": "Canada",
-   "type": "blog",
-   "title": "Bringing AI Ethics to Life in the Classroom | EdCan Network",
-   "url": "https://www.edcan.ca/articles/bringing-ai-ethics-to-life-in-the-classroom/",
-   "date": "2026-11-16T18:12:46+00:00",
-   "summary": "As artificial intelligence becomes woven into everyday life, young people need more than an understanding of how the technology works. They need opportunities to reflect on the complex questions that […]"
-  },
-  {
    "source": "fsc",
    "source_name": "Future Skills Centre",
    "category": "education",
@@ -2268,17 +2411,6 @@
    "summary": "By Steve Lundeberg University students with traits coveted in STEM fields are also the ones most prone to relying on artificial intelligence to the detriment of their cognitive skills, according to a new study by scientists at Oregon State University. Researchers in OSU’s colleges of Engineering and Liberal Arts offer…"
   },
   {
-   "source": "edcan",
-   "source_name": "EdCan Network",
-   "category": "education",
-   "region": "Canada",
-   "type": "blog",
-   "title": "Adoption to resistance: How Canadian public schools are navigating AI | EdCan Network",
-   "url": "https://www.edcan.ca/articles/adoption-to-resistance-how-canadian-public-schools-are-navigating-ai/",
-   "date": "2026-11-12T18:16:55+00:00",
-   "summary": "In June 2026, the federal government released AI for All, its much-anticipated national artificial intelligence strategy. The document positions AI as a potentially transformative opportunity for Canada’s economic future and […]"
-  },
-  {
    "source": "cifar",
    "source_name": "CIFAR News",
    "category": "institute",
@@ -2288,6 +2420,17 @@
    "url": "https://cifar.ca/cifarnews/2026/11/12/cifar-researchers-awarded-e10-million-to-explore-how-the-brain-remembers-illness/",
    "date": "2026-11-12T14:40:15+00:00",
    "summary": "A connection made through CIFAR’s Child & Brain Development program has grown into an ambitious international research collaboration. CIFAR researchers Staci Bilbo and Tomás Ryan […] The post CIFAR researchers awarded €10 million to explore how the brain remembers illness appeared first on CIFAR ."
+  },
+  {
+   "source": "obvia",
+   "source_name": "OBVIA – Observatoire international sur les impacts sociétaux de l'IA",
+   "category": "community",
+   "region": "Canada",
+   "type": "blog",
+   "title": "Gouvernance de l’intelligence artificielle : l’Obvia demande une place pour la société civile devant le Sénat",
+   "url": "https://www.obvia.ca/actualites/gouvernance-de-lintelligence-artificielle-lobvia-demande-une-place-pour-la-societe-civile-devant-le-senat",
+   "date": "2026-11-12T12:00:00+00:00",
+   "summary": "Le 4 novembre 2026, Karine Gentelet, directrice scientifique Collaboration avec la société civile à l’Obvia, a fait valoir les perspectives des groupes citoyens lors de sa comparution devant le Comité sénatorial canadien."
   },
   {
    "source": "dsjp",
@@ -2376,28 +2519,6 @@
    "url": "https://www.ctf-fce.ca/ctf-fce-overview-analysis-of-the-2026-federal-budget/",
    "date": "2026-11-10T14:30:21+00:00",
    "summary": "Federal Budget 2026 falls short of recognizing public education as a cornerstone of Canada’s economic prosperity and national resilience. The post CTF/FCE Overview: Analysis of the 2026 Federal Budget appeared first on CTF-FCE ."
-  },
-  {
-   "source": "aihub",
-   "source_name": "AIhub",
-   "category": "institute",
-   "region": "International",
-   "type": "blog",
-   "title": "AI100 longitudinal study examines how AI has entered the mainstream",
-   "url": "https://aihub.org/2026/11/10/ai100-longitudinal-study-examines-how-ai-has-entered-the-mainstream/",
-   "date": "2026-11-10T14:08:25+00:00",
-   "summary": "Image by Michi Turner, and taken from the cover of the report. The One Hundred Year Study on Artificial Intelligence (AI100) is a longitudinal study that assesses AI’s development and societal impact. Reports are released once every five years, with the 2026 edition being the third in the series. The title of this yea…"
-  },
-  {
-   "source": "lcfi",
-   "source_name": "Leverhulme Centre for the Future of Intelligence (Cambridge)",
-   "category": "institute",
-   "region": "UK",
-   "type": "blog",
-   "title": "Drone Harms and Investigative Aesthetics - LCFI",
-   "url": "https://www.lcfi.ac.uk/news-events/event/drone-harms-and-investigative-aesthetics",
-   "date": "2026-11-10T14:05:57+00:00",
-   "summary": "Centre for Drones and Culture hybrid seminar, 2 December 2026 How can we make visible the human consequences of increasingly automated and remote forms of warfare? Bringing together investigative journalism, open-source intelligence, and visual storytelling, this event explores how emerging weapons technologies and AI…"
   },
   {
    "source": "maiei",
@@ -2565,6 +2686,39 @@
    "summary": ""
   },
   {
+   "source": "obvia",
+   "source_name": "OBVIA – Observatoire international sur les impacts sociétaux de l'IA",
+   "category": "community",
+   "region": "Canada",
+   "type": "blog",
+   "title": "L’Obvia et le CEIMIA allient leurs expertises et lancent le défi Ideas Without Borders: AI for Society Student Challenge",
+   "url": "https://www.obvia.ca/actualites/lobvia-et-le-ceimia-allient-leurs-expertises-et-lancent-le-defi-ideas-without-borders-ai-society-student-challenge",
+   "date": "2026-11-02T12:00:00+00:00",
+   "summary": "L'Obvia et le CEIMIA ont décidé d’unir leurs expertises afin de lancer le défi Ideas Without Borders: AI for Society Student Challenge, une expérience d’apprentissage unique consacrée aux enjeux de l'IA en santé, sous l’angle de l’éthique et de la gouvernance."
+  },
+  {
+   "source": "obvia",
+   "source_name": "OBVIA – Observatoire international sur les impacts sociétaux de l'IA",
+   "category": "community",
+   "region": "Canada",
+   "type": "blog",
+   "title": "Nomination de Mélanie Trottier à titre de coresponsable de l’axe Travail et emploi",
+   "url": "https://www.obvia.ca/actualites/nomination-de-melanie-trottier-a-titre-de-coresponsable-de-laxe-travail-et-emploi",
+   "date": "2026-11-02T12:00:00+00:00",
+   "summary": "L'Obvia tient à féliciter Mélanie Trottier, professeure au département d’organisations et ressources humaines de l’Université du Québec à Montréal (UQAM) qui siège sur le comité scientifique de l’Obvia à titre de coresponsable de l’axe Travail et emploi."
+  },
+  {
+   "source": "obvia",
+   "source_name": "OBVIA – Observatoire international sur les impacts sociétaux de l'IA",
+   "category": "community",
+   "region": "Canada",
+   "type": "blog",
+   "title": "Trois nouvelles membres se joignent au comité directeur de l’Obvia",
+   "url": "https://www.obvia.ca/actualites/trois-nouvelles-membres-se-joignent-au-comite-directeur-de-lobvia",
+   "date": "2026-11-02T12:00:00+00:00",
+   "summary": "L’Obvia est heureux d’accueillir Manon Poirier, directrice générale de l’Ordre des conseillers en ressources humaines agréés du Québec, Béatrice Vaugrante, directrice générale d’Oxfam-Québec ainsi que Caroline Roy au sein du comité directeur de l'Obvia."
+  },
+  {
    "source": "techpolicy",
    "source_name": "Tech Policy Press",
    "category": "policy",
@@ -2730,28 +2884,6 @@
    "summary": "There are a few Coolest Projects events still to come in the Coolest Projects 2026 cycle, but we are already getting ready to kick off Coolest Projects 2027. Before we do, we’re taking a  look back at some of the incredible things the young tech creators in the global Coolest Projects community have achieved this… The…"
   },
   {
-   "source": "yt-sri",
-   "source_name": "Schwartz Reisman Institute (YouTube)",
-   "category": "video",
-   "region": "Canada",
-   "type": "youtube",
-   "title": "SGS, Medicine/Rehabilitation Science Fall 2026 Convocation",
-   "url": "https://www.youtube.com/watch?v=K0I_QYCsR7Y",
-   "date": "2026-10-27T23:18:20+00:00",
-   "summary": "Welcome to the livestream of the University of Toronto’s convocation ceremony to honour #UofTGrad26 graduates from the School of Graduate Studies (SGS); Professional Masters programs, and Temerty Faculty of Medicine (Rehabilitation Sciences, Speech Language Pathology, Occupational and Physical Therapy only). Your hard…"
-  },
-  {
-   "source": "yt-sri",
-   "source_name": "Schwartz Reisman Institute (YouTube)",
-   "category": "video",
-   "region": "Canada",
-   "type": "youtube",
-   "title": "SGS: Jackman Law; Munk School; Rotman Fall 2026 Convocation",
-   "url": "https://www.youtube.com/watch?v=a3Ff22mX0eU",
-   "date": "2026-10-27T21:23:31+00:00",
-   "summary": "Welcome to the livestream of the University of Toronto’s convocation ceremony to honour #UofTGrad26 graduates from the School of Graduate Studies (SGS): Henry N. R. Jackman Faculty of Law, Munk School of Global Affairs & Public Policy, and Rotman School of Management. Your hard work and dedication have led you to this…"
-  },
-  {
    "source": "maiei",
    "source_name": "Montreal AI Ethics Institute",
    "category": "community",
@@ -2794,6 +2926,17 @@
    "url": "https://www.amii.ca/updates-insights/amii-and-prairiescan-expand-successful-ai-adoption-program",
    "date": "2026-10-27T15:45:44.541000+00:00",
    "summary": ""
+  },
+  {
+   "source": "obvia",
+   "source_name": "OBVIA – Observatoire international sur les impacts sociétaux de l'IA",
+   "category": "community",
+   "region": "Canada",
+   "type": "blog",
+   "title": "L’Obvia lance son Programme de financement de formation postdoctorale 2027",
+   "url": "https://www.obvia.ca/actualites/lobvia-lance-son-programme-de-financement-de-formation-postdoctorale-2027",
+   "date": "2026-10-27T12:00:00+00:00",
+   "summary": "L’Obvia invite la relève scientifique à soumettre sa candidature à son Programme de financement de formation postdoctorale, qui offre un soutien de 50 000 $ pour une période de douze mois. La date limite pour déposer une candidature est le 2 février 2027."
   },
   {
    "source": "yt-rpf",
@@ -2928,6 +3071,17 @@
    "summary": "Canadian Forest Services of NRCan has partnered with Mila to develop a solution capable of accelerating national fire hazard mapping."
   },
   {
+   "source": "obvia",
+   "source_name": "OBVIA – Observatoire international sur les impacts sociétaux de l'IA",
+   "category": "community",
+   "region": "Canada",
+   "type": "blog",
+   "title": "Une année de science en action : l’Obvia dévoile son rapport annuel 2025-2026",
+   "url": "https://www.obvia.ca/actualites/une-annee-de-science-en-action-lobvia-devoile-son-rapport-annuel-2025-2026",
+   "date": "2026-10-22T12:00:00+00:00",
+   "summary": "La communauté de l’Obvia est fière de présenter son rapport annuel 2025–2026. Ce document témoigne d’une année riche en recherches, en initiatives et en dialogues pour mieux comprendre les enjeux sociétaux de l'IA et du numérique."
+  },
+  {
    "source": "animikii",
    "source_name": "Animikii News River",
    "category": "indigenous",
@@ -3025,6 +3179,17 @@
    "url": "https://www.lcfi.ac.uk/news-events/news/report-on-ai-in-memorialisation",
    "date": "2026-10-16T12:33:52+00:00",
    "summary": "Recent advances in generative artificial intelligence (AI) have enabled new forms of memorialisation, testimony preservation and digital representation of the dead. While AI offers opportunities to improve access to testimony, strengthen archival work and support memorialisation efforts, it also introduces significant…"
+  },
+  {
+   "source": "dsjp",
+   "source_name": "Digital Skills & Jobs Platform (EU)",
+   "category": "policy",
+   "region": "EU",
+   "type": "news",
+   "title": "Industry- Academia Network: Partnership highlight between Mastercard, Recorded Future and Budapest University of Technology and Economics (BME)",
+   "url": "https://digital-skills-jobs.europa.eu/en/latest/news/industry-academia-network-partnership-highlight-between-mastercard-recorded-future-and",
+   "date": "2026-10-16T10:01:23+00:00",
+   "summary": "As members of the Industry-Academia Network of the Cybersecurity Skills Academy, Mastercard, Recorded Future and the Budapest University of Technology and Economics (BME) are partnering to expand access to cybersecurity education. Through this collaboration, Budapest University of Technology and Economics (BME), Maste…"
   },
   {
    "source": "cas",
@@ -3280,17 +3445,6 @@
    "summary": "CIFAR is pleased to announce seven Canada CIFAR AI Chairs — six new and one renewed — who will join the 149 Chairs appointed at […] The post Canada’s AI network strengthens with new and renewed Canada CIFAR AI Chairs appeared first on CIFAR ."
   },
   {
-   "source": "edcan",
-   "source_name": "EdCan Network",
-   "category": "education",
-   "region": "Canada",
-   "type": "blog",
-   "title": "New Partnership With Western University | EdCan Network",
-   "url": "https://www.edcan.ca/articles/new-partnership-with-western-university/",
-   "date": "2026-10-05T22:54:54+00:00",
-   "summary": "How can education systems make sound decisions today when the social, technological and economic conditions young people will encounter tomorrow are increasingly difficult to anticipate? A new Western University-led research […]"
-  },
-  {
    "source": "ctf",
    "source_name": "Canadian Teachers' Federation",
    "category": "education",
@@ -3300,6 +3454,17 @@
    "url": "https://www.ctf-fce.ca/the-2026-norm-goble-award-recipients/",
    "date": "2026-10-05T15:13:04+00:00",
    "summary": "The CTF/FCE Announces the 2026 Norm Goble World Teachers’ Day Award Recipients. The post The 2026 Norm Goble Award Recipients appeared first on CTF-FCE ."
+  },
+  {
+   "source": "obvia",
+   "source_name": "OBVIA – Observatoire international sur les impacts sociétaux de l'IA",
+   "category": "community",
+   "region": "Canada",
+   "type": "blog",
+   "title": "L’Obvia dévoile l'Appel à projets Intersections, un nouveau programme de financement de la recherche orienté vers l’impact",
+   "url": "https://www.obvia.ca/actualites/lobvia-devoile-lappel-a-projets-intersections-un-nouveau-programme-de-financement-de-la-recherche-oriente-vers-limpact",
+   "date": "2026-10-05T12:00:00+00:00",
+   "summary": "L’Obvia dévoile l’Appel à projets Intersections dont la portée scientifique et les retombées pour la société sont significatives. Le programme offre un financement allant jusqu’à 100 000 $ pour une période de 12 à 24 mois."
   },
   {
    "source": "techpolicy",
