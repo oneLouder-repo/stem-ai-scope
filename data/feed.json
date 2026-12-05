@@ -1,6 +1,347 @@
 {
- "generated": "2026-12-04T19:08:09+00:00",
+ "generated": "2026-12-05T18:48:05+00:00",
  "items": [
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Remembering Ikuo Oshima",
+   "url": "https://nunatsiaq.com/stories/article/remembering-ikuo-oshima/",
+   "date": "2026-12-05T15:30:26+00:00",
+   "summary": "On Sept. 8 of this year, a great man passed away at Utoqaat Illuat, the elders’ home in Qaanaaq, northern Greenland. He was Ikuo Oshima and he was well known far beyond the small Inughuit community in northern Greenland."
+  },
+  {
+   "source": "geist",
+   "source_name": "Michael Geist (law & tech policy)",
+   "category": "policy",
+   "region": "Canada",
+   "type": "blog",
+   "title": "Removing the Guardrails: Government Rejects Necessary and Proportionate Standard for Bill C-22 Metadata Retention",
+   "url": "https://www.michaelgeist.ca/2026/12/removing-the-guardrails-government-rejects-necessary-and-proportionate-standard-for-bill-c-22-metadata-retention/?utm_source=rss&utm_medium=rss&utm_campaign=removing-the-guardrails-government-rejects-necessary-and-proportionate-standard-for-bill-c-22-metadata-retention",
+   "date": "2026-12-05T14:52:53+00:00",
+   "summary": "The government has responded to the Senate’s amendments to Bill C-22 by indicating it plans to reject the most important safeguard that senators added to the lawful access bill. In a motion placed on notice late Friday by Public Safety Minister Gary Anandasangaree, the government opposes the requirement that cabinet b…"
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "News quiz Dec. 5 | Struggles for reliable power, water and affordable food",
+   "url": "https://nunatsiaq.com/stories/article/news-quiz-dec-5-struggles-for-reliable-power-water-and-affordable-food/",
+   "date": "2026-12-05T14:30:49+00:00",
+   "summary": "Since the holiday season is upon us, it’s imperative to keep our brains sharp. Test your knowledge of current events with this edition of our news quiz. Let’s get rolling! 1."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Nutrition North still a subsidy program despite ‘reforms’",
+   "url": "https://nunatsiaq.com/stories/article/nutrition-north-still-a-subsidy-program-despite-reforms/",
+   "date": "2026-12-05T13:30:13+00:00",
+   "summary": "Maybe it’s too soon to tell, but it appears changes to the Nutrition North Canada program aren’t the major overhaul critics started calling for more than three years ago."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Milk From Western Beef",
+   "url": "https://hyperallergic.com/milk-from-western-beef/",
+   "date": "2026-12-05T11:00:00+00:00",
+   "summary": "Best art films of the year, dispatches from Miami Art Week, the young women who prefigured the Hudson River School, and why did the US stop tracking its creative industry?"
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Chiefs organization says Manitoba’s takeover of largest child welfare service heading to court",
+   "url": "https://www.aptnnews.ca/national-news/chiefs-organization-says-manitobas-takeover-of-largest-child-welfare-service-heading-to-court/",
+   "date": "2026-12-05T03:18:15+00:00",
+   "summary": "The Southern Chiefs’ Organization (SCO) says it plans on challenging Manitoba’s decision to appoint an... The post Chiefs organization says Manitoba’s takeover of largest child welfare service heading to court appeared first on APTN News ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Kwantlen Polytechnic University - KPU receives STEAM Big! Award for community science outreach",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1232373/kpu-receives-steam-big-award-for-community-science-outreach.html",
+   "date": "2026-12-05T00:00:00+00:00",
+   "summary": "Kwantlen Polytechnic University (KPU) is being recognized for its longstanding commitment to connecting local communities with science, technology, engineering, arts and mathematics (STEAM).Th. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Concordia University - Montreal police say reported Concordia University mass shooting threat unfounded",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1232276/montreal-police-say-reported-concordia-university-mass-shooting-threat-unfounded.html",
+   "date": "2026-12-05T00:00:00+00:00",
+   "summary": "Concordia University - Montreal police say reported Concordia University mass shooting threat unfounded"
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Memorial University - Dr. David Murrin appointed to deputy provost (Marine Institute)",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1232425/dr-david-murrin-appointed-to-deputy-provost-marine-institute-.html",
+   "date": "2026-12-05T00:00:00+00:00",
+   "summary": "Dr. David Murrin has been appointed deputy provost (Marine Institute) and executive director (professional and continuing education), effective Jan. 11, 2027, for a five-year term.Dr. David Murr. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Memorial University of Newfoundland - Dr. Julie Pitcher Giles appointed deputy provost (Grenfell and Labrador campuses)",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1232426/dr-julie-pitcher-giles-appointed-deputy-provost-grenfell-and-labrador-campuses-.html",
+   "date": "2026-12-05T00:00:00+00:00",
+   "summary": "Dr. Julie Pitcher Giles has been appointed deputy provost (Grenfell and Labrador campuses) effective January 1, 2027, for a two-year term.The Board of Regents approved the appointment at its Dec. . . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Memorial University - Dr. Angie Clarke appointed university registrar",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1232427/dr-angie-clarke-appointed-university-registrar.html",
+   "date": "2026-12-05T00:00:00+00:00",
+   "summary": "Dr. Angie Clarke has been appointed university registrar effective today, Dec. 3, 2026.The Board of Regents approved the appointment at its Dec. 2 meeting. Dr. Angie Clarke. Photo: Krista . . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Brock University - Students, faculty celebrated for research excellence",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1231991/students-faculty-celebrated-for-research-excellence.html",
+   "date": "2026-12-05T00:00:00+00:00",
+   "summary": "Brock University's 2026 research achievements and the faculty and students who made them possible were in the spotlight on Tuesday, Dec. 1.The annual Celebrating Research Excellence event, hos. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Confederation College - Confederation College alumnus receives 2026 Premier",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1232134/confederation-college-alumnus-receives-2026-premier-s-award.html",
+   "date": "2026-12-05T00:00:00+00:00",
+   "summary": "Confederation College alumnus Titus Semple, CEO of Semple Enterprises, has received a 2026 Premier's Award in recognition of his achievements as an entrepreneur, business leader and community advo. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "St. Clair College - St. Clair College alumnus and Rock Developments CEO among 2026 Premier",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1232135/st-clair-college-alumnus-and-rock-developments-ceo-among-2026-premier-s-award-winners.html",
+   "date": "2026-12-05T00:00:00+00:00",
+   "summary": "A highly accomplished real estate developer and St. Clair College Business Marketing graduate is now a recipient of the prestigious Premier's Award.Rocco Tullio, who graduated from St. Clair. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Cambrian College - Two Cambrian College Graduates Named Premier",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1231887/two-cambrian-college-graduates-named-premier-s-awards-recipients.html",
+   "date": "2026-12-05T00:00:00+00:00",
+   "summary": "Two graduates of Cambrian College's Graphic Design program are being honoured with one of Ontario's most prestigious college alumni awards.Jennifer Taback and Meggan Van Harten of . . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Northwestern Polytechnic - NWP launches new Instrumentation Engineering Technology Diploma",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1232338/nwp-launches-new-instrumentation-engineering-technology-diploma.html",
+   "date": "2026-12-05T00:00:00+00:00",
+   "summary": "Northwestern Polytechnic (NWP) is expanding its technology programming with the launch of a new two-year Instrumentation Engineering Technology Diploma, with applications now open for Fall 2027.. . ."
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "APTN Nouvelles nationales – 4 décember 2026",
+   "url": "https://www.aptnnews.ca/featured/aptn-nouvelles-nationales-4-december-2026/",
+   "date": "2026-12-04T23:37:01+00:00",
+   "summary": "Ce soir, à APTN Nouvelles nationales, la gouverneur général du Canada visite Wendake. Et l’entreprise... The post APTN Nouvelles nationales – 4 décember 2026 appeared first on APTN News ."
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Keeseekoose First Nation woman one of two dead, seven injured in multi-vehicle crash on rural Saskatchewan highway",
+   "url": "https://www.aptnnews.ca/national-news/keeseekoose-first-nation-woman-one-of-two-dead-seven-injured-in-multi-vehicle-crash-on-rural-saskatchewan-highway/",
+   "date": "2026-12-04T23:21:50+00:00",
+   "summary": "Two people died and seven were injured after a highway crash in rural Saskatchewan, RCMP... The post Keeseekoose First Nation woman one of two dead, seven injured in multi-vehicle crash on rural Saskatchewan highway appeared first on APTN News ."
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "‘Touching the edges’: First Nations and advocates say Bill C-39 dilutes rights and safeguards",
+   "url": "https://www.aptnnews.ca/national-news/touching-the-edges-first-nations-and-advocates-say-bill-c-39-dilutes-rights-and-safeguards/",
+   "date": "2026-12-04T22:53:49+00:00",
+   "summary": "Some First Nations, lawyers and environmental experts are rejecting government claims that Bill C-39 leaves... The post ‘Touching the edges’: First Nations and advocates say Bill C-39 dilutes rights and safeguards appeared first on APTN News ."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Rankin Inlet requests generators under state of emergency",
+   "url": "https://nunatsiaq.com/stories/article/rankin-inlet-requests-generators-under-state-of-emergency/",
+   "date": "2026-12-04T22:31:57+00:00",
+   "summary": "The Hamlet of Rankin Inlet has requested the territorial government fly in generators as it enters day two of a local state of emergency, says senior administrative officer Darren Flynn."
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Proposed bill in Ontario will raise fines for road blockades, but can First Nations be barred from protesting on Treaty land?",
+   "url": "https://www.aptnnews.ca/national-news/proposed-ontario-law-will-raise-fines-for-roadblocks-done-in-protest-but-can-first-nations-be-evicted-from-treaty-land/",
+   "date": "2026-12-04T22:19:00+00:00",
+   "summary": "Indigenous land defenders and lawyers say that a proposed law in Ontario will mean harsher... The post Proposed bill in Ontario will raise fines for road blockades, but can First Nations be barred from protesting on Treaty land? appeared first on APTN News ."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Rankin Inlet ‘rolling with the punches’ during power outages",
+   "url": "https://nunatsiaq.com/stories/article/rankin-inlet-rolling-with-the-punches-during-power-outages/",
+   "date": "2026-12-04T22:13:20+00:00",
+   "summary": "Rankin Inlet resident Bernadette Tattuinee’s family is not putting up a Christmas tree this winter, but it’s not for lack of festive spirit."
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Manitoba government to take control of Southern First Nations Network of Care",
+   "url": "https://www.aptnnews.ca/national-news/manitoba-government-to-take-control-of-southern-first-nations-network-of-care/",
+   "date": "2026-12-04T22:12:27+00:00",
+   "summary": "Manitoba’s Families Minister says the government has lost faith in the ability of the Southern... The post Manitoba government to take control of Southern First Nations Network of Care appeared first on APTN News ."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "City of Iqaluit raises Greenland flag",
+   "url": "https://nunatsiaq.com/stories/article/city-of-iqaluit-raises-greenland-flag/",
+   "date": "2026-12-04T21:00:01+00:00",
+   "summary": "The Greenland flags swaying outside the Arctic Winter Games and Arnaitok arenas will be taken down this weekend, says the City of Iqaluit’s economic development officer."
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Canada, N.L. responsible for system that led to Innu kids’ deaths in care: Inquiry",
+   "url": "https://www.aptnnews.ca/national-news/canada-n-l-responsible-for-system-that-led-to-innu-kids-deaths-in-care-inquiry/",
+   "date": "2026-12-04T20:52:45+00:00",
+   "summary": "A sweeping public inquiry has concluded that failures by the Canadian and Newfoundland and Labrador... The post Canada, N.L. responsible for system that led to Innu kids’ deaths in care: Inquiry appeared first on APTN News ."
+  },
+  {
+   "source": "betakit",
+   "source_name": "BetaKit",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Enabled Talent rolls out its inclusive employment platform to international markets",
+   "url": "https://betakit.com/enabled-talent-rolls-out-its-inclusive-employment-platform-to-international-markets/",
+   "date": "2026-12-04T20:48:34+00:00",
+   "summary": "Ontario company plans to launch projects in Europe and the Middle East next year. The post Enabled Talent rolls out its inclusive employment platform to international markets first appeared on BetaKit ."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Amazon, Food Banks Canada and Canadian North partner to ship donated food to Iqaluit",
+   "url": "https://nunatsiaq.com/stories/article/amazon-food-banks-canada-and-canadian-north-partner-to-ship-donated-food-to-iqaluit/",
+   "date": "2026-12-04T20:28:29+00:00",
+   "summary": "More than 10,000 pounds (approximately 4,500 kilograms) of donated food, equivalent to 10,000 meals, has been shipped to Iqaluit from Ottawa since June through a partnership among Amazon, Food Banks Canada and Canadian North."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Artists Withdraw Work From Pioneer Works in Protest of Palantir Party",
+   "url": "https://hyperallergic.com/artists-withdraw-work-from-pioneer-works-in-protest-of-palantir-party/",
+   "date": "2026-12-04T20:01:58+00:00",
+   "summary": "The Brooklyn arts nonprofit is drawing ire from community members for hosting a tech company responsible for the “global erosion of civil liberties and the infrastructure of modern warfare.”"
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "No timeline for end of power conservation in Rankin Inlet: QEC president",
+   "url": "https://nunatsiaq.com/stories/article/no-timeline-for-end-of-power-conservation-in-rankin-inlet-qec-president/",
+   "date": "2026-12-04T19:56:20+00:00",
+   "summary": "Qulliq Energy Corp. has no timeline for a return to normalcy in Rankin Inlet where half of the community’s power generators remain out of service after a week of power disruptions."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "10 Exhibitions to See in Upstate New York this December",
+   "url": "https://hyperallergic.com/10-exhibitions-to-see-in-upstate-new-york-this-december/",
+   "date": "2026-12-04T19:33:53+00:00",
+   "summary": "A Surrealist feast by Laleh Khorramian, lavish paintings by self-taught artist Hugo McCloud, iridescent ceramics by Julia Kunin, and more."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Legislative assembly illuminates Iqaluit",
+   "url": "https://nunatsiaq.com/stories/article/legislative-assembly-illuminates-iqaluit/",
+   "date": "2026-12-04T18:30:21+00:00",
+   "summary": ""
+  },
   {
    "source": "amii",
    "source_name": "Amii – Updates & Insights",
@@ -79,6 +420,17 @@
    "summary": "“I flit between different jobs — mold making, sanding, applying patterned carpet pieces.”"
   },
   {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "ᐃᓱᒪᒃᒧᑦ ᐋᓐᓂᐊᖃᖅᑕᐃᓕᓂᕐᒧᑦ ᐃᑲᔫᑎᓂ ᐱᑕᖃᕆᐊᓕᒃ ᐃᓚᒋᔭᐅᔪᓄᑦ: ᖃᐅᔨᓇᓱᒃᑐᑦ ᐃᖅᑲᖅᑐᐃᕕᒃᑯᑦ",
+   "url": "https://nunatsiaq.com/stories/article/jury-more-mental-health-support-needed-for-victims-familes-inuk/",
+   "date": "2026-12-04T15:30:37+00:00",
+   "summary": "For the English version of this story, please see Father of man killed by police testifies at inquest."
+  },
+  {
    "source": "betakit",
    "source_name": "BetaKit",
    "category": "policy",
@@ -99,6 +451,28 @@
    "url": "https://www.michaelgeist.ca/2026/12/i-obviously-believe-it-can-senate-passes-bill-c-22-after-rejecting-an-encryption-safeguard-as-both-unnecessary-and-harmful-to-lawful-access/?utm_source=rss&utm_medium=rss&utm_campaign=i-obviously-believe-it-can-senate-passes-bill-c-22-after-rejecting-an-encryption-safeguard-as-both-unnecessary-and-harmful-to-lawful-access",
    "date": "2026-12-04T13:46:25+00:00",
    "summary": "The Senate passed Bill C-22 yesterday by a vote of 58 to 6 with three abstentions, sending the lawful access bill back to the House of Commons with only modest amendments. On the final day of debate , Senator Yuen Pau Woo made one last attempt at adding an encryption safeguard, proposing to amend the bill’s decryption…"
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Nunavik health board promotes community initiatives during activism campaign",
+   "url": "https://nunatsiaq.com/stories/article/nunavik-health-board-promotes-community-initiatives-during-activism-campaign/",
+   "date": "2026-12-04T13:30:59+00:00",
+   "summary": "T"
+  },
+  {
+   "source": "afrotech",
+   "source_name": "AfroTech",
+   "category": "black",
+   "region": "International",
+   "type": "news",
+   "title": "St. Louis Nonprofit Where Students Run A Coffee Business To Help Fund Trips Abroad Gets Support From 'A Different World' Star Cornell Young IV - AfroTech",
+   "url": "https://afrotech.com/st-louis-nonprofit-student-coffee-business-cornell-young-iv-support",
+   "date": "2026-12-04T13:04:46+00:00",
+   "summary": "AfroTech Culture unveils the vision behind the platform, affording St. Louis students the opportunity to see the world."
   },
   {
    "source": "afrotech",
@@ -277,116 +651,6 @@
    "summary": "The Government of Québec’s French-language commissioner Benoît Dubreuil is calling for restrictions on English-language universities in QC. Dubreuil made several recommendations, including caps on enrolment at McGill University, Concordia University, and Bishop’s University. He also recommended redirecting some intern…"
   },
   {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Kwantlen Polytechnic University - KPU receives STEAM Big! Award for community science outreach",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1232373/kpu-receives-steam-big-award-for-community-science-outreach.html",
-   "date": "2026-12-04T00:00:00+00:00",
-   "summary": "Kwantlen Polytechnic University (KPU) is being recognized for its longstanding commitment to connecting local communities with science, technology, engineering, arts and mathematics (STEAM).Th. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Concordia University - Montreal police say reported Concordia University mass shooting threat unfounded",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1232276/montreal-police-say-reported-concordia-university-mass-shooting-threat-unfounded.html",
-   "date": "2026-12-04T00:00:00+00:00",
-   "summary": "Concordia University - Montreal police say reported Concordia University mass shooting threat unfounded"
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Memorial University - Dr. David Murrin appointed to deputy provost (Marine Institute)",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1232425/dr-david-murrin-appointed-to-deputy-provost-marine-institute-.html",
-   "date": "2026-12-04T00:00:00+00:00",
-   "summary": "Dr. David Murrin has been appointed deputy provost (Marine Institute) and executive director (professional and continuing education), effective Jan. 11, 2027, for a five-year term.Dr. David Murr. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Memorial University of Newfoundland - Dr. Julie Pitcher Giles appointed deputy provost (Grenfell and Labrador campuses)",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1232426/dr-julie-pitcher-giles-appointed-deputy-provost-grenfell-and-labrador-campuses-.html",
-   "date": "2026-12-04T00:00:00+00:00",
-   "summary": "Dr. Julie Pitcher Giles has been appointed deputy provost (Grenfell and Labrador campuses) effective January 1, 2027, for a two-year term.The Board of Regents approved the appointment at its Dec. . . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Memorial University - Dr. Angie Clarke appointed university registrar",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1232427/dr-angie-clarke-appointed-university-registrar.html",
-   "date": "2026-12-04T00:00:00+00:00",
-   "summary": "Dr. Angie Clarke has been appointed university registrar effective today, Dec. 3, 2026.The Board of Regents approved the appointment at its Dec. 2 meeting. Dr. Angie Clarke. Photo: Krista . . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Brock University - Students, faculty celebrated for research excellence",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1231991/students-faculty-celebrated-for-research-excellence.html",
-   "date": "2026-12-04T00:00:00+00:00",
-   "summary": "Brock University's 2026 research achievements and the faculty and students who made them possible were in the spotlight on Tuesday, Dec. 1.The annual Celebrating Research Excellence event, hos. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Confederation College - Confederation College alumnus receives 2026 Premier",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1232134/confederation-college-alumnus-receives-2026-premier-s-award.html",
-   "date": "2026-12-04T00:00:00+00:00",
-   "summary": "Confederation College alumnus Titus Semple, CEO of Semple Enterprises, has received a 2026 Premier's Award in recognition of his achievements as an entrepreneur, business leader and community advo. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "St. Clair College - St. Clair College alumnus and Rock Developments CEO among 2026 Premier",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1232135/st-clair-college-alumnus-and-rock-developments-ceo-among-2026-premier-s-award-winners.html",
-   "date": "2026-12-04T00:00:00+00:00",
-   "summary": "A highly accomplished real estate developer and St. Clair College Business Marketing graduate is now a recipient of the prestigious Premier's Award.Rocco Tullio, who graduated from St. Clair. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Cambrian College - Two Cambrian College Graduates Named Premier",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1231887/two-cambrian-college-graduates-named-premier-s-awards-recipients.html",
-   "date": "2026-12-04T00:00:00+00:00",
-   "summary": "Two graduates of Cambrian College's Graphic Design program are being honoured with one of Ontario's most prestigious college alumni awards.Jennifer Taback and Meggan Van Harten of . . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Northwestern Polytechnic - NWP launches new Instrumentation Engineering Technology Diploma",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1232338/nwp-launches-new-instrumentation-engineering-technology-diploma.html",
-   "date": "2026-12-04T00:00:00+00:00",
-   "summary": "Northwestern Polytechnic (NWP) is expanding its technology programming with the launch of a new two-year Instrumentation Engineering Technology Diploma, with applications now open for Fall 2027.. . ."
-  },
-  {
    "source": "oecd-ai",
    "source_name": "OECD.AI Policy Observatory blog",
    "category": "policy",
@@ -453,6 +717,17 @@
    "summary": "The Schwartz Reisman Institute for Technology and Society has launched its call for graduate fellows, open to all University of Toronto graduate students whose research explores the social impacts of new technologies. The deadline for applications is February 7, 2027."
   },
   {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Suicide prevention rally draws crowd in Iqaluit",
+   "url": "https://nunatsiaq.com/stories/article/suicide-prevention-rally-draws-crowd-in-iqaluit/",
+   "date": "2026-12-03T21:27:07+00:00",
+   "summary": "More than 20 Iqaluit residents gathered at the Four Corners intersection Thursday to rally for suicide prevention. The event, organized by Imaruittuq Angutimarik, took place from 12:45 p.m. to 1:15 p.m."
+  },
+  {
    "source": "hyperallergic",
    "source_name": "Hyperallergic",
    "category": "creative",
@@ -484,17 +759,6 @@
    "url": "https://hyperallergic.com/mona-chalabi-named-first-artist-in-residence-at-nyc-mayors-office/",
    "date": "2026-12-03T21:05:33+00:00",
    "summary": "The Iraqi-British data journalist and illustrator will help visualize the scale of the city’s affordability crisis and the Mamdani administration’s plans to reduce costs."
-  },
-  {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Nunavut’s family services department, advocate at odds over child welfare manual",
-   "url": "https://www.aptnnews.ca/national-news/nunavut-family-services-department-advocate-at-odds-over-child-welfare-manual/",
-   "date": "2026-12-03T20:58:43+00:00",
-   "summary": "DFS requests minor corrections to APTN’s reporting, but does not comment on reports of department’s dysfunction. The post Nunavut’s family services department, advocate at odds over child welfare manual appeared first on APTN News ."
   },
   {
    "source": "hyperallergic",
@@ -530,15 +794,15 @@
    "summary": ""
   },
   {
-   "source": "aptn",
-   "source_name": "APTN News",
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
    "category": "indigenous",
    "region": "Canada",
    "type": "news",
-   "title": "Government’s bill to speed up projects, remove environmental protections, to come up for vote today",
-   "url": "https://www.aptnnews.ca/national-news/bill-c-39-to-be-voted-on-in-house-of-commons-thursday/",
-   "date": "2026-12-03T19:40:44+00:00",
-   "summary": "Liberal MP says chiefs in Atlantic Canada haven’t reached out to him about C-39. The post Government’s bill to speed up projects, remove environmental protections, to come up for vote today appeared first on APTN News ."
+   "title": "Co-op warehouse expansion unveiled in Montreal",
+   "url": "https://nunatsiaq.com/stories/article/co-op-warehouse-expansion-unveiled-in-montreal/",
+   "date": "2026-12-03T19:37:14+00:00",
+   "summary": "Board members of the Federation of Northern Quebec Co-operatives were in Montreal Wednesday for the inauguration of a new, $26.5-million warehouse that will service stores across Nunavik."
   },
   {
    "source": "betakit",
@@ -574,26 +838,26 @@
    "summary": ""
   },
   {
-   "source": "aptn",
-   "source_name": "APTN News",
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
    "category": "indigenous",
    "region": "Canada",
    "type": "news",
-   "title": "Alberta fatality inquiry to look into the death of Blood Tribe member Jon Wells",
-   "url": "https://www.aptnnews.ca/featured/alberta-fatality-inquiry-to-look-into-the-death-of-blood-tribe-member-jon-wells/",
-   "date": "2026-12-03T18:25:58+00:00",
-   "summary": "But if proposed legislation passes, mandatory inquiries for future in-custody deaths such as Wells will end The post Alberta fatality inquiry to look into the death of Blood Tribe member Jon Wells appeared first on APTN News ."
+   "title": "Lessons in strumming",
+   "url": "https://nunatsiaq.com/stories/article/lessons-in-strumming/",
+   "date": "2026-12-03T18:30:08+00:00",
+   "summary": ""
   },
   {
-   "source": "afrotech",
-   "source_name": "AfroTech",
-   "category": "black",
-   "region": "International",
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
    "type": "news",
-   "title": "Emma Grede Is Still A Believer In Unpaid Internships, Here’s Why - AfroTech",
-   "url": "https://afrotech.com/emma-grede-is-still-a-believer-in-unpaid-internships",
-   "date": "2026-12-03T18:12:13+00:00",
-   "summary": "Emma Grede is still a believer in unpaid internships even though many college students are struggling to find jobs."
+   "title": "GN declares territorial state of emergency to deal with Rankin Inlet power outage",
+   "url": "https://nunatsiaq.com/stories/article/gn-declares-territorial-state-of-emergency-to-deal-with-rankin-inlet-power-outage/",
+   "date": "2026-12-03T18:11:58+00:00",
+   "summary": "Updated on Friday, Dec. 4, 2026 at 9 p.m. The Government of Nunavut declared a territorial state of emergency in Rankin Inlet, where residents have been struggling with power outages for nearly a week."
   },
   {
    "source": "conversation-ca-ai",
@@ -638,39 +902,6 @@
    "url": "https://hyperallergic.com/fully-funded-graduate-programs-in-the-arts-available-at-tcu/",
    "date": "2026-12-03T16:00:00+00:00",
    "summary": "Strengthen your work and elevate your career with the TCU School of Art’s graduate programs in Art History and Studio Art."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Major Met Exhibition to Set Sail Across Ancient Greece",
-   "url": "https://hyperallergic.com/major-met-exhibition-to-set-sail-across-ancient-greece/",
-   "date": "2026-12-03T15:51:51+00:00",
-   "summary": "“Across Wine-Dark Seas” will bring together works from 29 international lenders, spanning the Vatican Museums and the National Museum of Serbia."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "15 Shows to See in Los Angeles This Winter",
-   "url": "https://hyperallergic.com/15-shows-to-see-in-los-angeles-this-winter/",
-   "date": "2026-12-03T15:45:00+00:00",
-   "summary": "Cecilia Vicuña’s monumental quipus, Fred Wilson’s archive of Blackness, Ali Eyal’s interventions in imperial landscape painting, Lita Albuquerque’s celestial earthworks, Carlos Castro Arias’s beaded “vandalism,” and more."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Hyperallergic's 2026 Art World Wrapped",
-   "url": "https://hyperallergic.com/hyperallergics-2026-art-world-wrapped/",
-   "date": "2026-12-03T15:15:00+00:00",
-   "summary": "Find the answers to your art world age, what your top five artspeak buzzwords were, and your latent conspiracy that there may be more than one Hans Ulrich Obrist."
   },
   {
    "source": "betakit",
@@ -783,17 +1014,6 @@
    "summary": "Canadian founders increasingly choose home over Europe. Al Vigier argues headquarters aren't the full story. The post More Canadian founders are building at home. The next question is where they sell first appeared on BetaKit ."
   },
   {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "‘We have to mobilize’: Grassroots movement calls for more action on tackling addictions crisis in Yukon",
-   "url": "https://www.aptnnews.ca/national-news/we-have-to-mobilize-grassroots-movement-calls-for-more-action-on-tackling-addictions-crisis-in-yukon/",
-   "date": "2026-12-02T23:59:37+00:00",
-   "summary": "Concerns over overdose deaths prompt community gathering The post ‘We have to mobilize’: Grassroots movement calls for more action on tackling addictions crisis in Yukon appeared first on APTN News ."
-  },
-  {
    "source": "conversation-ca-ai",
    "source_name": "The Conversation Canada – AI",
    "category": "policy",
@@ -825,17 +1045,6 @@
    "url": "https://betakit.com/cyberattack-monday/",
    "date": "2026-12-02T22:00:00+00:00",
    "summary": "Plus: Warren Buffett’s Canadian successor. The post Cyber(attack) Monday first appeared on BetaKit ."
-  },
-  {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "York Landing Elder stranded in northern Manitoba, feels abandoned by his community and federal government",
-   "url": "https://www.aptnnews.ca/national-news/york-landing-elder-stranded-in-northern-manitoba-feels-abandoned-by-his-community-and-federal-government/",
-   "date": "2026-12-02T20:45:13+00:00",
-   "summary": "Correction: The original version of this story said that Elder Eric Beardy from York Landing... The post York Landing Elder stranded in northern Manitoba, feels abandoned by his community and federal government appeared first on APTN News ."
   },
   {
    "source": "betakit",
@@ -970,17 +1179,6 @@
    "summary": "Ravi Vakil. Photo credit: Andrew Brodhead. By Taylor Kubota In September, OpenAI announced that it had used autonomous agents to solve one of the $1 million Millennium Prize Problems posed by the Clay Mathematics Institute. If it holds up, this is a momentous occasion for math and for AI. This advance and other simila…"
   },
   {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Indigenous physicians association urges Parliament to reject Bill C-39",
-   "url": "https://www.aptnnews.ca/national-news/indigenous-physicians-association-urges-parliament-to-reject-bill-c-39/",
-   "date": "2026-12-02T11:00:04+00:00",
-   "summary": "‘Our communities are not sacrifice zones’ says open letter. The post Indigenous physicians association urges Parliament to reject Bill C-39 appeared first on APTN News ."
-  },
-  {
    "source": "betakit",
    "source_name": "BetaKit",
    "category": "policy",
@@ -1001,17 +1199,6 @@
    "url": "https://theconversation.com/anthropics-ai-has-poked-new-holes-in-global-cyber-security-how-worried-should-we-be-298001",
    "date": "2026-12-02T01:18:26+00:00",
    "summary": "For now, the risks are entirely theoretical – but they show our preparations for a post-quantum world need to be revised."
-  },
-  {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Federal government announces overhaul to Nutrition North Canada",
-   "url": "https://www.aptnnews.ca/national-news/federal-government-announces-overhaul-to-nutrition-north-canada/",
-   "date": "2026-12-01T23:40:14+00:00",
-   "summary": "Program will still subsidize retailers rather than consumers but seeks to develop a ‘food economy’ in the North The post Federal government announces overhaul to Nutrition North Canada appeared first on APTN News ."
   },
   {
    "source": "betakit",
@@ -1045,17 +1232,6 @@
    "url": "https://ecampusontario.ca/ecampusontario-welcomes-ontarios-ai-industrial-strategy/",
    "date": "2026-12-01T20:05:08+00:00",
    "summary": "Province targets 115,000 new AI jobs by 2031; eCampusOntario and its 58 member institutions say they are ready to help drive adoption, skills and commercialization TORONTO, December 1, 2026 — eCampusOntario today welcomed the Ontario government’s new AI Industrial Strategy and Data Centre Playbook, saying the province…"
-  },
-  {
-   "source": "betakit",
-   "source_name": "BetaKit",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Shopify records 24 percent increase in Black Friday Cyber Monday sales, thanks in part to AI",
-   "url": "https://betakit.com/shopify-records-24-percent-increase-in-black-friday-cyber-monday-sales-thanks-in-part-to-ai/",
-   "date": "2026-12-01T19:57:21+00:00",
-   "summary": "E-commerce platform recorded more than $18 billion in sales over the weekend. The post Shopify records 24 percent increase in Black Friday Cyber Monday sales, thanks in part to AI first appeared on BetaKit ."
   },
   {
    "source": "ainow",
@@ -1503,8 +1679,8 @@
    "category": "community",
    "region": "Canada",
    "type": "blog",
-   "title": "« La Bataille de l'IA » : l'Obvia outille plus de 175 militantes de la FIQ",
-   "url": "https://www.obvia.ca/actualites/la-bataille-de-lia-lobvia-outille-plus-de-175-militantes-de-la-fiq",
+   "title": "« La Bataille de l'IA » : l'Obvia outille plus de 175 militants de la FIQ",
+   "url": "https://www.obvia.ca/actualites/la-bataille-de-lia-lobvia-outille-plus-de-175-militants-de-la-fiq",
    "date": "2026-11-27T12:00:00+00:00",
    "summary": "Cette activité participative visait à outiller les militantes pour mieux comprendre les systèmes d'IA et les enjeux sociétaux, éthiques et environnementaux qu’ils soulèvent, tout en développant leur capacité à exercer un regard critique sur ces technologies."
   },
@@ -1870,17 +2046,6 @@
    "url": "https://www.youtube.com/watch?v=DdfUKoB2Tq0",
    "date": "2026-11-23T18:28:22+00:00",
    "summary": "Watch Philippe Beaudoin explore a controversial question in artificial intelligence: should AI agents use emotion words? Discover how \"phenomenal reports\" could fundamentally improve multi-agent collaboration and human-AI interaction. Traditionally, AI agents are trained to avoid \"phenomenal verbs\"—like expressing sad…"
-  },
-  {
-   "source": "geist",
-   "source_name": "Michael Geist (law & tech policy)",
-   "category": "policy",
-   "region": "Canada",
-   "type": "blog",
-   "title": "The Law Bytes Podcast, Episode 284: Lawful Access Comes to the Senate – My Appearance on Bill C-22 Before the Senate National Security Committee",
-   "url": "https://www.michaelgeist.ca/2026/11/the-law-bytes-podcast-episode-284-lawful-access-comes-to-the-senate-my-appearance-on-bill-c-22-before-the-senate-national-security-committee/?utm_source=rss&utm_medium=rss&utm_campaign=the-law-bytes-podcast-episode-284-lawful-access-comes-to-the-senate-my-appearance-on-bill-c-22-before-the-senate-national-security-committee",
-   "date": "2026-11-23T13:00:05+00:00",
-   "summary": "The Senate National Security Committee’s study of Bill C-22 , the lawful access bill, wraps up this week with a clause-by-clause review set for Tuesday afternoon. I was grateful for an invitation to appear, and I did last week on a panel with Leah West and Aaron Shull . This week’s Law Bytes podcast episode goes insid…"
   },
   {
    "source": "aihub",
@@ -2475,6 +2640,17 @@
    "url": "https://brief.montrealethics.ai/p/the-ai-ethics-brief-203-power-fracture",
    "date": "2026-11-10T15:03:09+00:00",
    "summary": "Introducing the State of AI Ethics Report, Volume 8 (2026)"
+  },
+  {
+   "source": "ctf",
+   "source_name": "Canadian Teachers' Federation",
+   "category": "education",
+   "region": "Canada",
+   "type": "blog",
+   "title": "CTF/FCE Overview: Analysis of the 2026 Federal Budget",
+   "url": "https://www.ctf-fce.ca/ctf-fce-overview-analysis-of-the-2026-federal-budget/",
+   "date": "2026-11-10T14:30:21+00:00",
+   "summary": "Federal Budget 2026 falls short of recognizing public education as a cornerstone of Canada’s economic prosperity and national resilience. The post CTF/FCE Overview: Analysis of the 2026 Federal Budget appeared first on CTF-FCE ."
   },
   {
    "source": "maiei",
@@ -3192,6 +3368,17 @@
    "summary": "Boozhoo News River Readers, It’s a short work week for many folks due to the Canadian statutory holiday this past Monday. It’s also a season of adjusting our thermostats and pulling on our sweaters as the 🌡️ temperatures and the 🍂 leaves drop. A friendly reminder our annual Indigenous youth scholarship application is …"
   },
   {
+   "source": "ctf",
+   "source_name": "Canadian Teachers' Federation",
+   "category": "education",
+   "region": "Canada",
+   "type": "blog",
+   "title": "CTF/FCE concerned National AI Literacy Initiative puts adoption before safety",
+   "url": "https://www.ctf-fce.ca/national-ai-literacy-initiative/",
+   "date": "2026-10-14T12:00:00+00:00",
+   "summary": "Educators, students, and families should define terms of engagement in K-12 schools. The post CTF/FCE concerned National AI Literacy Initiative puts adoption before safety appeared first on CTF-FCE ."
+  },
+  {
    "source": "amii",
    "source_name": "Amii – Updates & Insights",
    "category": "institute",
@@ -3344,61 +3531,6 @@
    "url": "https://www.youtube.com/watch?v=7JYwx4fz6t0",
    "date": "2026-10-07T15:39:44+00:00",
    "summary": "Explore the intersection of intuitive physics and generative AI with Dr. Kelsey Allen. Learn how cognitive science is solving physical reasoning in modern machine learning in her talk, \"Minds and Machines: The Evolving Loop Between Cognitive Science and AI\". Why This Matters: Generative video models can create visuall…"
-  },
-  {
-   "source": "mila",
-   "source_name": "Mila – Quebec AI Institute (news)",
-   "category": "institute",
-   "region": "Canada",
-   "type": "blog",
-   "title": "Five Mila Members Appointed Canada-CIFAR AI Chairs | Mila",
-   "url": "https://mila.quebec/en/news/five-mila-members-appointed-canada-cifar-ai-chairs",
-   "date": "2026-10-06T18:27:12+00:00",
-   "summary": "Mila is proud to announce the appointment of five of its academic members as Canada CIFAR AI Chairs, including new chair appointments and one chair renewal."
-  },
-  {
-   "source": "cifar",
-   "source_name": "CIFAR News",
-   "category": "institute",
-   "region": "Canada",
-   "type": "blog",
-   "title": "What AI can teach us about human intelligence",
-   "url": "https://cifar.ca/cifarnews/2026/10/06/erin-grant/",
-   "date": "2026-10-06T15:21:51+00:00",
-   "summary": "Erin Grant, Canada CIFAR AI Chair at Amii, bridges computer science, psychology and neuroscience to uncover what makes human cognition unique Artificial intelligence research often […] The post What AI can teach us about human intelligence appeared first on CIFAR ."
-  },
-  {
-   "source": "cifar",
-   "source_name": "CIFAR News",
-   "category": "institute",
-   "region": "Canada",
-   "type": "blog",
-   "title": "How AI learns our biases — and how to fix it",
-   "url": "https://cifar.ca/cifarnews/2026/10/06/how-ai-learns-our-biases-and-how-to-fix-it/",
-   "date": "2026-10-06T15:17:47+00:00",
-   "summary": "Canada CIFAR AI Chairs Zhijing Jin and Hila Gonen on addressing gender bias in AI As AI becomes more integrated into everyday life, people are […] The post How AI learns our biases — and how to fix it appeared first on CIFAR ."
-  },
-  {
-   "source": "cifar",
-   "source_name": "CIFAR News",
-   "category": "institute",
-   "region": "Canada",
-   "type": "blog",
-   "title": "Canada’s AI network strengthens with new and renewed Canada CIFAR AI Chairs",
-   "url": "https://cifar.ca/cifarnews/2026/10/06/canadas-ai-network-strengthens-with-new-and-renewed-canada-cifar-ai-chairs/",
-   "date": "2026-10-06T15:05:05+00:00",
-   "summary": "CIFAR is pleased to announce seven Canada CIFAR AI Chairs — six new and one renewed — who will join the 149 Chairs appointed at […] The post Canada’s AI network strengthens with new and renewed Canada CIFAR AI Chairs appeared first on CIFAR ."
-  },
-  {
-   "source": "edcan",
-   "source_name": "EdCan Network",
-   "category": "education",
-   "region": "Canada",
-   "type": "blog",
-   "title": "New Partnership With Western University | EdCan Network",
-   "url": "https://www.edcan.ca/articles/new-partnership-with-western-university/",
-   "date": "2026-10-05T22:54:54+00:00",
-   "summary": "How can education systems make sound decisions today when the social, technological and economic conditions young people will encounter tomorrow are increasingly difficult to anticipate? A new Western University-led research […]"
   },
   {
    "source": "ajl",
