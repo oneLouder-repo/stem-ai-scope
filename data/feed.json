@@ -1,6 +1,149 @@
 {
- "generated": "2026-12-05T18:48:05+00:00",
+ "generated": "2026-12-06T18:44:40+00:00",
  "items": [
+  {
+   "source": "techpolicy",
+   "source_name": "Tech Policy Press",
+   "category": "policy",
+   "region": "International",
+   "type": "news",
+   "title": "Researchers Say Propaganda Doesn't Have to Persuade to Work",
+   "url": "https://techpolicy.press/researchers-say-propaganda-doesnt-have-to-persuade-to-work",
+   "date": "2026-12-06T14:00:00+00:00",
+   "summary": "These days, Russia's influence operations rarely try to change what people believe. They try to change what people talk about. A new paper in the Proceedings of the National Academy of Sciences measures how well that works. Researchers at Clemson University's Media Forensics Hub tracked fabricated stories about Ukrain…"
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Military mobilizes to help Rankin Inlet",
+   "url": "https://nunatsiaq.com/stories/article/military-mobilizes-to-help-rankin-inlet/",
+   "date": "2026-12-06T13:44:09+00:00",
+   "summary": "The Canadian Armed Forces are being mobilized to help the Government of Nunavut respond to Rankin Inlet’s ongoing power outages and to ensure “reliable electrical power” over the winter."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Kwantlen Polytechnic University - KPU receives STEAM Big! Award for community science outreach",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1232373/kpu-receives-steam-big-award-for-community-science-outreach.html",
+   "date": "2026-12-06T00:00:00+00:00",
+   "summary": "Kwantlen Polytechnic University (KPU) is being recognized for its longstanding commitment to connecting local communities with science, technology, engineering, arts and mathematics (STEAM).Th. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Concordia University - Montreal police say reported Concordia University mass shooting threat unfounded",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1232276/montreal-police-say-reported-concordia-university-mass-shooting-threat-unfounded.html",
+   "date": "2026-12-06T00:00:00+00:00",
+   "summary": "Concordia University - Montreal police say reported Concordia University mass shooting threat unfounded"
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Memorial University - Dr. David Murrin appointed to deputy provost (Marine Institute)",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1232425/dr-david-murrin-appointed-to-deputy-provost-marine-institute-.html",
+   "date": "2026-12-06T00:00:00+00:00",
+   "summary": "Dr. David Murrin has been appointed deputy provost (Marine Institute) and executive director (professional and continuing education), effective Jan. 11, 2027, for a five-year term.Dr. David Murr. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Memorial University of Newfoundland - Dr. Julie Pitcher Giles appointed deputy provost (Grenfell and Labrador campuses)",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1232426/dr-julie-pitcher-giles-appointed-deputy-provost-grenfell-and-labrador-campuses-.html",
+   "date": "2026-12-06T00:00:00+00:00",
+   "summary": "Dr. Julie Pitcher Giles has been appointed deputy provost (Grenfell and Labrador campuses) effective January 1, 2027, for a two-year term.The Board of Regents approved the appointment at its Dec. . . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Memorial University - Dr. Angie Clarke appointed university registrar",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1232427/dr-angie-clarke-appointed-university-registrar.html",
+   "date": "2026-12-06T00:00:00+00:00",
+   "summary": "Dr. Angie Clarke has been appointed university registrar effective today, Dec. 3, 2026.The Board of Regents approved the appointment at its Dec. 2 meeting. Dr. Angie Clarke. Photo: Krista . . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Brock University - Students, faculty celebrated for research excellence",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1231991/students-faculty-celebrated-for-research-excellence.html",
+   "date": "2026-12-06T00:00:00+00:00",
+   "summary": "Brock University's 2026 research achievements and the faculty and students who made them possible were in the spotlight on Tuesday, Dec. 1.The annual Celebrating Research Excellence event, hos. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Confederation College - Confederation College alumnus receives 2026 Premier",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1232134/confederation-college-alumnus-receives-2026-premier-s-award.html",
+   "date": "2026-12-06T00:00:00+00:00",
+   "summary": "Confederation College alumnus Titus Semple, CEO of Semple Enterprises, has received a 2026 Premier's Award in recognition of his achievements as an entrepreneur, business leader and community advo. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "St. Clair College - St. Clair College alumnus and Rock Developments CEO among 2026 Premier",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1232135/st-clair-college-alumnus-and-rock-developments-ceo-among-2026-premier-s-award-winners.html",
+   "date": "2026-12-06T00:00:00+00:00",
+   "summary": "A highly accomplished real estate developer and St. Clair College Business Marketing graduate is now a recipient of the prestigious Premier's Award.Rocco Tullio, who graduated from St. Clair. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Cambrian College - Two Cambrian College Graduates Named Premier",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1231887/two-cambrian-college-graduates-named-premier-s-awards-recipients.html",
+   "date": "2026-12-06T00:00:00+00:00",
+   "summary": "Two graduates of Cambrian College's Graphic Design program are being honoured with one of Ontario's most prestigious college alumni awards.Jennifer Taback and Meggan Van Harten of . . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Northwestern Polytechnic - NWP launches new Instrumentation Engineering Technology Diploma",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1232338/nwp-launches-new-instrumentation-engineering-technology-diploma.html",
+   "date": "2026-12-06T00:00:00+00:00",
+   "summary": "Northwestern Polytechnic (NWP) is expanding its technology programming with the launch of a new two-year Instrumentation Engineering Technology Diploma, with applications now open for Fall 2027.. . ."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Art Basel Miami Beach Protesters Demand End to City’s Investment in Israel",
+   "url": "https://hyperallergic.com/art-basel-miami-beach-protesters-demand-end-to-citys-investment-in-israel/",
+   "date": "2026-12-05T20:48:37+00:00",
+   "summary": "Boycotters say the fair takes up public resources as local infrastructure suffers, while Miami Beach continues to invest heavily in Israeli bonds."
+  },
   {
    "source": "nunatsiaq",
    "source_name": "Nunatsiaq News",
@@ -68,114 +211,15 @@
    "summary": "The Southern Chiefs’ Organization (SCO) says it plans on challenging Manitoba’s decision to appoint an... The post Chiefs organization says Manitoba’s takeover of largest child welfare service heading to court appeared first on APTN News ."
   },
   {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Kwantlen Polytechnic University - KPU receives STEAM Big! Award for community science outreach",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1232373/kpu-receives-steam-big-award-for-community-science-outreach.html",
+   "source": "cas",
+   "source_name": "Computing at School",
+   "category": "education",
+   "region": "UK",
+   "type": "blog",
+   "title": "AI Curriculum",
+   "url": "https://www.computingatschool.org.uk/forum-news-blogs/2026/december/ai-curriculum/",
    "date": "2026-12-05T00:00:00+00:00",
-   "summary": "Kwantlen Polytechnic University (KPU) is being recognized for its longstanding commitment to connecting local communities with science, technology, engineering, arts and mathematics (STEAM).Th. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Concordia University - Montreal police say reported Concordia University mass shooting threat unfounded",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1232276/montreal-police-say-reported-concordia-university-mass-shooting-threat-unfounded.html",
-   "date": "2026-12-05T00:00:00+00:00",
-   "summary": "Concordia University - Montreal police say reported Concordia University mass shooting threat unfounded"
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Memorial University - Dr. David Murrin appointed to deputy provost (Marine Institute)",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1232425/dr-david-murrin-appointed-to-deputy-provost-marine-institute-.html",
-   "date": "2026-12-05T00:00:00+00:00",
-   "summary": "Dr. David Murrin has been appointed deputy provost (Marine Institute) and executive director (professional and continuing education), effective Jan. 11, 2027, for a five-year term.Dr. David Murr. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Memorial University of Newfoundland - Dr. Julie Pitcher Giles appointed deputy provost (Grenfell and Labrador campuses)",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1232426/dr-julie-pitcher-giles-appointed-deputy-provost-grenfell-and-labrador-campuses-.html",
-   "date": "2026-12-05T00:00:00+00:00",
-   "summary": "Dr. Julie Pitcher Giles has been appointed deputy provost (Grenfell and Labrador campuses) effective January 1, 2027, for a two-year term.The Board of Regents approved the appointment at its Dec. . . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Memorial University - Dr. Angie Clarke appointed university registrar",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1232427/dr-angie-clarke-appointed-university-registrar.html",
-   "date": "2026-12-05T00:00:00+00:00",
-   "summary": "Dr. Angie Clarke has been appointed university registrar effective today, Dec. 3, 2026.The Board of Regents approved the appointment at its Dec. 2 meeting. Dr. Angie Clarke. Photo: Krista . . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Brock University - Students, faculty celebrated for research excellence",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1231991/students-faculty-celebrated-for-research-excellence.html",
-   "date": "2026-12-05T00:00:00+00:00",
-   "summary": "Brock University's 2026 research achievements and the faculty and students who made them possible were in the spotlight on Tuesday, Dec. 1.The annual Celebrating Research Excellence event, hos. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Confederation College - Confederation College alumnus receives 2026 Premier",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1232134/confederation-college-alumnus-receives-2026-premier-s-award.html",
-   "date": "2026-12-05T00:00:00+00:00",
-   "summary": "Confederation College alumnus Titus Semple, CEO of Semple Enterprises, has received a 2026 Premier's Award in recognition of his achievements as an entrepreneur, business leader and community advo. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "St. Clair College - St. Clair College alumnus and Rock Developments CEO among 2026 Premier",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1232135/st-clair-college-alumnus-and-rock-developments-ceo-among-2026-premier-s-award-winners.html",
-   "date": "2026-12-05T00:00:00+00:00",
-   "summary": "A highly accomplished real estate developer and St. Clair College Business Marketing graduate is now a recipient of the prestigious Premier's Award.Rocco Tullio, who graduated from St. Clair. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Cambrian College - Two Cambrian College Graduates Named Premier",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1231887/two-cambrian-college-graduates-named-premier-s-awards-recipients.html",
-   "date": "2026-12-05T00:00:00+00:00",
-   "summary": "Two graduates of Cambrian College's Graphic Design program are being honoured with one of Ontario's most prestigious college alumni awards.Jennifer Taback and Meggan Van Harten of . . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Northwestern Polytechnic - NWP launches new Instrumentation Engineering Technology Diploma",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1232338/nwp-launches-new-instrumentation-engineering-technology-diploma.html",
-   "date": "2026-12-05T00:00:00+00:00",
-   "summary": "Northwestern Polytechnic (NWP) is expanding its technology programming with the launch of a new two-year Instrumentation Engineering Technology Diploma, with applications now open for Fall 2027.. . ."
+   "summary": "Looking for Secondary School Teachers or Industry Experts to participate in my research."
   },
   {
    "source": "aptn",
@@ -849,17 +893,6 @@
    "summary": ""
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "GN declares territorial state of emergency to deal with Rankin Inlet power outage",
-   "url": "https://nunatsiaq.com/stories/article/gn-declares-territorial-state-of-emergency-to-deal-with-rankin-inlet-power-outage/",
-   "date": "2026-12-03T18:11:58+00:00",
-   "summary": "Updated on Friday, Dec. 4, 2026 at 9 p.m. The Government of Nunavut declared a territorial state of emergency in Rankin Inlet, where residents have been struggling with power outages for nearly a week."
-  },
-  {
    "source": "conversation-ca-ai",
    "source_name": "The Conversation Canada – AI",
    "category": "policy",
@@ -891,17 +924,6 @@
    "url": "https://theconversation.com/ai-breakthroughs-in-maths-and-science-are-posing-existential-questions-for-scientists-298030",
    "date": "2026-12-03T16:02:17+00:00",
    "summary": "AI expert Karin Verspoor speaks to The Conversation Weekly podcast about what role is left for humans in science."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Fully Funded Graduate Programs in the Arts Available at TCU",
-   "url": "https://hyperallergic.com/fully-funded-graduate-programs-in-the-arts-available-at-tcu/",
-   "date": "2026-12-03T16:00:00+00:00",
-   "summary": "Strengthen your work and elevate your career with the TCU School of Art’s graduate programs in Art History and Studio Art."
   },
   {
    "source": "betakit",
@@ -3509,28 +3531,6 @@
    "url": "https://newsriver.animikii.com/archive/our-scholarship-application-is-now-live/",
    "date": "2026-10-07T19:00:00+00:00",
    "summary": "Boozhoo News River Readers, It’s been a busy past week for Animikii and Indigenous tech in the news. Read this interview with Jeff Ward for BetaKit, and another mention here: Setting the pace in data sovereignty and AI adoption . Animikii Thunderbirds are also gathering together for our in-person team retreat this wee…"
-  },
-  {
-   "source": "sri",
-   "source_name": "Schwartz Reisman Institute (U of T)",
-   "category": "institute",
-   "region": "Canada",
-   "type": "blog",
-   "title": "SRI researchers examine AI, care, and labour at 4S 2026",
-   "url": "https://srinstitute.utoronto.ca/news/sri-researchers-at-4s-2026-in-toronto",
-   "date": "2026-10-07T18:41:23+00:00",
-   "summary": "SRI researchers are presenting across nearly 30 sessions at 4S 2026, the world’s largest gathering of science and technology studies scholars, held this year in Toronto. From the political economy of AI to care, labour, surveillance and data justice, 22 members of our community are sharing work that asks who shapes te…"
-  },
-  {
-   "source": "yt-vector",
-   "source_name": "Vector Institute (YouTube)",
-   "category": "video",
-   "region": "Canada",
-   "type": "youtube",
-   "title": "Kelsey Allen - Minds and Machines | Vector's AI Summit & Career Fair 2026",
-   "url": "https://www.youtube.com/watch?v=7JYwx4fz6t0",
-   "date": "2026-10-07T15:39:44+00:00",
-   "summary": "Explore the intersection of intuitive physics and generative AI with Dr. Kelsey Allen. Learn how cognitive science is solving physical reasoning in modern machine learning in her talk, \"Minds and Machines: The Evolving Loop Between Cognitive Science and AI\". Why This Matters: Generative video models can create visuall…"
   },
   {
    "source": "ajl",
