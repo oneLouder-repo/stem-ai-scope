@@ -1,6 +1,268 @@
 {
  "items": [
   {
+   "id": "aa872337fd",
+   "url": "https://www.computingatschool.org.uk/forum-news-blogs/2026/december/ai-curriculum/",
+   "title": "AI Curriculum",
+   "publisher": "Computing at School",
+   "author": "",
+   "date": "2026-12-05",
+   "summary": "Looking for Secondary School Teachers or Industry Experts to participate in my research.",
+   "topics": [
+    "education-k12",
+    "teachers",
+    "research"
+   ],
+   "region": "UK",
+   "kind": "news",
+   "week": "2026-W49",
+   "via": "feed"
+  },
+  {
+   "id": "f73745c95d",
+   "url": "https://www.amii.ca/updates-insights/amii-research-at-neurips-2026-",
+   "title": "Amii Research At NeurIPS 2026: bridging foundational AI advancements and reliable, real-world deployment",
+   "publisher": "Amii – Updates & Insights",
+   "author": "",
+   "date": "2026-12-04",
+   "summary": "Amii is proud to share some of the research that our Fellows, Canada CIFAR AI Chairs, and affiliated students are presenting at this year's event.",
+   "topics": [
+    "education-k12",
+    "research"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W49",
+   "via": "feed"
+  },
+  {
+   "id": "d92d577445",
+   "url": "https://theconversation.com/many-teachers-use-ai-for-lesson-plans-which-rarely-suggest-meaningful-uses-of-technology-for-students-295229",
+   "title": "Many teachers use AI for lesson plans, which rarely suggest meaningful uses of technology for students",
+   "publisher": "The Conversation Canada – AI",
+   "author": "",
+   "date": "2026-12-03",
+   "summary": "As educators and parents question using AI for learning, research shows that what matters most is how teachers use AI.",
+   "topics": [
+    "education-k12",
+    "teachers",
+    "research"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W49",
+   "via": "feed"
+  },
+  {
+   "id": "851ae25c2a",
+   "url": "https://srinstitute.utoronto.ca/news/2027-call-for-schwartz-reisman-fellowships",
+   "title": "Call for 2027 Schwartz Reisman Institute Graduate Fellows now open",
+   "publisher": "Schwartz Reisman Institute (U of T)",
+   "author": "",
+   "date": "2026-12-03",
+   "summary": "The Schwartz Reisman Institute for Technology and Society has launched its call for graduate fellows, open to all University of Toronto graduate students whose research explores the social impacts of new technologies. The deadline for applications is February 7, 2027.",
+   "topics": [
+    "education-k12",
+    "post-secondary",
+    "research"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W49",
+   "via": "feed"
+  },
+  {
+   "id": "c0223b76dd",
+   "url": "https://srinstitute.utoronto.ca/news/u-of-t-and-vector-researchers-develop-guidance-on-ai-agent-containment-for-canadas-national-ai-safety-institute",
+   "title": "U of T and Vector researchers develop guidance on AI agent containment for Canada’s national AI safety institute",
+   "publisher": "Schwartz Reisman Institute (U of T)",
+   "author": "",
+   "date": "2026-12-03",
+   "summary": "Canada’s national AI safety institute has published guidance co-developed by SRI researchers Thomas Ristenpart, David Lie, Gururaj Saileshwar, and Nicolas Papernot on how to keep AI agents from causing harm beyond their intended tasks, providing a playbook organizations can adapt to their own level of risk.",
+   "topics": [
+    "ethics",
+    "safety",
+    "research"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W49",
+   "via": "feed"
+  },
+  {
+   "id": "fbd83df101",
+   "url": "https://ecampusontario.ca/ecampusontario-welcomes-ontarios-ai-industrial-strategy/",
+   "title": "eCampusOntario welcomes Ontario’s AI Industrial Strategy",
+   "publisher": "eCampusOntario",
+   "author": "",
+   "date": "2026-12-01",
+   "summary": "Province targets 115,000 new AI jobs by 2031; eCampusOntario and its 58 member institutions say they are ready to help drive adoption, skills and commercialization TORONTO, December 1, 2026 — eCampusOntario today welcomed the Ontario government’s new AI Industrial Strategy and Data Centre Playbook, saying the province…",
+   "topics": [
+    "policy",
+    "post-secondary",
+    "stem-outreach",
+    "workforce"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W49",
+   "via": "feed"
+  },
+  {
+   "id": "b34b275608",
+   "url": "https://www.youtube.com/watch?v=N_RtaLwgcx4",
+   "title": "Physical Computing: Getting started with confidence | Physical Computing and Robotics | Hello World",
+   "publisher": "Raspberry Pi Foundation (YouTube)",
+   "author": "",
+   "date": "2026-12-01",
+   "summary": "In this episode of the Hello World podcast, our host Laura James talks with Senior Learning Manager Jacqui Fouche about the classroom practicalities of teaching physical computing. They share practical advice and honest classroom stories on choosing hardware, preparing learners with unplugged activities, handling setb…",
+   "topics": [
+    "education-k12",
+    "stem-outreach"
+   ],
+   "region": "UK",
+   "kind": "video",
+   "week": "2026-W49",
+   "via": "feed"
+  },
+  {
+   "id": "9e2fc90c47",
+   "url": "https://www.michaelgeist.ca/2026/12/the-three-branches-of-digital-sovereignty-why-the-governments-new-definition-of-sovereign-ai-compute-falls-short-on-data-sovereignty/?utm_source=rss&utm_medium=rss&utm_campaign=the-three-branches-of-digital-sovereignty-why-the-governments-new-definition-of-sovereign-ai-compute-falls-short-on-data-sovereignty",
+   "title": "The Three Branches of Digital Sovereignty: Why the Government’s New Definition of Sovereign AI Compute Falls Short on Data Sovereignty",
+   "publisher": "Michael Geist (law & tech policy)",
+   "author": "",
+   "date": "2026-12-01",
+   "summary": "Digital and AI sovereignty have been top of mind for months as the government develops policies to ensure Canadians’ AI services are Canadian-owned and governed. Last week, the government established what some are calling the clearest definition yet as part of expanding its AI Compute Access Fund. It included an updat…",
+   "topics": [
+    "policy",
+    "funding",
+    "indigenous"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W49",
+   "via": "feed"
+  },
+  {
+   "id": "bd4eaf8b80",
+   "url": "https://www.youtube.com/watch?v=Ph0K9k9HSKY",
+   "title": "The Heartbeat of Upper Bound: Go Behind the Scenes (Teaser)",
+   "publisher": "Amii (YouTube)",
+   "author": "",
+   "date": "2026-12-01",
+   "summary": "Meet the heart behind Upper Bound ❤️ While everyone else is talking about the \"Artificial\" in AI, at Amii, we’re focused on the human side of Intelligence. That’s why we build an entire four-day experience that’s for everyone. From personally inviting every speaker to engaging local artists for our visual assets, our …",
+   "topics": [
+    "creative"
+   ],
+   "region": "Canada",
+   "kind": "video",
+   "week": "2026-W49",
+   "via": "feed"
+  },
+  {
+   "id": "4e37e19b1e",
+   "url": "https://www.youtube.com/watch?v=IF-qE74pWc8",
+   "title": "The Heartbeat of Upper Bound: Go Behind the Scenes",
+   "publisher": "Amii (YouTube)",
+   "author": "",
+   "date": "2026-12-01",
+   "summary": "Meet the heart behind Upper Bound ❤️ While everyone else is talking about the \"Artificial\" in AI, at Amii, we’re focused on the human side of Intelligence. That’s why we build an entire four-day experience that’s for everyone. From personally inviting every speaker to engaging local artists for our visual assets, our …",
+   "topics": [
+    "creative"
+   ],
+   "region": "Canada",
+   "kind": "video",
+   "week": "2026-W49",
+   "via": "feed"
+  },
+  {
+   "id": "24d2581137",
+   "url": "https://www.youtube.com/watch?v=mQwU3AE7hf4",
+   "title": "Can Robots be Empathetic? With Amii Fellow Angelica Lim",
+   "publisher": "Amii (YouTube)",
+   "author": "",
+   "date": "2026-11-30",
+   "summary": "How do you build a robot that had empathy? On this episode of Approximately Correct, Amii Fellow Angelica Lim discusses the complex world of social robotics. As the director of the ROSIE Lab at Simon Fraser University, Lim is focused on making robots friendlier, more fun, and more useful, allowing them to interact wit…",
+   "topics": [
+    "policy",
+    "post-secondary",
+    "stem-outreach"
+   ],
+   "region": "Canada",
+   "kind": "video",
+   "week": "2026-W49",
+   "via": "feed"
+  },
+  {
+   "id": "ee265315bf",
+   "url": "https://www.youtube.com/shorts/k_DRL9DIFkc",
+   "title": "Can Robots be Empathetic? With Amii Fellow Angelica Lim",
+   "publisher": "Amii (YouTube)",
+   "author": "",
+   "date": "2026-11-30",
+   "summary": "How do you build a robot that had empathy? On this episode of Approximately Correct, Amii Fellow Angelica Lim discusses the complex world of social robotics. As the director of the ROSIE Lab at Simon Fraser University, Lim is focused on making robots friendlier, more fun, and more useful, allowing them to interact wit…",
+   "topics": [
+    "policy",
+    "post-secondary",
+    "stem-outreach"
+   ],
+   "region": "Canada",
+   "kind": "video",
+   "week": "2026-W49",
+   "via": "feed"
+  },
+  {
+   "id": "6ffc871409",
+   "url": "https://www.youtube.com/watch?v=zuDaEMqF1AE",
+   "title": "Canada has an AI adoption problem | Approximately Correct #ai podcast",
+   "publisher": "Amii (YouTube)",
+   "author": "",
+   "date": "2026-11-30",
+   "summary": "Canada is punching way above its weight in AI research excellence. But we’re also lagging behind in AI adoption. So says Kevin Leyton-Brown – Amii Fellow, CIFAR AI Chair, and Professor of Computer Science at the University of British Columbia. In this episode of Approximately Correct, recorded live at Upper Bound 2026…",
+   "topics": [
+    "post-secondary",
+    "research"
+   ],
+   "region": "Canada",
+   "kind": "video",
+   "week": "2026-W49",
+   "via": "feed"
+  },
+  {
+   "id": "21ec4ea0c7",
+   "url": "https://www.youtube.com/shorts/SINsimhaYj0",
+   "title": "Canada has an AI adoption problem | Approximately Correct #ai podcast",
+   "publisher": "Amii (YouTube)",
+   "author": "",
+   "date": "2026-11-30",
+   "summary": "Canada is punching way above its weight in AI research excellence. But we’re also lagging behind in AI adoption. So says Kevin Leyton-Brown – Amii Fellow, CIFAR AI Chair, and Professor of Computer Science at the University of British Columbia. In this episode of Approximately Correct, recorded live at Upper Bound 2026…",
+   "topics": [
+    "post-secondary",
+    "research"
+   ],
+   "region": "Canada",
+   "kind": "video",
+   "week": "2026-W49",
+   "via": "feed"
+  },
+  {
+   "id": "5f9256286d",
+   "url": "https://www.youtube.com/shorts/HfErfGCpJz0",
+   "title": "Canada has an AI adoption problem | Approximately Correct #ai podcast",
+   "publisher": "Amii (YouTube)",
+   "author": "",
+   "date": "2026-11-30",
+   "summary": "Canada is punching way above its weight in AI research excellence. But we’re also lagging behind in AI adoption. So says Kevin Leyton-Brown – Amii Fellow, CIFAR AI Chair, and Professor of Computer Science at the University of British Columbia. In this episode of Approximately Correct, recorded live at Upper Bound 2026…",
+   "topics": [
+    "post-secondary",
+    "research"
+   ],
+   "region": "Canada",
+   "kind": "video",
+   "week": "2026-W49",
+   "via": "feed"
+  },
+  {
    "id": "2e269a10bc",
    "url": "https://www.youtube.com/shorts/1anQTM_bTs0",
    "title": "Study Spots at #UofT St. George: Exam Season Edition",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:44:40+00:00",
+ "generated": "2026-12-07T23:51:01+00:00",
  "sources": {
   "mila": {
    "status": "ok",
@@ -114,7 +114,7 @@
    "status": "ok",
    "method": "feed",
    "feed": "https://newsriver.animikii.com/rss",
-   "count": 9
+   "count": 8
   },
   "fnigc": {
    "status": "ok",
@@ -258,7 +258,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.computingatschool.org.uk/forum-news-blogs",
-   "count": 6,
+   "count": 7,
    "undated": 0
   },
   "govuk-dfe": {
@@ -290,8 +290,8 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://ki-campus.org/en/blog",
-   "count": 3,
-   "undated": 2
+   "count": 4,
+   "undated": 3
   },
   "ainow": {
    "status": "ok",
