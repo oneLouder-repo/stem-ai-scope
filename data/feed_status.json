@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T23:51:01+00:00",
+ "generated": "2026-12-08T21:57:39+00:00",
  "sources": {
   "mila": {
    "status": "ok",
@@ -37,13 +37,13 @@
    "status": "ok",
    "method": "feed",
    "feed": "https://montrealethics.ai/feed/",
-   "count": 9
+   "count": 10
   },
   "maiei-brief": {
    "status": "ok",
    "method": "feed",
    "feed": "https://brief.montrealethics.ai/feed",
-   "count": 4
+   "count": 5
   },
   "obvia": {
    "status": "ok",
@@ -258,7 +258,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.computingatschool.org.uk/forum-news-blogs",
-   "count": 7,
+   "count": 9,
    "undated": 0
   },
   "govuk-dfe": {
