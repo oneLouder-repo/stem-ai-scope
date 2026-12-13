@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T03:25:39+00:00",
+ "generated": "2026-12-13T02:02:37+00:00",
  "items": [
   {
    "source": "cas",
@@ -11,6 +11,160 @@
    "url": "https://www.computingatschool.org.uk/forum-news-blogs/2026/december/uk-ai-olympiad-ukoai-sign-up-is-now-open/",
    "date": "2027-01-15T00:00:00+00:00",
    "summary": "An exciting opportunity for secondary school students to participate in the UK Olympiad in Artificial Intelligence (UKOAI) and potentially represent the UK on the international stage."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Therapy could be a parent’s gift to developing teen",
+   "url": "https://nunatsiaq.com/stories/article/therapy-could-be-a-parents-gift-to-developing-teen/",
+   "date": "2026-12-12T16:30:37+00:00",
+   "summary": "Welcome to the first Kathleen’s Corner advice column. Kathleen Lanoue, a registered social worker with experience in Nunavut, has offered to answer readers’ questions."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Why not a federal ‘minor projects office?’",
+   "url": "https://nunatsiaq.com/stories/article/why-not-a-federal-minor-projects-office/",
+   "date": "2026-12-12T15:30:37+00:00",
+   "summary": "Canada’s going to spend $40 billion to beef up its military presence in the Arctic but Rankin Inlet can barely keep the lights on. That doesn’t seem right."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "News quiz Dec. 12 | A picture is worth a thousand words",
+   "url": "https://nunatsiaq.com/stories/article/news-quiz-dec-12-a-picture-is-worth-a-thousand-words/",
+   "date": "2026-12-12T14:30:07+00:00",
+   "summary": "It’s been a busy week, so take a break from the holiday crunch with our news quiz. Let’s go! 1. A collection of photographs showing traditional Inuit life in the Kugaaruk area made its way back to the hamlet in late November."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Nike in Bushwick",
+   "url": "https://hyperallergic.com/nike-in-bushwick/",
+   "date": "2026-12-12T11:00:00+00:00",
+   "summary": "Marina Abramović’s “Balkan Erotic Epic” reviewed, and MoMA hosts an OpenAI holiday party as the Pioneer Works-Palantir debacle continues."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Concordia University - Concordia has begun the selection process for a new Dean, Graduate Studies",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1233479/concordia-has-begun-the-selection-process-for-a-new-dean-graduate-studies.html",
+   "date": "2026-12-12T00:00:00+00:00",
+   "summary": "Concordia has begun the selection process for a new Dean of Graduate Studies, and your feedback matters.The search committee has drafted a position profile to provide potential candidates with a c. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Calgary - Kennedy Scholars receive prestigious scholarship to build their futures in tech and business",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1233768/kennedy-scholars-receive-prestigious-scholarship-to-build-their-futures-in-tech-and-business.html",
+   "date": "2026-12-12T00:00:00+00:00",
+   "summary": "Aunique scholarship at the University of Calgary combining computer science and business education at the undergraduate and graduate level is opening the door to two first-year students who aim to mak. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Calgary - Three-time Schulich graduate captures Governor General",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1233482/three-time-schulich-graduate-captures-governor-general-s-gold-medal.html",
+   "date": "2026-12-12T00:00:00+00:00",
+   "summary": "It was a fitting way to end to an award-winning journey at the University of Calgary for Dr. Brendon Besler.From helping his fourth-year capstone team capture first place in electrical engineering. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Cape Breton University - New Children",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1233478/new-children-s-book-by-dr-katherine-jones-inspires-young-nova-scotians-to-explore-and-protect-local-habitats.html",
+   "date": "2026-12-12T00:00:00+00:00",
+   "summary": "From the forests of Cape Breton to the tides of the Bay of Fundy, a new children's activity book is encouraging young Nova Scotians to discover the remarkable wildlife and habitats found throughou. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Windsor - Provost",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1233774/provost-s-unexpected-lesson-in-leadership-draws-national-interest.html",
+   "date": "2026-12-12T00:00:00+00:00",
+   "summary": "A broken foot wasn't how Dr. Barbara Crow imagined beginning her tenure as provost and vice-president, academic, at the University of Windsor.But the experience offered an unexpected lesson in. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Calgary - How tiny changes to circadian clock, environment lead to big impacts on sleep",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1233770/how-tiny-changes-to-circadian-clock-environment-lead-to-big-impacts-on-sleep.html",
+   "date": "2026-12-12T00:00:00+00:00",
+   "summary": "The science of sleep isn't simply about counting sheep.Studying an Indigenous peoples of Peninsular Malaysia - who recently transitioned from being hunter-gatherers and subsistence farmers t. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Seneca Polytechnic - Samit & Reshma Sharma Foundation establishes four new student excellence awards at Seneca Polytechnic",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1233498/samit-reshma-sharma-foundation-establishes-four-new-student-excellence-awards-at-seneca-polytechnic.html",
+   "date": "2026-12-12T00:00:00+00:00",
+   "summary": "A new gift to Seneca Polytechnic will celebrate outstanding students and support their continued success in the classroom and beyond.The Samit & Reshma Sharma Foundation has generously donat. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Olds College - Olds College Celebrates Innovation & Philanthropy at the 2026 ASTech Awards",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1233302/olds-college-celebrates-innovation-philanthropy-at-the-2026-astech-awards.html",
+   "date": "2026-12-12T00:00:00+00:00",
+   "summary": "Olds College of Agriculture & Technology made a strong showing at the 37th annual ASTech Awards, celebrating both cutting-edge agricultural research and visionary philanthropic support driving student. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Saskatchewan Polytechnic - Health Careers 20L connects Sask DLC students with career choices",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1233494/health-careers-20l-connects-sask-dlc-students-with-career-choices.html",
+   "date": "2026-12-12T00:00:00+00:00",
+   "summary": "High school students enrolled in Saskatchewan Distance Learning Centre's Health Careers 20L course are getting opportunities to go beyond the online classroom through hands-on learning camps hoste. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "St. Clair College - Adoptable animals get their modelling debut in annual Veterinary Technician calendar",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1233496/adoptable-animals-get-their-modelling-debut-in-annual-veterinary-technician-calendar.html",
+   "date": "2026-12-12T00:00:00+00:00",
+   "summary": "Twelve cats and dogs will soon be Windsor-famous after making their professional modelling debut in this year's Veterinary Technician calendar."
   },
   {
    "source": "aptn",
@@ -220,6 +374,17 @@
    "url": "https://betakit.com/qa-michael-hyatt-on-what-has-and-hasnt-changed-about-building-an-ai-business/",
    "date": "2026-12-11T19:08:23+00:00",
    "summary": "The serial entrepreneur and investor breaks down why the fundamentals of good business remain the same. The post Q&A: Michael Hyatt on what has (and hasn’t) changed about building an AI business first appeared on BetaKit ."
+  },
+  {
+   "source": "ainow",
+   "source_name": "AI Now Institute",
+   "category": "community",
+   "region": "International",
+   "type": "blog",
+   "title": "AI Now’s Ajeet Singh, Advisor on Health and AI, Testifies Before New York City’s Committee on Health",
+   "url": "https://ainowinstitute.org/news/announcement/ai-nows-ajeet-singh-advisor-on-health-and-ai-testifies-before-new-york-citys-committee-on-health",
+   "date": "2026-12-11T18:45:49+00:00",
+   "summary": "On Friday, December 11th, 2026, AI Now’s Ajeet Singh, Advisor on Health and AI, testified before a New York City Council hearing on “The Use of Artificial Intelligence in Public Health and Healthcare.” In his testimony, Dr. Singh discusses the systemic disparities embedded in US healthcare, and how vendors building al…"
   },
   {
    "source": "nunatsiaq",
@@ -607,116 +772,6 @@
    "summary": "Higher education must more clearly define cheating rather than calling all instances of AI misuse plagiarism, writes Dr John Johnston (Capella University). AI use can lead to cheating in a variety of ways, but not all of these constitute plagiarism, explains Johnston. He calls for the development of a taxonomy that de…"
   },
   {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Concordia University - Concordia has begun the selection process for a new Dean, Graduate Studies",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1233479/concordia-has-begun-the-selection-process-for-a-new-dean-graduate-studies.html",
-   "date": "2026-12-11T00:00:00+00:00",
-   "summary": "Concordia has begun the selection process for a new Dean of Graduate Studies, and your feedback matters.The search committee has drafted a position profile to provide potential candidates with a c. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Calgary - Kennedy Scholars receive prestigious scholarship to build their futures in tech and business",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1233768/kennedy-scholars-receive-prestigious-scholarship-to-build-their-futures-in-tech-and-business.html",
-   "date": "2026-12-11T00:00:00+00:00",
-   "summary": "Aunique scholarship at the University of Calgary combining computer science and business education at the undergraduate and graduate level is opening the door to two first-year students who aim to mak. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Calgary - Three-time Schulich graduate captures Governor General",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1233482/three-time-schulich-graduate-captures-governor-general-s-gold-medal.html",
-   "date": "2026-12-11T00:00:00+00:00",
-   "summary": "It was a fitting way to end to an award-winning journey at the University of Calgary for Dr. Brendon Besler.From helping his fourth-year capstone team capture first place in electrical engineering. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Cape Breton University - New Children",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1233478/new-children-s-book-by-dr-katherine-jones-inspires-young-nova-scotians-to-explore-and-protect-local-habitats.html",
-   "date": "2026-12-11T00:00:00+00:00",
-   "summary": "From the forests of Cape Breton to the tides of the Bay of Fundy, a new children's activity book is encouraging young Nova Scotians to discover the remarkable wildlife and habitats found throughou. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Windsor - Provost",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1233774/provost-s-unexpected-lesson-in-leadership-draws-national-interest.html",
-   "date": "2026-12-11T00:00:00+00:00",
-   "summary": "A broken foot wasn't how Dr. Barbara Crow imagined beginning her tenure as provost and vice-president, academic, at the University of Windsor.But the experience offered an unexpected lesson in. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Calgary - How tiny changes to circadian clock, environment lead to big impacts on sleep",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1233770/how-tiny-changes-to-circadian-clock-environment-lead-to-big-impacts-on-sleep.html",
-   "date": "2026-12-11T00:00:00+00:00",
-   "summary": "The science of sleep isn't simply about counting sheep.Studying an Indigenous peoples of Peninsular Malaysia - who recently transitioned from being hunter-gatherers and subsistence farmers t. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Seneca Polytechnic - Samit & Reshma Sharma Foundation establishes four new student excellence awards at Seneca Polytechnic",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1233498/samit-reshma-sharma-foundation-establishes-four-new-student-excellence-awards-at-seneca-polytechnic.html",
-   "date": "2026-12-11T00:00:00+00:00",
-   "summary": "A new gift to Seneca Polytechnic will celebrate outstanding students and support their continued success in the classroom and beyond.The Samit & Reshma Sharma Foundation has generously donat. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Olds College - Olds College Celebrates Innovation & Philanthropy at the 2026 ASTech Awards",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1233302/olds-college-celebrates-innovation-philanthropy-at-the-2026-astech-awards.html",
-   "date": "2026-12-11T00:00:00+00:00",
-   "summary": "Olds College of Agriculture & Technology made a strong showing at the 37th annual ASTech Awards, celebrating both cutting-edge agricultural research and visionary philanthropic support driving student. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Saskatchewan Polytechnic - Health Careers 20L connects Sask DLC students with career choices",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1233494/health-careers-20l-connects-sask-dlc-students-with-career-choices.html",
-   "date": "2026-12-11T00:00:00+00:00",
-   "summary": "High school students enrolled in Saskatchewan Distance Learning Centre's Health Careers 20L course are getting opportunities to go beyond the online classroom through hands-on learning camps hoste. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "St. Clair College - Adoptable animals get their modelling debut in annual Veterinary Technician calendar",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1233496/adoptable-animals-get-their-modelling-debut-in-annual-veterinary-technician-calendar.html",
-   "date": "2026-12-11T00:00:00+00:00",
-   "summary": "Twelve cats and dogs will soon be Windsor-famous after making their professional modelling debut in this year's Veterinary Technician calendar."
-  },
-  {
    "source": "hyperallergic",
    "source_name": "Hyperallergic",
    "category": "creative",
@@ -816,17 +871,6 @@
    "summary": "In “Balkan Erotic Epic,” we drift rudderless in the black lake of Abramović’s imagination and a psychosexual landscape of vignettes that reimagine the lore of the Balkans."
   },
   {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Pioneer Works Is Closed Until Further Notice",
-   "url": "https://hyperallergic.com/pioneer-works-is-closed-until-further-notice/",
-   "date": "2026-12-10T21:07:29+00:00",
-   "summary": "Here are the latest updates ahead of a planned protest on December 11 at the Brooklyn arts organization around its decision to host Palantir’s holiday party last week."
-  },
-  {
    "source": "aptn",
    "source_name": "APTN News",
    "category": "indigenous",
@@ -847,6 +891,28 @@
    "url": "https://www.aptnnews.ca/national-news/some-senators-say-theyll-vote-against-major-projects-bill-c-39-if-its-not-amended/",
    "date": "2026-12-10T20:09:01+00:00",
    "summary": "Members of the Senate’s Indigenous Peoples committee said Thursday they will vote against Prime Minister... The post Some senators say they’ll vote against major projects Bill C-39 if it’s not amended appeared first on APTN News ."
+  },
+  {
+   "source": "ainow",
+   "source_name": "AI Now Institute",
+   "category": "community",
+   "region": "International",
+   "type": "blog",
+   "title": "House Panel Warns US Not Ready for AI-Enabled Attack",
+   "url": "https://ainowinstitute.org/news/press/house-panel-warns-us-not-ready-for-ai-enabled-attack",
+   "date": "2026-12-10T19:52:21+00:00",
+   "summary": "AI Now’s Senior Fellow Aya Ibrahim testified before theHouse Committee on Homeland Security on managing risks to our economic and national security caused by reckless AI companies. The post House Panel Warns US Not Ready for AI-Enabled Attack appeared first on AI Now Institute ."
+  },
+  {
+   "source": "ainow",
+   "source_name": "AI Now Institute",
+   "category": "community",
+   "region": "International",
+   "type": "blog",
+   "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
+   "url": "https://ainowinstitute.org/news/press/cyber-experts-democrats-accuse-feds-of-being-asleep-at-the-wheel-on-ai-hacks",
+   "date": "2026-12-10T19:38:21+00:00",
+   "summary": "At a House Homeland Security Committee hearing, AI Now's Senior Fellow Aya Ibrahim called on Congress to rein in AI companies whose reckless behavior poses serious economic and national security risks. The post Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks appeared first on AI Now Insti…"
   },
   {
    "source": "betakit",
@@ -1102,6 +1168,17 @@
    "summary": "Rankin Inlet’s power plant will have to rely on emergency generators to meet the hamlet’s energy needs for the foreseeable future, Qulliq Energy Corp. told Nunatsiaq News Wednesday in an update."
   },
   {
+   "source": "ainow",
+   "source_name": "AI Now Institute",
+   "category": "community",
+   "region": "International",
+   "type": "blog",
+   "title": "Black Hat Europe: Alignment Is No Substitute for Security",
+   "url": "https://ainowinstitute.org/news/press/black-hat-europe-alignment-is-no-substitute-for-security",
+   "date": "2026-12-09T19:58:25+00:00",
+   "summary": "Dr. Heidy Khlaaf, Chief AI Scientist at AI Now Institute, warns that alignment promises \"a veneer of safety and security\" at Black Hat Europe 2026. The post Black Hat Europe: Alignment Is No Substitute for Security appeared first on AI Now Institute ."
+  },
+  {
    "source": "csp",
    "source_name": "Canadian Science Policy Centre",
    "category": "policy",
@@ -1188,17 +1265,6 @@
    "url": "https://sciencepolicy.ca/posts/taite-palidwar/",
    "date": "2026-12-09T17:18:37+00:00",
    "summary": "Proposal Inspiration COVID-19, antimicrobial resistance, avian influenza, and climate-related health threats reveal the same challenge: modern risks do not fit neatly within government departments, yet our institutions largely remain organized that way. Human, animal, and environmental health are deeply interconnected…"
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "No tax increase for Iqaluit property owners in 2027",
-   "url": "https://nunatsiaq.com/stories/article/no-tax-increase-for-iqaluit-property-owners-in-2027/",
-   "date": "2026-12-09T14:54:21+00:00",
-   "summary": "Iqaluit city council gave residents something to be merry about this holiday season by not raising property taxes in 2027."
   },
   {
    "source": "cifar",
@@ -1322,28 +1388,6 @@
    "summary": "What I’ve been doing I don’t want to declare myself “on top of things” but the ToDo list definitely isn’t screaming at me…I’m not “overdue” on most things (which I have been) which feels like a nice shift ahead of the festive break. That said we’re still basically running six different components of work concurrently;…"
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "North needs more advocacy to fix infrastructure gaps, Nunavut premier says",
-   "url": "https://nunatsiaq.com/stories/article/north-needs-more-advocacy-to-fix-infrastructure-gaps-nunavut-premier-says/",
-   "date": "2026-12-08T23:14:57+00:00",
-   "summary": "Nunavut Premier John Main says southern Canadians must advocate for infrastructure developments in the North, including roads, reliable electricity and telecommunications."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Ottawa draws ‘roadmap’ for northern defence infrastructure plans",
-   "url": "https://nunatsiaq.com/stories/article/ottawa-draws-roadmap-for-northern-defence-infrastructure-plans/",
-   "date": "2026-12-08T23:01:14+00:00",
-   "summary": "Indigenous engagement — including with Inuit — is a key part of Ottawa’s plan to build $40 billion worth of infrastructure to bolster Arctic defence, according to a federal government document."
-  },
-  {
    "source": "maiei-brief",
    "source_name": "The AI Ethics Brief (MAIEI newsletter)",
    "category": "community",
@@ -1364,6 +1408,28 @@
    "url": "https://montrealethics.ai/the-ai-ethics-brief-205-where-we-actually-stand-on-ai/",
    "date": "2026-12-08T21:32:32+00:00",
    "summary": "Introducing the State of AI Ethics Report, Volume 8 (2026) Source"
+  },
+  {
+   "source": "ainow",
+   "source_name": "AI Now Institute",
+   "category": "community",
+   "region": "International",
+   "type": "blog",
+   "title": "Resisting AI in New York, Memphis and Beyond",
+   "url": "https://ainowinstitute.org/news/press/resisting-ai-in-new-york-memphis-and-beyond",
+   "date": "2026-12-08T20:26:49+00:00",
+   "summary": "Co-hosted by the AI Now Institute and More Perfect Union at New York City’s Webster Hall, the People's AI Assembly brought together politicians, journalists, activists and more to discuss the movement against AI and why this issue is so close to people’s hearts. The post Resisting AI in New York, Memphis and Beyond ap…"
+  },
+  {
+   "source": "ainow",
+   "source_name": "AI Now Institute",
+   "category": "community",
+   "region": "International",
+   "type": "blog",
+   "title": "AI labs are becoming espionage targets",
+   "url": "https://ainowinstitute.org/news/press/ai-labs-are-becoming-espionage-targets",
+   "date": "2026-12-08T20:24:26+00:00",
+   "summary": "AI companies are dealing with technology key to defense without the security and oversight you'd expect for pure defense contractors, says Aya Ibrahim, senior fellow at the AI Now Institute. The post AI labs are becoming espionage targets appeared first on AI Now Institute ."
   },
   {
    "source": "ecampus",
@@ -1751,6 +1817,17 @@
    "summary": "The Schwartz Reisman Institute for Technology and Society has launched its call for graduate fellows, open to all University of Toronto graduate students whose research explores the social impacts of new technologies. The deadline for applications is February 7, 2027."
   },
   {
+   "source": "ainow",
+   "source_name": "AI Now Institute",
+   "category": "community",
+   "region": "International",
+   "type": "blog",
+   "title": "Huang on the Hill: Could we see tighter tech regulation?",
+   "url": "https://ainowinstitute.org/news/press/huang-on-the-hill-could-we-see-tighter-tech-regulation",
+   "date": "2026-12-03T20:28:59+00:00",
+   "summary": "Amba Kak, co-executive director of the AI Now Institute, says that despite tough questioning, any meaningful AI regulation from Congress is still going to be an uphill climb. The post Huang on the Hill: Could we see tighter tech regulation? appeared first on AI Now Institute ."
+  },
+  {
    "source": "dsjp",
    "source_name": "Digital Skills & Jobs Platform (EU)",
    "category": "policy",
@@ -1914,28 +1991,6 @@
    "url": "https://digital-skills-jobs.europa.eu/en/latest/news/more-eur65-million-development-digital-competences-adults-slovenia",
    "date": "2026-12-02T09:13:28+00:00",
    "summary": "Digital competence training for adults aged 30+ in Slovenia will receive over €6.5 million through a new national call for proposals. Progress will be measured with a self-assessment questionnaire based on DigComp 3.0. Applications close on 8 January 2027."
-  },
-  {
-   "source": "ainow",
-   "source_name": "AI Now Institute",
-   "category": "community",
-   "region": "International",
-   "type": "blog",
-   "title": "AI Now Team Updates",
-   "url": "https://ainowinstitute.org/news/announcement/ai-now-team-updates-3",
-   "date": "2026-12-01T20:27:25+00:00",
-   "summary": "The AI Now team has grown over the past few months. To build up programmatic and operational support, we are excited to welcome three new staff members: Aashna Agarwal, Program Associate, Cynthia Burns, Senior Operations Director, and Catherine Foley, Communications Associate. We’re also excited to welcome three new f…"
-  },
-  {
-   "source": "ainow",
-   "source_name": "AI Now Institute",
-   "category": "community",
-   "region": "International",
-   "type": "blog",
-   "title": "Autonomous weapons are here. Can we control them?",
-   "url": "https://ainowinstitute.org/news/press/autonomous-weapons-are-here-can-we-control-them",
-   "date": "2026-12-01T19:49:52+00:00",
-   "summary": "Heidy Khlaaf, AI Now's Chief AI Scientist, joins an episode of AI Decoded to discuss risk, reliability, and accountability as AI tools are increasingly used in the military and modern warfare. The post Autonomous weapons are here. Can we control them? appeared first on AI Now Institute ."
   },
   {
    "source": "cifar",
@@ -2477,17 +2532,6 @@
    "summary": "Learn more about University Professor Sajeev John’s work at https://uoft.me/dg7 Is it possible to trap light? Sajeev John explains how his invention and development of photonic band gap materials made it possible to confine light and microscopically mould its flow. From ultra-thin, flexible solar coatings for building…"
   },
   {
-   "source": "ainow",
-   "source_name": "AI Now Institute",
-   "category": "community",
-   "region": "International",
-   "type": "blog",
-   "title": "Too Big to Fire? Jensen Huang Is Back at Nvidia; Questions Loom Over AI Boom & U.S.-China Relations",
-   "url": "https://ainowinstitute.org/news/press/too-big-to-fire-jensen-huang-is-back-at-nvidia-questions-loom-over-ai-boom-u-s-china-relations",
-   "date": "2026-11-24T16:48:31+00:00",
-   "summary": "The US government is staking our economy and national security on tech companies and billionaires. AI Now's Aya Ibrahim joins Democracy Now! to discuss the broader impact of Jensen Huang's reinstatement as NVIDIA CEO. The post Too Big to Fire? Jensen Huang Is Back at Nvidia; Questions Loom Over AI Boom & U.S.-China Re…"
-  },
-  {
    "source": "amii",
    "source_name": "Amii – Updates & Insights",
    "category": "institute",
@@ -2519,28 +2563,6 @@
    "url": "https://www.raspberrypi.org/blog/who-is-weird-thoughts-on-teaching-with-generative-ai-tools/",
    "date": "2026-11-24T11:36:22+00:00",
    "summary": "Teaching is one of the most creative professions, and that creativity is reflected in the many innovative ways educators use generative AI tools in education. Many of us are experimenting with AI tools to help draft lesson plans, adapt activities for different learners, create code examples, and reduce some of the rep…"
-  },
-  {
-   "source": "ainow",
-   "source_name": "AI Now Institute",
-   "category": "community",
-   "region": "International",
-   "type": "blog",
-   "title": "6 Questions About Jensen Huang’s Stunning Return as Nvidia CEO",
-   "url": "https://ainowinstitute.org/news/press/6-questions-about-jensen-huangs-stunning-return-as-nvidia-ceo",
-   "date": "2026-11-23T21:39:29+00:00",
-   "summary": "“From the standpoint of both democracy and healthy financial markets, no one person should wield that kind of influence,” says Aya Ibrahim, Senior Fellow at the AI Now Institute. The post 6 Questions About Jensen Huang’s Stunning Return as Nvidia CEO appeared first on AI Now Institute ."
-  },
-  {
-   "source": "ainow",
-   "source_name": "AI Now Institute",
-   "category": "community",
-   "region": "International",
-   "type": "blog",
-   "title": "Schumer puts Nvidia, Trump on notice after Huang reinstatement",
-   "url": "https://ainowinstitute.org/news/press/schumer-puts-nvidia-trump-on-notice-after-huang-reinstatement",
-   "date": "2026-11-23T21:35:16+00:00",
-   "summary": "AI Now's Senior Fellow, Aya Ibrahim, highlights the risks of our economic and national security hinging on one company and, more specifically, one man. The post Schumer puts Nvidia, Trump on notice after Huang reinstatement appeared first on AI Now Institute ."
   },
   {
    "source": "maiei",
@@ -2675,17 +2697,6 @@
    "summary": "We’re pleased to share that we will expand Experience AI across Canada to train 7,000 educators who will reach an estimated 300,000 young people across the country by 2028. This is made possible through our partnerships with Canadian education organisations Actua and Digital Moment, and generously supported by $2 mill…"
   },
   {
-   "source": "ainow",
-   "source_name": "AI Now Institute",
-   "category": "community",
-   "region": "International",
-   "type": "blog",
-   "title": "Gig Work Is Invading Nursing Homes. The Risks Can Be Deadly",
-   "url": "https://ainowinstitute.org/news/press/gig-work-is-invading-nursing-homes-the-risks-can-be-deadly",
-   "date": "2026-11-19T21:51:15+00:00",
-   "summary": "AI Now's Dr. Katie Wells draws on research into the day-to-day experience of nurses to understand why healthcare facilities may turn to gig nursing platforms. The post Gig Work Is Invading Nursing Homes. The Risks Can Be Deadly appeared first on AI Now Institute ."
-  },
-  {
    "source": "dsjp",
    "source_name": "Digital Skills & Jobs Platform (EU)",
    "category": "policy",
@@ -2695,17 +2706,6 @@
    "url": "https://digital-skills-jobs.europa.eu/en/latest/news/fit-commits-upskill-400000-people-ai-2030",
    "date": "2026-11-19T15:33:59+00:00",
    "summary": "National initiative aims to help ensure people across Ireland can access the skills needed to participate in an AI-enabled economy. FIT (Fastrack into Information Technology) today announced a commitment to upskill 400,000 people in artificial intelligence by 2030."
-  },
-  {
-   "source": "ainow",
-   "source_name": "AI Now Institute",
-   "category": "community",
-   "region": "International",
-   "type": "blog",
-   "title": "Conclusion",
-   "url": "https://ainowinstitute.org/reports/public-good-private-gain/conclusion",
-   "date": "2026-11-19T12:00:58+00:00",
-   "summary": "AI companies take different corporate forms and evolve over time. This report assessed whether function follows form, in the sense of whether certain business structures lend themselves to carrying out publicly minded missions more so than others. The case studies testing how various corporate vehicles walk the talk o…"
   },
   {
    "source": "obvia",
@@ -3575,50 +3575,6 @@
    "url": "https://www.ctf-fce.ca/national-ai-literacy-initiative/",
    "date": "2026-10-14T12:00:00+00:00",
    "summary": "Educators, students, and families should define terms of engagement in K-12 schools. The post CTF/FCE concerned National AI Literacy Initiative puts adoption before safety appeared first on CTF-FCE ."
-  },
-  {
-   "source": "amii",
-   "source_name": "Amii – Updates & Insights",
-   "category": "institute",
-   "region": "Canada",
-   "type": "blog",
-   "title": "Amii Research Team Grows with Three New Canada CIFAR AI Chairs, Two Renewals",
-   "url": "https://www.amii.ca/updates-insights/amii-welcome-two-new-canada-cifar-ai-chairs-Ester-West",
-   "date": "2026-10-14T00:00:00+00:00",
-   "summary": "Amii is proud to announce to welcome three new Canada CIFAR AI Chairs, as well as the renewal of two of our existing Chairs, further strengthening our world-leading team of machine learning researchers."
-  },
-  {
-   "source": "sri",
-   "source_name": "Schwartz Reisman Institute (U of T)",
-   "category": "institute",
-   "region": "Canada",
-   "type": "blog",
-   "title": "SRI leadership and affiliates join global call for urgent AI cybersecurity safeguards",
-   "url": "https://srinstitute.utoronto.ca/news/sri-researchers-join-global-call",
-   "date": "2026-10-13T20:13:01+00:00",
-   "summary": "More than 400 academics from over 30 countries have signed an open letter calling for immediate changes to how artificial intelligence systems are developed, tested and deployed, with the aim of preventing cybersecurity incidents that could threaten critical infrastructure."
-  },
-  {
-   "source": "maiei",
-   "source_name": "Montreal AI Ethics Institute",
-   "category": "community",
-   "region": "Canada",
-   "type": "blog",
-   "title": "The AI Ethics Brief #201: The Year the Terms Became Visible",
-   "url": "https://montrealethics.ai/the-ai-ethics-brief-201-the-year-the-terms-became-visible/",
-   "date": "2026-10-13T18:24:33+00:00",
-   "summary": "On MAIEI’s founding question, the fragility that can accompany AI adoption, and the people institutions need to govern it. Source"
-  },
-  {
-   "source": "maiei-brief",
-   "source_name": "The AI Ethics Brief (MAIEI newsletter)",
-   "category": "community",
-   "region": "Canada",
-   "type": "newsletter",
-   "title": "The AI Ethics Brief #201: The Year the Terms Became Visible",
-   "url": "https://brief.montrealethics.ai/p/the-ai-ethics-brief-201-the-year",
-   "date": "2026-10-13T18:00:31+00:00",
-   "summary": "A first look at SAIER Volume 8 and the terms 2026 set for oversight, sovereignty, and surveillance. Plus how US AI security came to depend on private firms."
   },
   {
    "source": "ajl",
