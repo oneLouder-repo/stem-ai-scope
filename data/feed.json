@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T02:02:37+00:00",
+ "generated": "2026-12-14T01:57:37+00:00",
  "items": [
   {
    "source": "cas",
@@ -13,37 +13,147 @@
    "summary": "An exciting opportunity for secondary school students to participate in the UK Olympiad in Artificial Intelligence (UKOAI) and potentially represent the UK on the international stage."
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
+   "source": "aptn",
+   "source_name": "APTN News",
    "category": "indigenous",
    "region": "Canada",
    "type": "news",
-   "title": "Therapy could be a parent’s gift to developing teen",
-   "url": "https://nunatsiaq.com/stories/article/therapy-could-be-a-parents-gift-to-developing-teen/",
-   "date": "2026-12-12T16:30:37+00:00",
-   "summary": "Welcome to the first Kathleen’s Corner advice column. Kathleen Lanoue, a registered social worker with experience in Nunavut, has offered to answer readers’ questions."
+   "title": "Paul Martin, Canada’s 21st prime minister, is dead at 88",
+   "url": "https://www.aptnnews.ca/national-news/paul-martin-canadas-21st-prime-minister-is-dead-at-88/",
+   "date": "2026-12-13T22:22:29+00:00",
+   "summary": "Former Liberal prime minister Paul Martin has died at the age of 88. His sons... The post Paul Martin, Canada’s 21st prime minister, is dead at 88 appeared first on APTN News ."
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
+   "source": "conversation-ca-ai",
+   "source_name": "The Conversation Canada – AI",
+   "category": "policy",
    "region": "Canada",
    "type": "news",
-   "title": "Why not a federal ‘minor projects office?’",
-   "url": "https://nunatsiaq.com/stories/article/why-not-a-federal-minor-projects-office/",
-   "date": "2026-12-12T15:30:37+00:00",
-   "summary": "Canada’s going to spend $40 billion to beef up its military presence in the Arctic but Rankin Inlet can barely keep the lights on. That doesn’t seem right."
+   "title": "AI is making cyber crime cheaper. Can Australian businesses catch up?",
+   "url": "https://theconversation.com/ai-is-making-cyber-crime-cheaper-can-australian-businesses-catch-up-298720",
+   "date": "2026-12-13T18:43:05+00:00",
+   "summary": "Technology is forcing a reckoning for businesses over how they earn and keep consumers’ trust."
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
+   "source": "techpolicy",
+   "source_name": "Tech Policy Press",
+   "category": "policy",
+   "region": "International",
+   "type": "news",
+   "title": "Researchers Map the Human Rights Risks of Large Language Models",
+   "url": "https://techpolicy.press/researchers-map-the-human-rights-risks-of-large-language-models",
+   "date": "2026-12-13T14:00:00+00:00",
+   "summary": "Lawyers, journalists and teachers are increasingly turning to large language models in their daily work. The Human Rights Center at the University of California, Berkeley recently published a report titled \" An International Analysis of the Human Rights Impacts of Large Language Models \" that draws on interviews with …"
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
    "region": "Canada",
    "type": "news",
-   "title": "News quiz Dec. 12 | A picture is worth a thousand words",
-   "url": "https://nunatsiaq.com/stories/article/news-quiz-dec-12-a-picture-is-worth-a-thousand-words/",
-   "date": "2026-12-12T14:30:07+00:00",
-   "summary": "It’s been a busy week, so take a break from the holiday crunch with our news quiz. Let’s go! 1. A collection of photographs showing traditional Inuit life in the Kugaaruk area made its way back to the hamlet in late November."
+   "title": "Concordia University - Concordia has begun the selection process for a new Dean, Graduate Studies",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1233479/concordia-has-begun-the-selection-process-for-a-new-dean-graduate-studies.html",
+   "date": "2026-12-13T00:00:00+00:00",
+   "summary": "Concordia has begun the selection process for a new Dean of Graduate Studies, and your feedback matters.The search committee has drafted a position profile to provide potential candidates with a c. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Calgary - Kennedy Scholars receive prestigious scholarship to build their futures in tech and business",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1233768/kennedy-scholars-receive-prestigious-scholarship-to-build-their-futures-in-tech-and-business.html",
+   "date": "2026-12-13T00:00:00+00:00",
+   "summary": "Aunique scholarship at the University of Calgary combining computer science and business education at the undergraduate and graduate level is opening the door to two first-year students who aim to mak. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Calgary - Three-time Schulich graduate captures Governor General",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1233482/three-time-schulich-graduate-captures-governor-general-s-gold-medal.html",
+   "date": "2026-12-13T00:00:00+00:00",
+   "summary": "It was a fitting way to end to an award-winning journey at the University of Calgary for Dr. Brendon Besler.From helping his fourth-year capstone team capture first place in electrical engineering. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Cape Breton University - New Children",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1233478/new-children-s-book-by-dr-katherine-jones-inspires-young-nova-scotians-to-explore-and-protect-local-habitats.html",
+   "date": "2026-12-13T00:00:00+00:00",
+   "summary": "From the forests of Cape Breton to the tides of the Bay of Fundy, a new children's activity book is encouraging young Nova Scotians to discover the remarkable wildlife and habitats found throughou. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Windsor - Provost",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1233774/provost-s-unexpected-lesson-in-leadership-draws-national-interest.html",
+   "date": "2026-12-13T00:00:00+00:00",
+   "summary": "A broken foot wasn't how Dr. Barbara Crow imagined beginning her tenure as provost and vice-president, academic, at the University of Windsor.But the experience offered an unexpected lesson in. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Calgary - How tiny changes to circadian clock, environment lead to big impacts on sleep",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1233770/how-tiny-changes-to-circadian-clock-environment-lead-to-big-impacts-on-sleep.html",
+   "date": "2026-12-13T00:00:00+00:00",
+   "summary": "The science of sleep isn't simply about counting sheep.Studying an Indigenous peoples of Peninsular Malaysia - who recently transitioned from being hunter-gatherers and subsistence farmers t. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Seneca Polytechnic - Samit & Reshma Sharma Foundation establishes four new student excellence awards at Seneca Polytechnic",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1233498/samit-reshma-sharma-foundation-establishes-four-new-student-excellence-awards-at-seneca-polytechnic.html",
+   "date": "2026-12-13T00:00:00+00:00",
+   "summary": "A new gift to Seneca Polytechnic will celebrate outstanding students and support their continued success in the classroom and beyond.The Samit & Reshma Sharma Foundation has generously donat. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Olds College - Olds College Celebrates Innovation & Philanthropy at the 2026 ASTech Awards",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1233302/olds-college-celebrates-innovation-philanthropy-at-the-2026-astech-awards.html",
+   "date": "2026-12-13T00:00:00+00:00",
+   "summary": "Olds College of Agriculture & Technology made a strong showing at the 37th annual ASTech Awards, celebrating both cutting-edge agricultural research and visionary philanthropic support driving student. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Saskatchewan Polytechnic - Health Careers 20L connects Sask DLC students with career choices",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1233494/health-careers-20l-connects-sask-dlc-students-with-career-choices.html",
+   "date": "2026-12-13T00:00:00+00:00",
+   "summary": "High school students enrolled in Saskatchewan Distance Learning Centre's Health Careers 20L course are getting opportunities to go beyond the online classroom through hands-on learning camps hoste. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "St. Clair College - Adoptable animals get their modelling debut in annual Veterinary Technician calendar",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1233496/adoptable-animals-get-their-modelling-debut-in-annual-veterinary-technician-calendar.html",
+   "date": "2026-12-13T00:00:00+00:00",
+   "summary": "Twelve cats and dogs will soon be Windsor-famous after making their professional modelling debut in this year's Veterinary Technician calendar."
   },
   {
    "source": "hyperallergic",
@@ -57,116 +167,6 @@
    "summary": "Marina Abramović’s “Balkan Erotic Epic” reviewed, and MoMA hosts an OpenAI holiday party as the Pioneer Works-Palantir debacle continues."
   },
   {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Concordia University - Concordia has begun the selection process for a new Dean, Graduate Studies",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1233479/concordia-has-begun-the-selection-process-for-a-new-dean-graduate-studies.html",
-   "date": "2026-12-12T00:00:00+00:00",
-   "summary": "Concordia has begun the selection process for a new Dean of Graduate Studies, and your feedback matters.The search committee has drafted a position profile to provide potential candidates with a c. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Calgary - Kennedy Scholars receive prestigious scholarship to build their futures in tech and business",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1233768/kennedy-scholars-receive-prestigious-scholarship-to-build-their-futures-in-tech-and-business.html",
-   "date": "2026-12-12T00:00:00+00:00",
-   "summary": "Aunique scholarship at the University of Calgary combining computer science and business education at the undergraduate and graduate level is opening the door to two first-year students who aim to mak. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Calgary - Three-time Schulich graduate captures Governor General",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1233482/three-time-schulich-graduate-captures-governor-general-s-gold-medal.html",
-   "date": "2026-12-12T00:00:00+00:00",
-   "summary": "It was a fitting way to end to an award-winning journey at the University of Calgary for Dr. Brendon Besler.From helping his fourth-year capstone team capture first place in electrical engineering. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Cape Breton University - New Children",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1233478/new-children-s-book-by-dr-katherine-jones-inspires-young-nova-scotians-to-explore-and-protect-local-habitats.html",
-   "date": "2026-12-12T00:00:00+00:00",
-   "summary": "From the forests of Cape Breton to the tides of the Bay of Fundy, a new children's activity book is encouraging young Nova Scotians to discover the remarkable wildlife and habitats found throughou. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Windsor - Provost",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1233774/provost-s-unexpected-lesson-in-leadership-draws-national-interest.html",
-   "date": "2026-12-12T00:00:00+00:00",
-   "summary": "A broken foot wasn't how Dr. Barbara Crow imagined beginning her tenure as provost and vice-president, academic, at the University of Windsor.But the experience offered an unexpected lesson in. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Calgary - How tiny changes to circadian clock, environment lead to big impacts on sleep",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1233770/how-tiny-changes-to-circadian-clock-environment-lead-to-big-impacts-on-sleep.html",
-   "date": "2026-12-12T00:00:00+00:00",
-   "summary": "The science of sleep isn't simply about counting sheep.Studying an Indigenous peoples of Peninsular Malaysia - who recently transitioned from being hunter-gatherers and subsistence farmers t. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Seneca Polytechnic - Samit & Reshma Sharma Foundation establishes four new student excellence awards at Seneca Polytechnic",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1233498/samit-reshma-sharma-foundation-establishes-four-new-student-excellence-awards-at-seneca-polytechnic.html",
-   "date": "2026-12-12T00:00:00+00:00",
-   "summary": "A new gift to Seneca Polytechnic will celebrate outstanding students and support their continued success in the classroom and beyond.The Samit & Reshma Sharma Foundation has generously donat. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Olds College - Olds College Celebrates Innovation & Philanthropy at the 2026 ASTech Awards",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1233302/olds-college-celebrates-innovation-philanthropy-at-the-2026-astech-awards.html",
-   "date": "2026-12-12T00:00:00+00:00",
-   "summary": "Olds College of Agriculture & Technology made a strong showing at the 37th annual ASTech Awards, celebrating both cutting-edge agricultural research and visionary philanthropic support driving student. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Saskatchewan Polytechnic - Health Careers 20L connects Sask DLC students with career choices",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1233494/health-careers-20l-connects-sask-dlc-students-with-career-choices.html",
-   "date": "2026-12-12T00:00:00+00:00",
-   "summary": "High school students enrolled in Saskatchewan Distance Learning Centre's Health Careers 20L course are getting opportunities to go beyond the online classroom through hands-on learning camps hoste. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "St. Clair College - Adoptable animals get their modelling debut in annual Veterinary Technician calendar",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1233496/adoptable-animals-get-their-modelling-debut-in-annual-veterinary-technician-calendar.html",
-   "date": "2026-12-12T00:00:00+00:00",
-   "summary": "Twelve cats and dogs will soon be Windsor-famous after making their professional modelling debut in this year's Veterinary Technician calendar."
-  },
-  {
    "source": "aptn",
    "source_name": "APTN News",
    "category": "indigenous",
@@ -176,17 +176,6 @@
    "url": "https://www.aptnnews.ca/episodes-complets/aptn-nouvelles-nationales-11-december-2026/",
    "date": "2026-12-11T23:30:11+00:00",
    "summary": "Ce soir, à APTN Nouvelles nationales, la jeunesse s’est fait entendre à l’assemblée spéciale des... The post APTN Nouvelles nationales – 11 décember 2026 appeared first on APTN News ."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Military to fly 2 generators to Rankin Inlet next week",
-   "url": "https://nunatsiaq.com/stories/article/military-to-fly-2-generators-to-rankin-inlet-next-week/",
-   "date": "2026-12-11T23:22:30+00:00",
-   "summary": "The Canadian Armed Forces will fly two 45.5-ton generators to Rankin Inlet next week, after the territory’s energy provider contracted two units from private industry. Maj."
   },
   {
    "source": "aptn",
@@ -332,17 +321,6 @@
    "summary": ""
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Rescue party calls off search for missing snowmobiler",
-   "url": "https://nunatsiaq.com/stories/article/rescue-party-calls-off-search-for-missing-snowmobiler/",
-   "date": "2026-12-11T20:09:59+00:00",
-   "summary": "After five days of searching for a snowmobiler who went missing Sunday while riding outside Iqaluit, a search party has called off their efforts. David Akeeagok, who organized search efforts, made the announcement on Facebook Thursday afternoon."
-  },
-  {
    "source": "csp",
    "source_name": "Canadian Science Policy Centre",
    "category": "policy",
@@ -385,17 +363,6 @@
    "url": "https://ainowinstitute.org/news/announcement/ai-nows-ajeet-singh-advisor-on-health-and-ai-testifies-before-new-york-citys-committee-on-health",
    "date": "2026-12-11T18:45:49+00:00",
    "summary": "On Friday, December 11th, 2026, AI Now’s Ajeet Singh, Advisor on Health and AI, testified before a New York City Council hearing on “The Use of Artificial Intelligence in Public Health and Healthcare.” In his testimony, Dr. Singh discusses the systemic disparities embedded in US healthcare, and how vendors building al…"
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Quebec coroner wants Nunavik to upgrade police stations",
-   "url": "https://nunatsiaq.com/stories/article/quebec-coroner-wants-nunavik-to-upgrade-police-stations/",
-   "date": "2026-12-11T18:41:40+00:00",
-   "summary": "Nunavik’s police service should replace each of its 14 aging stations because they can’t safely hold people who are heavily intoxicated or in crisis, says a Quebec coroner."
   },
   {
    "source": "betakit",
@@ -519,17 +486,6 @@
    "summary": "Proposal Inspiration This proposal is inspired by sustainable materials research and my observation of a persistent gap between scientific innovation and real-world agricultural adoption. While working on lignin-based functional materials, I noticed that many promising bio-based technologies developed in Canada remain…"
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "ᑲᖏᖅᖠᓂᖅ ‘ᐃᖏᕐᕋᐃᓐᓇᕈᓘᔭᖅᐳᑦ ᐊᒃᓱᕈᕐᓇᖅᑐᒃᑯᑦ’ ᖃᒥᑲᑕᒃᑎᓪᓗᒍ",
-   "url": "https://nunatsiaq.com/stories/article/rankin-inlet-rolling-with-the-punches-during-power-outages_inuk/",
-   "date": "2026-12-11T15:30:06+00:00",
-   "summary": "For the English version of this story, please see Rankin Inlet ‘rolling with the punches’ during power outages."
-  },
-  {
    "source": "csp",
    "source_name": "Canadian Science Policy Centre",
    "category": "policy",
@@ -552,17 +508,6 @@
    "summary": "During an annual family gathering, I found myself listening intently from another room to my cousin’s eight-year-old son having an in-depth conversation about Pokémon. He asked questions, exchanged information, and even corrected responses he was convinced were wrong. He seemed to know everything about every creature …"
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Looking back at a hard-fought campaign to be Nunavut’s capital",
-   "url": "https://nunatsiaq.com/stories/article/looking-back-at-a-hard-fought-campaign-to-be-nunavuts-capital/",
-   "date": "2026-12-11T14:30:45+00:00",
-   "summary": "On Dec. 11, 1995, a historic vote was held in Nunavut to decide its future capital. That vote, more than 30 years ago, spurred a campaign and regional rivalry like never before."
-  },
-  {
    "source": "aihub",
    "source_name": "AIhub",
    "category": "institute",
@@ -572,17 +517,6 @@
    "url": "https://aihub.org/2026/12/11/iros-2026-robots-read-the-room/",
    "date": "2026-12-11T14:04:42+00:00",
    "summary": "This year, the IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) took place in Pittsburgh. Set against a backdrop of yellow steel bridges and leafy streets, the city felt like steelworks being slowly overtaken by forest. As an old industrial powerhouse, it was an apt place to usher in a new ge…"
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "New voices take the microphone on Ottawa Inuit radio show",
-   "url": "https://nunatsiaq.com/stories/article/new-voices-take-the-microphone-on-ottawa-inuit-radio-show/",
-   "date": "2026-12-11T13:30:41+00:00",
-   "summary": "Max Epton thought he would be working behind the scenes when Isaruit Inuit Arts took over management of the radio show Uqallagvik four months ago. Instead, he found himself behind the microphone."
   },
   {
    "source": "conversation-ca-ai",
@@ -838,17 +772,6 @@
    "summary": "A young Cree mom from Attiwapiksat stood watching the minister of Indigenous Services speak to... The post ‘He needs help’: Cree mother pleads for ISC for medical services appeared first on APTN News ."
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Nunavut’s holiday season to feature games, parades",
-   "url": "https://nunatsiaq.com/stories/article/nunavuts-holiday-season-to-feature-games-parades/",
-   "date": "2026-12-10T22:13:12+00:00",
-   "summary": "Holiday celebrations in Nunavut this year are filled with toys, floats and fireworks."
-  },
-  {
    "source": "betakit",
    "source_name": "BetaKit",
    "category": "policy",
@@ -880,17 +803,6 @@
    "url": "https://www.aptnnews.ca/national-news/feds-announce-125m-to-support-northern-telecommunications-to-get-more-first-nations-at-the-table-for-major-projects/",
    "date": "2026-12-10T20:17:55+00:00",
    "summary": "The federal minister of Northern and Arctic Affairs says that a $125 million investment to... The post Feds announce $125M to support northern telecommunications to get more First Nations at the table for major projects appeared first on APTN News ."
-  },
-  {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Some senators say they’ll vote against major projects Bill C-39 if it’s not amended",
-   "url": "https://www.aptnnews.ca/national-news/some-senators-say-theyll-vote-against-major-projects-bill-c-39-if-its-not-amended/",
-   "date": "2026-12-10T20:09:01+00:00",
-   "summary": "Members of the Senate’s Indigenous Peoples committee said Thursday they will vote against Prime Minister... The post Some senators say they’ll vote against major projects Bill C-39 if it’s not amended appeared first on APTN News ."
   },
   {
    "source": "ainow",
@@ -935,17 +847,6 @@
    "url": "https://ecampusontario.ca/ecampusontario-skills-summit-2027/",
    "date": "2026-12-10T19:15:00+00:00",
    "summary": "eCampusOntario Skills Summit 2027 Skills that Move Ontario Forward: Building Economic Opportunity and Resilience. Join educators, policymakers, and industry partners at eCampusOntario Skills Summit on February 17-18, 2027, at The Quay in Toronto, Ontario. Registration closes on February 10, 2027 at 5:00pm ET. Join us …"
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Ottawa gives $125M for Indigenous consortium to buy in to Northwestel",
-   "url": "https://nunatsiaq.com/stories/article/ottawa-gives-125m-to-buy-indigenous-minority-ownership-of-northwestel/",
-   "date": "2026-12-10T17:02:04+00:00",
-   "summary": "This story was updated on Thursday, Dec. 10, 2026, at 5:06 p.m. ET. A northern Indigenous consortium has purchased a minority stake in Northwestel Inc."
   },
   {
    "source": "ainow",
@@ -1012,17 +913,6 @@
    "url": "https://betakit.com/how-td-balances-speed-and-security-in-digital-banking/",
    "date": "2026-12-10T15:30:00+00:00",
    "summary": "TD wants to make everyday digital banking tasks simpler while building in protection when clients need it. The post How TD balances speed and security in digital banking first appeared on BetaKit ."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Iqaluit man convicted of sex assault appeals sentence, sees it reduced",
-   "url": "https://nunatsiaq.com/stories/article/iqaluit-man-convicted-of-sex-assault-appeals-sentence-sees-it-reduced/",
-   "date": "2026-12-10T13:49:32+00:00",
-   "summary": "A man convicted of sexual assault two years ago will see his 12-year prison sentence carved down to six and a half years after appealing his sentence in Nunavut’s court of appeal."
   },
   {
    "source": "geist",
@@ -1113,17 +1003,6 @@
    "summary": "Plus: Judge unseals Tumbler Ridge shooter’s ChatGPT logs. The post Why Cloudflare’s CEO is clashing with crypto first appeared on BetaKit ."
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Judge weighs manslaughter, murder verdict for Rankin Inlet man",
-   "url": "https://nunatsiaq.com/stories/article/judge-weighs-manslaughter-murder-verdict-for-rankin-inlet-man/",
-   "date": "2026-12-09T21:05:44+00:00",
-   "summary": "Lawyers debated in an Iqaluit courtroom Wednesday how drunk a man was when he beat another man to death with a two-by-four in Rankin Inlet three years ago."
-  },
-  {
    "source": "betakit",
    "source_name": "BetaKit",
    "category": "policy",
@@ -1155,17 +1034,6 @@
    "url": "https://sciencepolicy.ca/posts/alexandra-hancock/",
    "date": "2026-12-09T20:20:12+00:00",
    "summary": "Proposal Title: Strengthening Coastal Access Through Development of Public Right of Way Connected Conference Tracks: Civil Society, Public Trust, Social Cohesion, and Democratic Resilience Proposal Inspiration Having grown up in the rural areas of the East Coast, I am well-aware of the importance of the coastline to i…"
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Rankin Inlet to rely on backup generators until repairs can be made: QEC",
-   "url": "https://nunatsiaq.com/stories/article/rankin-inlet-to-rely-on-backup-generators-until-repairs-can-be-made-qec/",
-   "date": "2026-12-09T20:18:05+00:00",
-   "summary": "Rankin Inlet’s power plant will have to rely on emergency generators to meet the hamlet’s energy needs for the foreseeable future, Qulliq Energy Corp. told Nunatsiaq News Wednesday in an update."
   },
   {
    "source": "ainow",
@@ -1243,17 +1111,6 @@
    "url": "https://sciencepolicy.ca/posts/bryce-bogie/",
    "date": "2026-12-09T17:36:35+00:00",
    "summary": "Proposal Inspiration Mental health services across Canada are designed to reduce symptoms, prevent and respond to crises, and improve treatment access [1–2]. These goals are essential, but they leave a recovery gap. Namely, the persistence of cognitive difficulties that affect psychosocial functioning and quality of l…"
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Inuktut on ballots is legal obligation, says Nunavut languages commissioner",
-   "url": "https://nunatsiaq.com/stories/article/inuktut-on-ballots-is-legal-obligation-says-nunavut-languages-commissioner/",
-   "date": "2026-12-09T17:19:39+00:00",
-   "summary": "Including Inuktut on federal election ballots is a legal obligation under Nunavut’s Inuktut Protection Act, the territory’s languages commissioner says."
   },
   {
    "source": "csp",
@@ -1628,17 +1485,6 @@
    "url": "https://theconversation.com/why-europes-progressive-parties-should-use-strategic-foresight-to-reclaim-the-future-297560",
    "date": "2026-12-07T15:28:31+00:00",
    "summary": "Europe’s dense run of national elections is underway, but its progressive parties are approaching them without a compelling vision of the future. Can foresight help close that gap?"
-  },
-  {
-   "source": "conversation-ca-ai",
-   "source_name": "The Conversation Canada – AI",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Nvidia Jensen Huang scandal exemplifies Ayn Rand-inspired myth of the founder that puts tech’s tremendous power in hands of a few idolized leaders",
-   "url": "https://theconversation.com/nvidia-jensen-huang-scandal-exemplifies-ayn-rand-inspired-myth-of-the-founder-that-puts-techs-tremendous-power-in-hands-of-a-few-idolized-leaders-280883",
-   "date": "2026-12-07T13:18:48+00:00",
-   "summary": "The basic idea of the founder myth is simple: Only the founder has the vision, charisma and smarts to steer the company forward."
   },
   {
    "source": "geist",
@@ -2873,17 +2719,6 @@
    "summary": "Introducing the State of AI Ethics Report, Volume 8 (2026)"
   },
   {
-   "source": "ctf",
-   "source_name": "Canadian Teachers' Federation",
-   "category": "education",
-   "region": "Canada",
-   "type": "blog",
-   "title": "CTF/FCE Overview: Analysis of the 2026 Federal Budget",
-   "url": "https://www.ctf-fce.ca/ctf-fce-overview-analysis-of-the-2026-federal-budget/",
-   "date": "2026-11-10T14:30:21+00:00",
-   "summary": "Federal Budget 2026 falls short of recognizing public education as a cornerstone of Canada’s economic prosperity and national resilience. The post CTF/FCE Overview: Analysis of the 2026 Federal Budget appeared first on CTF-FCE ."
-  },
-  {
    "source": "maiei",
    "source_name": "Montreal AI Ethics Institute",
    "category": "community",
@@ -3542,39 +3377,6 @@
    "url": "https://digital-skills-jobs.europa.eu/en/latest/news/important-role-ai-ethics-specialists",
    "date": "2026-10-15T04:25:06+00:00",
    "summary": "IntroductionGenerative AI has been a major topic in the world of technology since its inception. Often, when one imagines how the development of the AI model looks like, the first thing that comes to mind is programmers who design architectures, provide data, or use algorithms; but people tend to forget that many othe…"
-  },
-  {
-   "source": "amii",
-   "source_name": "Amii – Updates & Insights",
-   "category": "institute",
-   "region": "Canada",
-   "type": "blog",
-   "title": "Growing Innovation: How Amii and Croptimistic Turned Ag Data into a Competitive AI Advantage",
-   "url": "https://www.amii.ca/updates-insights/growing-innovation-how-amii-and-croptimistic-turned-ag-data-into-a-competitive-ai-advantage",
-   "date": "2026-10-15T00:00:00+00:00",
-   "summary": "Growing Innovation: How Amii and Croptimistic Turned Ag Data into a Competitive AI Advantage"
-  },
-  {
-   "source": "animikii",
-   "source_name": "Animikii News River",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "newsletter",
-   "title": "IDSov Calls to Action from GIDA",
-   "url": "https://newsriver.animikii.com/archive/idsov-calls-to-action-from-gida/",
-   "date": "2026-10-14T19:00:00+00:00",
-   "summary": "Boozhoo News River Readers, It’s a short work week for many folks due to the Canadian statutory holiday this past Monday. It’s also a season of adjusting our thermostats and pulling on our sweaters as the 🌡️ temperatures and the 🍂 leaves drop. A friendly reminder our annual Indigenous youth scholarship application is …"
-  },
-  {
-   "source": "ctf",
-   "source_name": "Canadian Teachers' Federation",
-   "category": "education",
-   "region": "Canada",
-   "type": "blog",
-   "title": "CTF/FCE concerned National AI Literacy Initiative puts adoption before safety",
-   "url": "https://www.ctf-fce.ca/national-ai-literacy-initiative/",
-   "date": "2026-10-14T12:00:00+00:00",
-   "summary": "Educators, students, and families should define terms of engagement in K-12 schools. The post CTF/FCE concerned National AI Literacy Initiative puts adoption before safety appeared first on CTF-FCE ."
   },
   {
    "source": "ajl",
