@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T07:43:19+00:00",
+ "generated": "2026-12-16T04:46:20+00:00",
  "sources": {
   "mila": {
    "status": "ok",
@@ -12,7 +12,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.amii.ca/updates-insights",
-   "count": 7,
+   "count": 8,
    "undated": 0
   },
   "vector": {
@@ -31,7 +31,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://srinstitute.utoronto.ca/news",
-   "count": 9,
+   "count": 8,
    "undated": 0
   },
   "maiei": {
@@ -337,10 +337,11 @@
    "count": 12
   },
   "enc": {
-   "status": "error",
-   "feed": null,
-   "count": 0,
-   "error": "scrape: <urlopen error timed out>"
+   "status": "ok",
+   "method": "scraped",
+   "feed": "https://educationnewscanada.com/",
+   "count": 10,
+   "undated": 0
   },
   "academica": {
    "status": "ok",
@@ -374,22 +375,22 @@
    "error": "HTTP Error 404: Not Found"
   },
   "yt-amii": {
-   "status": "error",
-   "feed": null,
-   "count": 0,
-   "error": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxxisInVr7upxv1yUhSgdBA: HTTP Error 503: Service Unavailable"
+   "status": "ok",
+   "method": "feed",
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxxisInVr7upxv1yUhSgdBA",
+   "count": 15
   },
   "yt-vector": {
-   "status": "error",
-   "feed": null,
-   "count": 0,
-   "error": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFCbqKIQ-8mca0zmMVziAfg: HTTP Error 503: Service Unavailable"
+   "status": "ok",
+   "method": "feed",
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFCbqKIQ-8mca0zmMVziAfg",
+   "count": 4
   },
   "yt-cifar": {
-   "status": "error",
-   "feed": null,
-   "count": 0,
-   "error": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZj1nnTIiutUjEg-22e8UTA: HTTP Error 503: Service Unavailable"
+   "status": "ok",
+   "method": "feed",
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZj1nnTIiutUjEg-22e8UTA",
+   "count": 1
   },
   "yt-sri": {
    "status": "error",
@@ -398,10 +399,10 @@
    "error": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXmZkD_OFXayyq8Pr3c13ow: HTTP Error 503: Service Unavailable"
   },
   "yt-turing": {
-   "status": "error",
-   "feed": null,
-   "count": 0,
-   "error": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqUddmx15-B9s1fsUn3AEBw: HTTP Error 503: Service Unavailable"
+   "status": "ok",
+   "method": "feed",
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqUddmx15-B9s1fsUn3AEBw",
+   "count": 0
   },
   "yt-ada": {
    "status": "error",
@@ -410,10 +411,10 @@
    "error": "HTTP Error 404: Not Found"
   },
   "yt-rpf": {
-   "status": "error",
-   "feed": null,
-   "count": 0,
-   "error": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsUyEbIMzpE-zdfwmB9zFeA: HTTP Error 503: Service Unavailable"
+   "status": "ok",
+   "method": "feed",
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsUyEbIMzpE-zdfwmB9zFeA",
+   "count": 4
   },
   "yt-raise": {
    "status": "error",
