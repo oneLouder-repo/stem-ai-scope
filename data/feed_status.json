@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:46:20+00:00",
+ "generated": "2026-12-16T19:56:27+00:00",
  "sources": {
   "mila": {
    "status": "ok",
@@ -54,10 +54,10 @@
    "undated": 0
   },
   "actua": {
-   "status": "ok",
-   "method": "feed",
+   "status": "error",
    "feed": "https://actua.ca/feed/",
-   "count": 0
+   "count": 0,
+   "error": "https://actua.ca/feed/: HTTP Error 503: Service Unavailable; scrape: HTTP Error 503: Service Unavailable"
   },
   "digitalmoment": {
    "status": "ok",
@@ -115,7 +115,7 @@
    "status": "ok",
    "method": "feed",
    "feed": "https://newsriver.animikii.com/rss",
-   "count": 7
+   "count": 8
   },
   "fnigc": {
    "status": "ok",
@@ -259,7 +259,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.computingatschool.org.uk/forum-news-blogs",
-   "count": 9,
+   "count": 10,
    "undated": 0
   },
   "govuk-dfe": {
@@ -393,10 +393,10 @@
    "count": 1
   },
   "yt-sri": {
-   "status": "error",
-   "feed": null,
-   "count": 0,
-   "error": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXmZkD_OFXayyq8Pr3c13ow: HTTP Error 503: Service Unavailable"
+   "status": "ok",
+   "method": "feed",
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXmZkD_OFXayyq8Pr3c13ow",
+   "count": 15
   },
   "yt-turing": {
    "status": "ok",
