@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:56:27+00:00",
+ "generated": "2026-12-17T16:38:35+00:00",
  "sources": {
   "mila": {
    "status": "ok",
@@ -12,7 +12,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.amii.ca/updates-insights",
-   "count": 8,
+   "count": 10,
    "undated": 0
   },
   "vector": {
@@ -54,10 +54,10 @@
    "undated": 0
   },
   "actua": {
-   "status": "error",
+   "status": "ok",
+   "method": "feed",
    "feed": "https://actua.ca/feed/",
-   "count": 0,
-   "error": "https://actua.ca/feed/: HTTP Error 503: Service Unavailable; scrape: HTTP Error 503: Service Unavailable"
+   "count": 0
   },
   "digitalmoment": {
    "status": "ok",
@@ -136,10 +136,10 @@
    "count": 10
   },
   "ilr": {
-   "status": "error",
+   "status": "ok",
+   "method": "feed",
    "feed": "https://ilrtoday.ca/feed/",
-   "count": 0,
-   "error": "https://ilrtoday.ca/feed/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'ilrtoday.ca'. (_ssl.c:1011)>; scrape: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'ilrtoday.ca'. (_ssl.c:1011)>"
+   "count": 0
   },
   "blackinai": {
    "status": "error",
@@ -233,7 +233,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.lcfi.ac.uk/",
-   "count": 1,
+   "count": 2,
    "undated": 0
   },
   "efi": {
@@ -284,7 +284,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://digital-skills-jobs.europa.eu/en/latest/news",
-   "count": 7,
+   "count": 6,
    "undated": 0
   },
   "kicampus": {
@@ -353,7 +353,7 @@
    "status": "ok",
    "method": "feed",
    "feed": "https://feeds.captivate.fm/techpolicypress/",
-   "count": 13
+   "count": 12
   },
   "unesco-aied": {
    "status": "error",
@@ -414,7 +414,7 @@
    "status": "ok",
    "method": "feed",
    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsUyEbIMzpE-zdfwmB9zFeA",
-   "count": 4
+   "count": 9
   },
   "yt-raise": {
    "status": "error",
