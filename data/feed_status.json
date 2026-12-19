@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T16:16:49+00:00",
+ "generated": "2026-12-19T15:29:27+00:00",
  "sources": {
   "mila": {
    "status": "ok",
@@ -12,7 +12,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.amii.ca/updates-insights",
-   "count": 10,
+   "count": 9,
    "undated": 0
   },
   "vector": {
@@ -233,7 +233,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.lcfi.ac.uk/",
-   "count": 1,
+   "count": 2,
    "undated": 0
   },
   "efi": {
@@ -319,10 +319,10 @@
    "count": 15
   },
   "geist": {
-   "status": "ok",
-   "method": "feed",
+   "status": "error",
    "feed": "https://www.michaelgeist.ca/feed/",
-   "count": 10
+   "count": 0,
+   "error": "https://www.michaelgeist.ca/feed/: HTTP Error 500: Internal Server Error; scrape: HTTP Error 500: Internal Server Error"
   },
   "betakit": {
    "status": "ok",
@@ -353,14 +353,13 @@
    "status": "ok",
    "method": "feed",
    "feed": "https://feeds.captivate.fm/techpolicypress/",
-   "count": 12
+   "count": 11
   },
   "unesco-aied": {
-   "status": "ok",
-   "method": "scraped",
-   "feed": "https://www.unesco.org/en/digital-education/artificial-intelligence",
-   "count": 2,
-   "undated": 0
+   "status": "error",
+   "feed": null,
+   "count": 0,
+   "error": "scrape: Remote end closed connection without response"
   },
   "oecd-ai": {
    "status": "ok",
