@@ -1,6 +1,266 @@
 {
  "items": [
   {
+   "id": "5e0e2736f6",
+   "url": "https://academica.ca/top-ten/algonquin-loyalist-fleming-slc-announce-new-programs-on-campuses/",
+   "title": "Postsecondary institutions announce new programs on campuses",
+   "publisher": "Academica Top Ten",
+   "author": "",
+   "date": "2026-12-18",
+   "summary": "Several colleges and universities have announced new programs. Algoma University is launching a Master of Applied Artificial Intelligence that will train students to develop AI tools. Algonquin College has launched a three-year Bachelor of Business Administration that ncludes a paid co-op placement. Loyalist College w…",
+   "topics": [
+    "education-k12",
+    "post-secondary",
+    "stem-outreach"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W51",
+   "via": "feed"
+  },
+  {
+   "id": "64431a0f2d",
+   "url": "https://www.aptnnews.ca/featured/ai-generated-innu-poet-raises-ire-of-indigenous-artists-and-activists-in-quebec/",
+   "title": "AI-generated ‘Innu’ poet raises ire of Indigenous artists and activists in Quebec",
+   "publisher": "APTN News",
+   "author": "",
+   "date": "2026-12-18",
+   "summary": "A non-Indigenous writer ranked on the short-list of Radio-Canada’s creative writing prize with an AI-generated poem based on works by Indigenous poets. The post AI-generated ‘Innu’ poet raises ire of Indigenous artists and activists in Quebec appeared first on APTN News .",
+   "topics": [
+    "indigenous",
+    "creative"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W51",
+   "via": "feed"
+  },
+  {
+   "id": "f64cd5bb9d",
+   "url": "https://betakit.com/agentic-ai-is-exposing-the-cost-of-canadas-open-banking-delays/",
+   "title": "Agentic AI is exposing the cost of Canada’s open banking delays",
+   "publisher": "BetaKit",
+   "author": "",
+   "date": "2026-12-18",
+   "summary": "Rebecca Mulholland writes that agentic AI isn’t a reason for policymakers to pause their work, but to accelerate it. The post Agentic AI is exposing the cost of Canada’s open banking delays first appeared on BetaKit .",
+   "topics": [
+    "policy",
+    "stem-outreach"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W51",
+   "via": "feed"
+  },
+  {
+   "id": "6c48ccb1d9",
+   "url": "https://www.youtube.com/shorts/lGOa3JssPqQ",
+   "title": "Upper Bound #AI Conference – Boundless Possibilities",
+   "publisher": "Amii (YouTube)",
+   "author": "",
+   "date": "2026-12-17",
+   "summary": "What’s next in AI? Find out at Upper Bound, the AI conference where thousands of researchers, business leaders, students, and innovators in Edmonton actively shape the next era of AI. Early bird passes are just $475 for a limited time! Get your pass at https://www.upperbound.ai/2027",
+   "topics": [
+    "funding",
+    "education-k12",
+    "research"
+   ],
+   "region": "Canada",
+   "kind": "video",
+   "week": "2026-W51",
+   "via": "feed"
+  },
+  {
+   "id": "220d3ff4ed",
+   "url": "https://www.youtube.com/watch?v=Hcpph5UD5q8",
+   "title": "Upper Bound #AI Conference – Boundless Possibilities",
+   "publisher": "Amii (YouTube)",
+   "author": "",
+   "date": "2026-12-17",
+   "summary": "What’s next in AI? Find out at Upper Bound, the AI conference where thousands of researchers, business leaders, students, and innovators in Edmonton actively shape the next era of AI. Early bird passes are just $475 for a limited time! Get your pass at https://www.upperbound.ai/2027",
+   "topics": [
+    "funding",
+    "education-k12",
+    "research"
+   ],
+   "region": "Canada",
+   "kind": "video",
+   "week": "2026-W51",
+   "via": "feed"
+  },
+  {
+   "id": "7f71a84fdd",
+   "url": "https://www.youtube.com/watch?v=HRJFo0DdRT0",
+   "title": "Ana Vijay, PhD student at the University of Cambridge | Ada Computer Science",
+   "publisher": "Raspberry Pi Foundation (YouTube)",
+   "author": "",
+   "date": "2026-12-17",
+   "summary": "Ana Vijay is a PhD student in computer science at the University of Cambridge, researching digital forensics and how we can teach cyber security more effectively. In this video, she explains digital forensics and incident response, the detective work that happens after a cyber attack. She also talks about her route fr…",
+   "topics": [
+    "education-k12",
+    "post-secondary",
+    "research"
+   ],
+   "region": "UK",
+   "kind": "video",
+   "week": "2026-W51",
+   "via": "feed"
+  },
+  {
+   "id": "6f1e8c2eee",
+   "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+   "title": "‘Strict liability’: The legal standard several states are using to try to rein in AI",
+   "publisher": "The Conversation Canada – AI",
+   "author": "",
+   "date": "2026-12-17",
+   "summary": "Making AI accountable for ‘strict liability’ in court would shift risk from the public to the companies seeking fortunes.",
+   "topics": [
+    "ethics",
+    "safety"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W51",
+   "via": "feed"
+  },
+  {
+   "id": "79b319ebdd",
+   "url": "https://www.youtube.com/watch?v=4wfljmL4gGw",
+   "title": "Tom Jarman, robotics software engineer at Loop Technology | Ada Computer Science",
+   "publisher": "Raspberry Pi Foundation (YouTube)",
+   "author": "",
+   "date": "2026-12-17",
+   "summary": "Tom Jarman is a robotics software engineer at Loop Technology, which makes high accuracy carbon fibre production lines using big robot arms. In this video, he talks about his route from computer science into robotics, just how strong industrial robots are, why they need tricking into the right position, and the many d…",
+   "topics": [
+    "stem-outreach"
+   ],
+   "region": "UK",
+   "kind": "video",
+   "week": "2026-W51",
+   "via": "feed"
+  },
+  {
+   "id": "00f7ccfee5",
+   "url": "https://www.youtube.com/watch?v=ITdNxIiW0Jo",
+   "title": "Andy Briggs, head of software engineering at Surevine | Ada Computer Science",
+   "publisher": "Raspberry Pi Foundation (YouTube)",
+   "author": "",
+   "date": "2026-12-17",
+   "summary": "Andy Briggs is head of software engineering at Surevine, a small company that builds software to help people work together online while keeping them safe from cyber security threats. In this video, he talks about how a book about secret codes got him into cyber security, why building software is a really creative job …",
+   "topics": [
+    "creative",
+    "workforce"
+   ],
+   "region": "UK",
+   "kind": "video",
+   "week": "2026-W51",
+   "via": "feed"
+  },
+  {
+   "id": "9986f7be05",
+   "url": "https://www.raspberrypi.org/blog/why-computer-science-belongs-in-every-classroom-qa-with-cstas-jake-baskin/",
+   "title": "Why computer science belongs in every classroom: Interview with CSTA’s Jake Baskin",
+   "publisher": "Raspberry Pi Foundation blog (Experience AI)",
+   "author": "",
+   "date": "2026-12-16",
+   "summary": "As artificial intelligence (AI) continues to reshape how we live, learn, teach, and work, teachers are asking big questions about the future of computer science education. Should we still be teaching young people how to code? How do we ensure computer science isn’t treated as a niche subject reserved for a select few?…",
+   "topics": [
+    "education-k12",
+    "teachers",
+    "youth"
+   ],
+   "region": "UK",
+   "kind": "news",
+   "week": "2026-W51",
+   "via": "feed"
+  },
+  {
+   "id": "ae4e4da2d1",
+   "url": "https://theconversation.com/the-tone-of-a-robot-what-early-childhood-educators-think-about-using-ai-298861",
+   "title": "‘The tone of a robot’: what early childhood educators think about using AI",
+   "publisher": "The Conversation Canada – AI",
+   "author": "",
+   "date": "2026-12-16",
+   "summary": "There has been lots of focus on AI use in schools and unis. But how is the technology being used in early childhood services?",
+   "topics": [
+    "education-k12",
+    "teachers"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W51",
+   "via": "feed"
+  },
+  {
+   "id": "2e4c1e844e",
+   "url": "https://sciencepolicy.ca/posts/luncheon-talk-with-elissa-strome/",
+   "title": "Luncheon Talk with Elissa Strome",
+   "publisher": "Canadian Science Policy Centre",
+   "author": "",
+   "date": "2026-12-16",
+   "summary": "Summary of the Discussion Public trust in AI Although Canada helped invent the technology, Canadians report some of the lowest trust in AI worldwide; one study ranked Canada 42nd of 47 countries. Concerns about job losses, online harms and data centres straining power grids were described as valid. Trust has to be ear…",
+   "topics": [
+    "ethics",
+    "safety",
+    "research",
+    "workforce"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W51",
+   "via": "feed"
+  },
+  {
+   "id": "4af2a4a133",
+   "url": "https://www.amii.ca/updates-insights/ai-for-all-essentials-for-canadians-is-the-start",
+   "title": "AI for All: Essentials for Canadians is the start of AI literacy, not the end — Alberta Machine Intelligence Institute",
+   "publisher": "Amii – Updates & Insights",
+   "author": "",
+   "date": "2026-12-16",
+   "summary": "",
+   "topics": [
+    "literacy"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W51",
+   "via": "feed"
+  },
+  {
+   "id": "cee8d1c92a",
+   "url": "https://theconversation.com/church-leaders-are-setting-limits-on-ai-use-and-prioritizing-human-connections-study-finds-296561",
+   "title": "Church leaders are setting limits on AI use and prioritizing human connections, study finds",
+   "publisher": "The Conversation Canada – AI",
+   "author": "",
+   "date": "2026-12-16",
+   "summary": "Religious institutions are guiding AI use in ways that take into account their communities’ values and changing needs.",
+   "topics": [
+    "community",
+    "research"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W51",
+   "via": "feed"
+  },
+  {
+   "id": "f2594bf496",
+   "url": "https://www.raspberrypi.org/blog/teaching-computing-in-low-resource-settings-join-the-research-seminar-mini-series/",
+   "title": "Teaching computing in low-resource settings: Join the research seminar mini-series",
+   "publisher": "Raspberry Pi Foundation blog (Experience AI)",
+   "author": "",
+   "date": "2026-12-14",
+   "summary": "For the last six years, once a month, we have hosted an online seminar sharing computing education research. We usually organise the seminars as year-long series with changing themes. In 2026, our theme was ‘Applied AI: Teaching about AI across the curriculum’ and in 2025 it was ‘Teaching about AI and data science’.  …",
+   "topics": [
+    "education-k12",
+    "research"
+   ],
+   "region": "UK",
+   "kind": "news",
+   "week": "2026-W51",
+   "via": "feed"
+  },
+  {
    "id": "9b4d323ad4",
    "url": "https://betakit.com/canadian-indian-university-of-waterloo-students-convene-for-ai-health-hackathon/",
    "title": "Canadian, Indian University of Waterloo students convene for AI health hackathon",

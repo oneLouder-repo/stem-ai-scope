@@ -1,5 +1,19 @@
 [
  {
+  "id": "2026-W51",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "headline": "15 signals: education-k12, research, stem-outreach",
+  "count": 15,
+  "themes": [
+   "education-k12",
+   "research",
+   "stem-outreach",
+   "teachers"
+  ],
+  "generated_by": "auto-feeds"
+ },
+ {
   "id": "2026-W50",
   "start": "2026-12-07",
   "end": "2026-12-13",
