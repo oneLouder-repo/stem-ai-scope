@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-21T19:50:25+00:00",
+ "generated": "2026-12-22T17:35:05+00:00",
  "sources": {
   "mila": {
    "status": "ok",
    "method": "scraped",
    "feed": "https://mila.quebec/en/news",
-   "count": 6,
+   "count": 7,
    "undated": 0
   },
   "amii": {
@@ -31,7 +31,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://srinstitute.utoronto.ca/news",
-   "count": 6,
+   "count": 8,
    "undated": 0
   },
   "maiei": {
@@ -233,7 +233,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.lcfi.ac.uk/",
-   "count": 2,
+   "count": 0,
    "undated": 0
   },
   "efi": {
@@ -259,7 +259,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.computingatschool.org.uk/forum-news-blogs",
-   "count": 10,
+   "count": 9,
    "undated": 0
   },
   "govuk-dfe": {
@@ -384,7 +384,7 @@
    "status": "ok",
    "method": "feed",
    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFCbqKIQ-8mca0zmMVziAfg",
-   "count": 3
+   "count": 2
   },
   "yt-cifar": {
    "status": "ok",
