@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:35:05+00:00",
+ "generated": "2026-12-23T17:22:08+00:00",
  "sources": {
   "mila": {
    "status": "ok",
@@ -233,7 +233,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.lcfi.ac.uk/",
-   "count": 0,
+   "count": 1,
    "undated": 0
   },
   "efi": {
@@ -284,7 +284,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://digital-skills-jobs.europa.eu/en/latest/news",
-   "count": 9,
+   "count": 8,
    "undated": 0
   },
   "kicampus": {
@@ -356,10 +356,11 @@
    "count": 12
   },
   "unesco-aied": {
-   "status": "error",
-   "feed": null,
-   "count": 0,
-   "error": "scrape: Remote end closed connection without response"
+   "status": "ok",
+   "method": "scraped",
+   "feed": "https://www.unesco.org/en/digital-education/artificial-intelligence",
+   "count": 2,
+   "undated": 0
   },
   "oecd-ai": {
    "status": "ok",

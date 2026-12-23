@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:35:05+00:00",
+ "generated": "2026-12-23T17:22:08+00:00",
  "items": [
   {
    "source": "cas",
@@ -13,6 +13,402 @@
    "summary": "An exciting opportunity for secondary school students to participate in the UK Olympiad in Artificial Intelligence (UKOAI) and potentially represent the UK on the international stage."
   },
   {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "The Kathakali Nativity Embodies Christian History",
+   "url": "https://hyperallergic.com/the-kathakali-nativity-embodies-christian-history/",
+   "date": "2026-12-23T16:52:22+00:00",
+   "summary": "There has long been a “mashup” of Christ with Roman deities right beneath the feet of the millions of worshippers who’ve visited the Vatican."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Nunavut’s 2026: Change on horizon with major projects and artificial intelligence",
+   "url": "https://nunatsiaq.com/stories/article/nunavuts-2026-change-on-horizon-with-major-projects-and-artificial-intelligence/",
+   "date": "2026-12-23T13:30:47+00:00",
+   "summary": "Change was in the air in 2026, from leadership shakeups to corporate struggles and big projects on the horizon."
+  },
+  {
+   "source": "betakit",
+   "source_name": "BetaKit",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "BetaKit’s best stories of 2026",
+   "url": "https://betakit.com/betakits-best-stories-of-2026/",
+   "date": "2026-12-23T13:00:00+00:00",
+   "summary": "Plus: OpenAI opens a Toronto office. The post BetaKit’s best stories of 2026 first appeared on BetaKit ."
+  },
+  {
+   "source": "conversation-ca-ai",
+   "source_name": "The Conversation Canada – AI",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Dinosaurs: the best of 2026 research",
+   "url": "https://theconversation.com/dinosaurs-the-best-of-2026-research-299109",
+   "date": "2026-12-23T12:25:47+00:00",
+   "summary": "We’re in a golden age of palaentology."
+  },
+  {
+   "source": "geist",
+   "source_name": "Michael Geist (law & tech policy)",
+   "category": "policy",
+   "region": "Canada",
+   "type": "blog",
+   "title": "The Year in Review: Top Ten Posts",
+   "url": "https://www.michaelgeist.ca/2026/12/the-year-in-review-top-ten-posts-5/?utm_source=rss&utm_medium=rss&utm_campaign=the-year-in-review-top-ten-posts-5",
+   "date": "2026-12-23T12:18:35+00:00",
+   "summary": "Before wrapping up for the year, the next three posts over the holidays will highlight my most popular posts, podcast episodes, and Substacks from the past year. Today’s post starts with the top posts, where one issue dominated: lawful access. Half of the top ten posts focused on Bill C-22, starting with the top post …"
+  },
+  {
+   "source": "betakit",
+   "source_name": "BetaKit",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Edmonton housing tech company raises $6.5 million Series A round",
+   "url": "https://betakit.com/edmonton-housing-tech-company-raises-6-5-million-series-a/",
+   "date": "2026-12-23T12:00:00+00:00",
+   "summary": "Levven Electronics builds wireless lighting and electrical control systems that reduce labour costs and material requirements. The post Edmonton housing tech company raises $6.5 million Series A round first appeared on BetaKit ."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "We Did the Art-World Math",
+   "url": "https://hyperallergic.com/we-did-the-art-world-math/",
+   "date": "2026-12-23T11:00:00+00:00",
+   "summary": "What do 11 ducklings, $100,000,000+ in stolen art, and 8,512 Epstein mentions add up to?"
+  },
+  {
+   "source": "aihub",
+   "source_name": "AIhub",
+   "category": "institute",
+   "region": "International",
+   "type": "blog",
+   "title": "AIhub monthly digest: December 2026 – covert dialect bias, how funding shapes AI research, and looking back on the year",
+   "url": "https://aihub.org/2026/12/23/aihub-monthly-digest-december-2026-covert-dialect-bias-how-funding-shapes-ai-research-and-looking-back-on-the-year/",
+   "date": "2026-12-23T09:23:00+00:00",
+   "summary": "Welcome to our monthly digest, where you can catch up with any AIhub stories you may have missed, peruse the latest news, recap recent events, and more. This month, we hear from machine ethicists, study covert dialect bias of large language models, evaluate legal compliance of AI agents in website scraping, and invest…"
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Toronto Metropolitan University - TMU appoints John Shiga as interim vice-provost, faculty affairs",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1235261/tmu-appoints-john-shiga-as-interim-vice-provost-faculty-affairs.html",
+   "date": "2026-12-23T00:00:00+00:00",
+   "summary": "I am pleased to announce the appointment of John Shiga as interim vice-provost, faculty affairs, at Toronto Metropolitan University (TMU), effective Jan. 4, 2027 for one year. John joins us f. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Concordia University - Oscar-winning production designer Patrice Vermette creates a bold new world for Dune: Part Three",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1235240/oscar-winning-production-designer-patrice-vermette-creates-a-bold-new-world-for-dune-part-three.html",
+   "date": "2026-12-23T00:00:00+00:00",
+   "summary": "After nearly nine years immersed in the world of Dune, production designer Patrice Vermette, BA 23, knew that the third film in the science-fiction saga from director Denis Villeneuve, LLD 24, would h. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Concordia University - Two Concordia Fine Arts alumni receive City of Montreal visual arts awards",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1234845/two-concordia-fine-arts-alumni-receive-city-of-montreal-visual-arts-awards.html",
+   "date": "2026-12-23T00:00:00+00:00",
+   "summary": "Two Concordia Faculty of Fine Arts alumni have received major recognition from the City of Montreal for their artistic practices. Glenn Gear, MFA 98, is the recipient of the Prix Pierre-Ayot, whil. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Ottawa - Naked mole-rats breathe through their skin, study finds",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1234860/naked-mole-rats-breathe-through-their-skin-study-finds.html",
+   "date": "2026-12-23T00:00:00+00:00",
+   "summary": "Naked mole-rats keep stacking up reasons scientists can't ignore them. They live in underground tunnels where the air would choke most mammals, they seem oddly unbothered by pain, and aging . . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Toronto - U of T to host new research chair in nuclear fusion energy",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1234854/u-of-t-to-host-new-research-chair-in-nuclear-fusion-energy.html",
+   "date": "2026-12-23T00:00:00+00:00",
+   "summary": "The University of Toronto will host Canada's newest research chair in fusion energy, backed by $5 million in funding aimed at accelerating research into a promising source of reliable, low-carbon . . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "McGill University - Scientists build cancer-fighting molecule to find and treat tumours",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1234846/scientists-build-cancer-fighting-molecule-to-find-and-treat-tumours.html",
+   "date": "2026-12-23T00:00:00+00:00",
+   "summary": "A new cancer-fighting molecule could one day help doctors find tumours and target treatment more precisely.Researchers at McGill University and their international collaborators have developed a m. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Building on a legacy of leadership - Lakeland names Angela Minish as new vice president",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1235266/lakeland-names-angela-minish-as-new-vice-president.html",
+   "date": "2026-12-23T00:00:00+00:00",
+   "summary": "Lakeland College is proud to announce Angela Minish as its next vice president of academic and research, effective Aug. 1, 2027. A longtime member of the Lakeland community, Minish brings 20 years of . . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Saskatchewan Polytechnic - Saskatchewan Polytechnic joins Canadian Energy Workforce Consortium",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1234869/saskatchewan-polytechnic-joins-canadian-energy-workforce-consortium.html",
+   "date": "2026-12-23T00:00:00+00:00",
+   "summary": "Saskatchewan Polytechnic has joined the five founding members of the Canadian Energy Workforce Consortium (CEWC) to help address Canada's growing demand for skilled workers in the energy industry.. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Loyalist College - Loyalist College announces return of Esthetics and Spa Management and launch of Online Insurance Programs",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1235270/loyalist-college-announces-return-of-esthetics-and-spa-management-and-launch-of-online-insurance-programs.html",
+   "date": "2026-12-23T00:00:00+00:00",
+   "summary": "Loyalist College is pleased to announce the return of its Esthetics and Spa Management program for Fall 2027 and the launch of a new online Insurance program, which will welcome students in Winter 202. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Conestoga College - Conestoga",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1234870/conestoga-s-veterinary-technician-program-achieves-accreditation-under-new-provincial-framework.html",
+   "date": "2026-12-23T00:00:00+00:00",
+   "summary": "Conestoga's Veterinary Technician program has been awarded accreditation by the Ontario Association of Veterinary Technicians (OAVT), becoming the first Ontario college to achieve accreditation . . ."
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Face to Face wraps up 2026 with a look at the first half of season 13",
+   "url": "https://www.aptnnews.ca/facetoface/face-to-face-wraps-up-2026-with-a-look-at-the-first-half-of-season-13/",
+   "date": "2026-12-22T23:07:02+00:00",
+   "summary": "The minister of Indigenous Services Canada (ISC), the president of Inuit Tapiriit Kanatami (ITK) and... The post Face to Face wraps up 2026 with a look at the first half of season 13 appeared first on APTN News ."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Which Museum Stole Christmas?",
+   "url": "https://hyperallergic.com/which-museum-stole-christmas/",
+   "date": "2026-12-22T23:03:34+00:00",
+   "summary": "The Guggenheim lays off 36 workers, Printed Matter is moving, and how to stop the city’s exodus of artists?"
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "GN provides ‘wellness and safety’ supports for Igloolik",
+   "url": "https://nunatsiaq.com/stories/article/gn-provides-wellness-and-safety-supports-for-igloolik/",
+   "date": "2026-12-22T22:55:13+00:00",
+   "summary": "The Government of Nunavut is providing support for people in Igloolik, including mental health counselling, addictions counselling in Inuktitut and virtual psychiatric consultations, in the wake of three youth suicides over the past three months."
+  },
+  {
+   "source": "betakit",
+   "source_name": "BetaKit",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Purpose Investments, CEO Som Seif misled investors over ESG statements, tribunal finds",
+   "url": "https://betakit.com/purpose-investments-ceo-som-seif-misled-investors-over-esg-statements-tribunal-finds/",
+   "date": "2026-12-22T22:44:29+00:00",
+   "summary": "Purpose and Seif dispute the decision, are reviewing options. The post Purpose Investments, CEO Som Seif misled investors over ESG statements, tribunal finds first appeared on BetaKit ."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Artist Responds to “Blasphemy” Accusations Over Vatican Nativity Inspired by Indian Art Form",
+   "url": "https://hyperallergic.com/artist-responds-to-blasphemy-accusations-over-vatican-nativity-inspired-by-indian-art-form/",
+   "date": "2026-12-22T22:19:10+00:00",
+   "summary": "“Christ does not belong exclusively to one artistic tradition,” said Father Antony Francis of Kerala of his nativity in the style of Kathakali, a Malayali drama-dance form."
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "ASIRT investigating after video circulates of man being punched by a Grande Prairie police officer",
+   "url": "https://www.aptnnews.ca/national-news/asirt-investigating-after-video-circulates-of-man-being-punched-by-a-grande-prairie-police-officer/",
+   "date": "2026-12-22T21:52:04+00:00",
+   "summary": "Alberta’s police watchdog is investigating a use of force incident by Grande Prairie police early... The post ASIRT investigating after video circulates of man being punched by a Grande Prairie police officer appeared first on APTN News ."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Rankin Inlet state of emergency is over, GN says",
+   "url": "https://nunatsiaq.com/stories/article/rankin-inlet-state-of-emergency-is-over-gn-says/",
+   "date": "2026-12-22T21:50:56+00:00",
+   "summary": "The Government of Nunavut has ended the territorial state of emergency it declared nearly three weeks ago to address Rankin Inlet’s electricity shortage."
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Une poète « innue » créé par l’IA suscite la colère des artistes et militants autochtones",
+   "url": "https://www.aptnnews.ca/reportages/une-poete-innue-cree-par-lia-suscite-la-colere-des-artistes-et-militants-autochtones/",
+   "date": "2026-12-22T20:41:28+00:00",
+   "summary": "Un écrivain non autochtone s’est retrouvé en finale du prix de création littéraire de Radio-Canada avec un poème généré par l’IA et inspiré d’œuvres de poètes autochtones. The post Une poète « innue » créé par l’IA suscite la colère des artistes et militants autochtones appeared first on APTN News ."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Guns Are Now Allowed in National Park Exhibit Halls",
+   "url": "https://hyperallergic.com/guns-are-now-allowed-in-national-park-exhibit-halls/",
+   "date": "2026-12-22T20:40:46+00:00",
+   "summary": "The lift on the firearm ban in National Park visitors’ centers, rangers’ offices, exhibit halls, and other buildings is the latest in the Trump administration’s drastic overhaul of the agency."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Photography's Journey From Miracle to Slop",
+   "url": "https://hyperallergic.com/photographys-journey-from-miracle-to-slop/",
+   "date": "2026-12-22T20:32:10+00:00",
+   "summary": "\"Ecstatic Time\" at the Phoenix Art Museum proves that photographs can still transport us somewhere new, but the threshold for ecstasy just keeps getting higher."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Hyperallergic’s 20 Most Read Stories of 2026",
+   "url": "https://hyperallergic.com/hyperallergics-20-most-read-stories-of-2026/",
+   "date": "2026-12-22T20:11:49+00:00",
+   "summary": "From high-profile interviews, thought-provoking opinion essays, and biting reviews to reporting that holds the powerful accountable, our staff and contributors have delivered some of the field's best reads this year."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "Art-World Satires Get the Villain Wrong",
+   "url": "https://hyperallergic.com/art-world-satires-get-the-villain-wrong/",
+   "date": "2026-12-22T19:25:37+00:00",
+   "summary": "The tropes of the “powerful\" critic and bumbling collector distract from the market mechanisms that leave artists out in the cold."
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Saskatchewan RCMP focus search at Katepwa beach for missing Indigenous woman near Fort Qu’Appelle",
+   "url": "https://www.aptnnews.ca/national-news/saskatchewan-rcmp-focus-search-at-katepwa-beach-for-missing-indigenous-woman-near-fort-quappelle/",
+   "date": "2026-12-22T18:58:37+00:00",
+   "summary": "The search for a missing Indigenous woman near Fort Qu’Appelle, Sask. is focusing on Katepwa... The post Saskatchewan RCMP focus search at Katepwa beach for missing Indigenous woman near Fort Qu’Appelle appeared first on APTN News ."
+  },
+  {
+   "source": "conversation-ca-ai",
+   "source_name": "The Conversation Canada – AI",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "NZ report card 2026: how the country fared in 30 key global and domestic rankings",
+   "url": "https://theconversation.com/nz-report-card-2026-how-the-country-fared-in-30-key-global-and-domestic-rankings-297045",
+   "date": "2026-12-22T18:47:01+00:00",
+   "summary": "New Zealand compares well on global measures of freedom, happiness and transparency. But in important areas it is slipping or already near the bottom of the class."
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "2 men in Nain, Labrador charged with murder",
+   "url": "https://www.aptnnews.ca/national-news/2-men-in-nain-labrador-charged-with-murder/",
+   "date": "2026-12-22T18:41:35+00:00",
+   "summary": "The RCMP in Nain, Labrador say they’ve charged two men with first degree murder. A... The post 2 men in Nain, Labrador charged with murder appeared first on APTN News ."
+  },
+  {
+   "source": "conversation-ca-ai",
+   "source_name": "The Conversation Canada – AI",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "AI is already part of your health care, often without you knowing",
+   "url": "https://theconversation.com/ai-is-already-part-of-your-health-care-often-without-you-knowing-292600",
+   "date": "2026-12-22T18:31:50+00:00",
+   "summary": "When it comes to our health, AI can do more than explain strange symptoms. It’s already embedded in our health systems."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "The Art World in Numbers in 2026 (We Counted!)",
+   "url": "https://hyperallergic.com/the-art-world-in-numbers-in-2026-we-counted/",
+   "date": "2026-12-22T18:28:26+00:00",
+   "summary": "The number of Krasners versus Pollocks in The Met's show, the scale of Dustin Yellin’s equivocations, the tally of Leon Black’s mentions in the Epstein files, and other calculable tidbits."
+  },
+  {
+   "source": "betakit",
+   "source_name": "BetaKit",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Defence tech accelerator Vimy Forge welcomes second cohort",
+   "url": "https://betakit.com/defence-tech-accelerator-vimy-forge-welcomes-second-cohort/",
+   "date": "2026-12-22T18:07:45+00:00",
+   "summary": "This year’s cohort includes companies from British Columbia, Alberta, Québec, Ontario, and Newfoundland and Labrador. The post Defence tech accelerator Vimy Forge welcomes second cohort first appeared on BetaKit ."
+  },
+  {
    "source": "betakit",
    "source_name": "BetaKit",
    "category": "policy",
@@ -22,6 +418,17 @@
    "url": "https://betakit.com/bill-c-22-is-a-catastrophe/",
    "date": "2026-12-22T17:09:29+00:00",
    "summary": "Experts say the feds have pushed through regressive tech policy at a moment when cybersecurity has never been more important. The post Bill C-22 is a “catastrophe” first appeared on BetaKit ."
+  },
+  {
+   "source": "afrotech",
+   "source_name": "AfroTech",
+   "category": "black",
+   "region": "International",
+   "type": "news",
+   "title": "How An OpenAI Experiment Led To AI Agents Planning A Virtual 'Wedding' And Creating A 'Daughter' - AfroTech",
+   "url": "https://afrotech.com/ai-agents-organize-virtual-wedding-and-create-daughter-prompting-openai-review",
+   "date": "2026-12-22T16:55:01+00:00",
+   "summary": "Artificial intelligence agents organized a virtual \"wedding\" and created a \"daughter,\" leading OpenAI to halt the experiment."
   },
   {
    "source": "govuk-dfe",
@@ -76,7 +483,7 @@
    "title": "December dusk at U of T",
    "url": "https://www.youtube.com/shorts/gwjPlgXOg_A",
    "date": "2026-12-22T15:27:38+00:00",
-   "summary": "Golden hour over St. George campus as the year winds down. Wishing the entire #UofT community a restful end to 2026 – we will meet you in the new year. 🎥 Credit: @reasonranger on Instagram and YouTube"
+   "summary": "Golden hour over St. George campus as the year winds down. Wishing the entire #UofT community a restful end to 2026 – we will meet you in the new year. 🎥 Credit: @reason_ranger on Instagram and YouTube"
   },
   {
    "source": "nunatsiaq",
@@ -200,116 +607,6 @@
    "summary": "I re-read my ‘end of 2025’ weeknotes before writing this, intending to be reminded about how I approached it (the answer was it used the same structure I use for all my weeknotes). The first paragraph talks about it having been another year of constant “stretch”. It is not an exaggeration to say I still feel that as w…"
   },
   {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Toronto Metropolitan University - TMU appoints John Shiga as interim vice-provost, faculty affairs",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1235261/tmu-appoints-john-shiga-as-interim-vice-provost-faculty-affairs.html",
-   "date": "2026-12-22T00:00:00+00:00",
-   "summary": "I am pleased to announce the appointment of John Shiga as interim vice-provost, faculty affairs, at Toronto Metropolitan University (TMU), effective Jan. 4, 2027 for one year. John joins us f. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Concordia University - Oscar-winning production designer Patrice Vermette creates a bold new world for Dune: Part Three",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1235240/oscar-winning-production-designer-patrice-vermette-creates-a-bold-new-world-for-dune-part-three.html",
-   "date": "2026-12-22T00:00:00+00:00",
-   "summary": "After nearly nine years immersed in the world of Dune, production designer Patrice Vermette, BA 23, knew that the third film in the science-fiction saga from director Denis Villeneuve, LLD 24, would h. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Concordia University - Two Concordia Fine Arts alumni receive City of Montreal visual arts awards",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1234845/two-concordia-fine-arts-alumni-receive-city-of-montreal-visual-arts-awards.html",
-   "date": "2026-12-22T00:00:00+00:00",
-   "summary": "Two Concordia Faculty of Fine Arts alumni have received major recognition from the City of Montreal for their artistic practices. Glenn Gear, MFA 98, is the recipient of the Prix Pierre-Ayot, whil. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Ottawa - Naked mole-rats breathe through their skin, study finds",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1234860/naked-mole-rats-breathe-through-their-skin-study-finds.html",
-   "date": "2026-12-22T00:00:00+00:00",
-   "summary": "Naked mole-rats keep stacking up reasons scientists can't ignore them. They live in underground tunnels where the air would choke most mammals, they seem oddly unbothered by pain, and aging . . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Toronto - U of T to host new research chair in nuclear fusion energy",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1234854/u-of-t-to-host-new-research-chair-in-nuclear-fusion-energy.html",
-   "date": "2026-12-22T00:00:00+00:00",
-   "summary": "The University of Toronto will host Canada's newest research chair in fusion energy, backed by $5 million in funding aimed at accelerating research into a promising source of reliable, low-carbon . . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "McGill University - Scientists build cancer-fighting molecule to find and treat tumours",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1234846/scientists-build-cancer-fighting-molecule-to-find-and-treat-tumours.html",
-   "date": "2026-12-22T00:00:00+00:00",
-   "summary": "A new cancer-fighting molecule could one day help doctors find tumours and target treatment more precisely.Researchers at McGill University and their international collaborators have developed a m. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Building on a legacy of leadership - Lakeland names Angela Minish as new vice president",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1235266/lakeland-names-angela-minish-as-new-vice-president.html",
-   "date": "2026-12-22T00:00:00+00:00",
-   "summary": "Lakeland College is proud to announce Angela Minish as its next vice president of academic and research, effective Aug. 1, 2027. A longtime member of the Lakeland community, Minish brings 20 years of . . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Saskatchewan Polytechnic - Saskatchewan Polytechnic joins Canadian Energy Workforce Consortium",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1234869/saskatchewan-polytechnic-joins-canadian-energy-workforce-consortium.html",
-   "date": "2026-12-22T00:00:00+00:00",
-   "summary": "Saskatchewan Polytechnic has joined the five founding members of the Canadian Energy Workforce Consortium (CEWC) to help address Canada's growing demand for skilled workers in the energy industry.. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Loyalist College - Loyalist College announces return of Esthetics and Spa Management and launch of Online Insurance Programs",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1235270/loyalist-college-announces-return-of-esthetics-and-spa-management-and-launch-of-online-insurance-programs.html",
-   "date": "2026-12-22T00:00:00+00:00",
-   "summary": "Loyalist College is pleased to announce the return of its Esthetics and Spa Management program for Fall 2027 and the launch of a new online Insurance program, which will welcome students in Winter 202. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Conestoga College - Conestoga",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1234870/conestoga-s-veterinary-technician-program-achieves-accreditation-under-new-provincial-framework.html",
-   "date": "2026-12-22T00:00:00+00:00",
-   "summary": "Conestoga's Veterinary Technician program has been awarded accreditation by the Ontario Association of Veterinary Technicians (OAVT), becoming the first Ontario college to achieve accreditation . . ."
-  },
-  {
    "source": "aptn",
    "source_name": "APTN News",
    "category": "indigenous",
@@ -420,17 +717,6 @@
    "summary": "Professor David Adelani received funding from Google.org to represent Mila and McGill University in a 10-institution international cohort for the CultureSEEDS"
   },
   {
-   "source": "afrotech",
-   "source_name": "AfroTech",
-   "category": "black",
-   "region": "International",
-   "type": "news",
-   "title": "Viral Post Claims AI Acts Are 2026's Top New Gospel Artists, And Everyone From SZA To Durand Bernarr Is Speaking Out - AfroTech",
-   "url": "https://afrotech.com/gospel-ai-acts-spark-debate-years-top-artists",
-   "date": "2026-12-21T20:38:04+00:00",
-   "summary": "A recent chart features A.I. artists and those who use A.I. tools has many people posing questions and concerns."
-  },
-  {
    "source": "hyperallergic",
    "source_name": "Hyperallergic",
    "category": "creative",
@@ -495,39 +781,6 @@
    "url": "https://betakit.com/freshbooks-temporarily-pauses-services-over-security-threat/",
    "date": "2026-12-21T19:40:34+00:00",
    "summary": "Service has since been restored, but details on the outage remain sparse. The post FreshBooks temporarily pauses services over security threat first appeared on BetaKit ."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Hyperallergic’s Most Scathing Reviews of 2026",
-   "url": "https://hyperallergic.com/hyperallergics-most-scathing-reviews-of-2026/",
-   "date": "2026-12-21T19:29:22+00:00",
-   "summary": "A year of bad pavilions, misguided retrospectives, and art-world absurdities, as told by our writers."
-  },
-  {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Canada announces new plan to eliminate tuberculosis by 2050",
-   "url": "https://www.aptnnews.ca/national-news/canada-announces-new-strategy-to-eliminate-tuberculosis-by-2050/",
-   "date": "2026-12-21T18:40:39+00:00",
-   "summary": "Health Canada says it’s rolling out its “first-ever” national tuberculosis (TB) elimination strategy in collaboration... The post Canada announces new plan to eliminate tuberculosis by 2050 appeared first on APTN News ."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "St. Louis Art Museum Closes Impressionism Show After Bird Enters Galleries",
-   "url": "https://hyperallergic.com/st-louis-art-museum-closes-impressionism-show-after-bird-enters-galleries/",
-   "date": "2026-12-21T17:20:54+00:00",
-   "summary": "A small bird has been stuck inside “Women Impressionists and the Land” since the evening of December 18, bringing a new dimension to the topical subject matter."
   },
   {
    "source": "yt-sri",
@@ -607,39 +860,6 @@
    "summary": "Over the course of the year, we’ve had the pleasure of working with many talented researchers from across the globe. As 2026 draws to a close, we take a look back at some of the blog posts from our contributors. Learning from logical constraints with lower- and upper-bound arithmetic circuits How can we train neural […"
   },
   {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Guggenheim Museum Lays Off 14% of Staff",
-   "url": "https://hyperallergic.com/guggenheim-museum-lays-off-14-of-staff/",
-   "date": "2026-12-21T11:00:00+00:00",
-   "summary": "But the newly opened $1 billion outpost in Abu Dhabi is chugging along. Also: the most significant museum acquisitions of 2026."
-  },
-  {
-   "source": "betakit",
-   "source_name": "BetaKit",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "The Pentagon has opened a new door for Canadian defence tech",
-   "url": "https://betakit.com/the-pentagon-has-opened-a-new-door-for-canadian-defence-tech/",
-   "date": "2026-12-21T11:00:00+00:00",
-   "summary": "Alain Richardt writes that Canada has an opportunity to build a fast lane for critical mineral supply. The post The Pentagon has opened a new door for Canadian defence tech first appeared on BetaKit ."
-  },
-  {
-   "source": "betakit",
-   "source_name": "BetaKit",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "What’s in your digital go bag?",
-   "url": "https://betakit.com/whats-in-your-digital-go-bag/",
-   "date": "2026-12-21T10:00:00+00:00",
-   "summary": "Plus: Canada launches a free AI training course. The post What’s in your digital go bag? first appeared on BetaKit ."
-  },
-  {
    "source": "dsjp",
    "source_name": "Digital Skills & Jobs Platform (EU)",
    "category": "policy",
@@ -706,70 +926,26 @@
    "summary": "In 1906 Capt. Joseph-Elzéar Bernier was in change of the Canadian government’s ship Arctic when it wintered at Albert Harbour near Pond Inlet."
   },
   {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "The Pigeons Are Judging You",
-   "url": "https://hyperallergic.com/the-pigeons-are-judging-you/",
-   "date": "2026-12-19T11:00:00+00:00",
-   "summary": "Our Powerless 20 list is here! Plus the best exhibitions around the world and artworks that spoke truth to power in 2026."
-  },
-  {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Lawyer says human rights tribunal’s landlord has apologized to media, but not clients after it denied a smudge",
-   "url": "https://www.aptnnews.ca/national-news/lawyer-says-human-rights-tribunals-landlord-has-apologized-to-media-but-not-clients-after-it-denied-a-smudge/",
-   "date": "2026-12-18T23:59:02+00:00",
-   "summary": "A lawyer representing several First Nations clients says he is “shocked” after the Canadian Human... The post Lawyer says human rights tribunal’s landlord has apologized to media, but not clients after it denied a smudge appeared first on APTN News ."
-  },
-  {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "AI-generated ‘Innu’ poet raises ire of Indigenous artists and activists in Quebec",
-   "url": "https://www.aptnnews.ca/featured/ai-generated-innu-poet-raises-ire-of-indigenous-artists-and-activists-in-quebec/",
-   "date": "2026-12-18T23:37:41+00:00",
-   "summary": "A non-Indigenous writer ranked on the short-list of Radio-Canada’s creative writing prize with an AI-generated poem based on works by Indigenous poets. The post AI-generated ‘Innu’ poet raises ire of Indigenous artists and activists in Quebec appeared first on APTN News ."
-  },
-  {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "APTN Nouvelles nationales – 18 décember 2026",
-   "url": "https://www.aptnnews.ca/featured/aptn-nouvelles-nationales-18-december-2026/",
-   "date": "2026-12-18T23:30:41+00:00",
-   "summary": "Ce soir, à APTN Nouvelles nationales, une diffusion spécial de notre émission d’enquête APTN Investigates.... The post APTN Nouvelles nationales – 18 décember 2026 appeared first on APTN News ."
-  },
-  {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "First Nation councillor charged with voyeurism in Yukon agrees to go on leave",
-   "url": "https://www.aptnnews.ca/national-news/first-nation-councillor-charged-with-voyeurism-in-yukon-agrees-to-go-on-leave/",
-   "date": "2026-12-18T23:28:02+00:00",
-   "summary": "A First Nation of Na-Cho Nyäk Dun councillor in Yukon charged with voyeurism has agreed... The post First Nation councillor charged with voyeurism in Yukon agrees to go on leave appeared first on APTN News ."
-  },
-  {
-   "source": "betakit",
-   "source_name": "BetaKit",
+   "source": "dsjp",
+   "source_name": "Digital Skills & Jobs Platform (EU)",
    "category": "policy",
-   "region": "Canada",
+   "region": "EU",
    "type": "news",
-   "title": "Cross-border fintech Beacon hits milestone on road to becoming a bank",
-   "url": "https://betakit.com/cross-border-fintech-beacon-hits-milestone-on-road-to-becoming-a-bank/",
-   "date": "2026-12-18T22:52:36+00:00",
-   "summary": "The startup completed the first phase of Canada’s new approvals framework for banking in early December. The post Cross-border fintech Beacon hits milestone on road to becoming a bank first appeared on BetaKit ."
+   "title": "Beyond AI tools: what skills should schools develop in the age of artificial intelligence?",
+   "url": "https://digital-skills-jobs.europa.eu/en/latest/news/beyond-ai-tools-what-skills-should-schools-develop-age-artificial-intelligence",
+   "date": "2026-12-19T09:05:53+00:00",
+   "summary": "On 23 October 2026, education professionals and industry representatives came together at the Future Forces Forum in Prague to explore the skills that primary and secondary school pupils need in the age of AI."
+  },
+  {
+   "source": "dsjp",
+   "source_name": "Digital Skills & Jobs Platform (EU)",
+   "category": "policy",
+   "region": "EU",
+   "type": "news",
+   "title": "10 Years of Connectivity for the Czech Digital Future: DigiKoalice Annual Meeting 2026",
+   "url": "https://digital-skills-jobs.europa.eu/en/latest/news/10-years-connectivity-czech-digital-future-digikoalice-annual-meeting-2026",
+   "date": "2026-12-19T08:41:40+00:00",
+   "summary": "Ten years of collaboration and a shared vision of a digitally competent company. DigiKoalice's annual meeting on November 9, 2026 offered an opportunity to look back over the past decade, share experiences, and discuss the future of the Czech National Coalition for Digital Skills and Jobs."
   },
   {
    "source": "csp",
@@ -781,61 +957,6 @@
    "url": "https://sciencepolicy.ca/posts/all-short-talks-2026/",
    "date": "2026-12-18T22:32:35+00:00",
    "summary": "The Canadian Science Policy Centre is pleased to present a special virtual showcase leading up to the CSPC 2026 conference, featuring six selected short talks. This dynamic 90-minute session highlights fast-paced, high-impact presentations on pressing science, technology, and innovation policy topics. Join us online t…"
-  },
-  {
-   "source": "betakit",
-   "source_name": "BetaKit",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Jacob Tsimerman’s AI safety institute lands $50-million grant from Coefficient Giving",
-   "url": "https://betakit.com/jacob-tsimermans-ai-safety-institute-lands-50-million-grant-from-coefficient-giving/",
-   "date": "2026-12-18T22:04:06+00:00",
-   "summary": "Tsimerman left U of T this year to focus on the mathematical underpinnings of AI safety. The post Jacob Tsimerman’s AI safety institute lands $50-million grant from Coefficient Giving first appeared on BetaKit ."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "15 Defining Museum Acquisitions of 2026",
-   "url": "https://hyperallergic.com/15-defining-museum-acquisitions-of-2026/",
-   "date": "2026-12-18T21:10:40+00:00",
-   "summary": "The first-ever YouTube video, an Artemisia painting believed to have been lost for centuries, and frescoes from an Etruscan tomb make this year’s list."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "When Repatriation Is Used to Artwash Authoritarianism",
-   "url": "https://hyperallergic.com/when-repatriation-is-used-to-artwash-authoritarianism/",
-   "date": "2026-12-18T21:03:43+00:00",
-   "summary": "We too often miss the ways that authoritarian leaders, such as India’s Narendra Modi, weaponize cultural heritage to stoke sectarian violence and reclaim artifacts that were looted from the same groups they repress."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Beer With a Painter: Azita Moradkhani",
-   "url": "https://hyperallergic.com/beer-with-a-painter-azita-moradkhani/",
-   "date": "2026-12-18T20:21:57+00:00",
-   "summary": "In the Tehran-born artist’s monumental drawings, intricate undergarments are layered with spectral images of feminist protesters in Iran. “I want to focus on the real picture,” she said. “Iranian women are not victims.”"
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Guggenheim Museum in NYC Lays Off 36 Workers",
-   "url": "https://hyperallergic.com/guggenheim-museum-in-nyc-lays-off-36-workers/",
-   "date": "2026-12-18T20:15:01+00:00",
-   "summary": "The cuts come a week after the opening of the institution's $1 billion UAE-funded outpost in Abu Dhabi."
   },
   {
    "source": "nunatsiaq",
@@ -860,17 +981,6 @@
    "summary": "For the English version of this story please see Ottawa gives $125M for Indigenous consortium to buy in to Northwestel."
   },
   {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Bisan Owda Announces New Film \"Zanana\" After Meta Censorship",
-   "url": "https://hyperallergic.com/bisan-owda-announces-new-film-zanana-after-meta-censorship/",
-   "date": "2026-12-18T18:20:04+00:00",
-   "summary": "The Palestinian journalist and filmmaker will make her directorial debut with another film, “The Storyteller,” which premieres on January 22 at Sundance Film Festival."
-  },
-  {
    "source": "conversation-ca-ai",
    "source_name": "The Conversation Canada – AI",
    "category": "policy",
@@ -880,17 +990,6 @@
    "url": "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325",
    "date": "2026-12-18T18:14:29+00:00",
    "summary": "People overwhelmingly say they favor human-made music. But experiments suggest that actually listening to AI-generated songs can soften that preference."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Raymond Quqshuun Sr. elected president of Kitikmeot Inuit Association",
-   "url": "https://nunatsiaq.com/stories/article/raymond-quqshuun-sr-elected-president-of-kitikmeot-inuit-association/",
-   "date": "2026-12-18T17:36:43+00:00",
-   "summary": "Gjoa Haven Mayor Raymond Quqshuun Sr. has been elected president of the Kitikmeot Inuit Association."
   },
   {
    "source": "aihub",
@@ -913,17 +1012,6 @@
    "url": "https://theconversation.com/ai-is-changing-the-cybersecurity-threats-facing-canada-is-the-country-ready-299420",
    "date": "2026-12-18T16:19:50+00:00",
    "summary": "AI is making cyberattacks faster and easier to launch. Ottawa’s new action plan is welcome, but protecting essential services requires more than household preparedness."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Inuk scholar named to Indigenous languages office",
-   "url": "https://nunatsiaq.com/stories/article/inuk-scholar-named-to-indigenous-languages-office/",
-   "date": "2026-12-18T15:58:34+00:00",
-   "summary": "Natasha Ita MacDonald, a scholar and researcher from Kuujjuaraapik, is one of two new appointees to the Office of the Commissioner of Indigenous Languages."
   },
   {
    "source": "ainow",
@@ -957,17 +1045,6 @@
    "url": "https://theconversation.com/ai-can-help-humanity-but-not-without-the-humanities-295536",
    "date": "2026-12-18T13:31:36+00:00",
    "summary": "Cicero, the Roman statesman who defined ‘the humanities,’ couldn’t have foreseen AI. But it’s made the liberal arts even more important."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Ullukinniq festival to celebrate winter solstice with artworks",
-   "url": "https://nunatsiaq.com/stories/article/ullukinniq-festival-to-celebrate-winter-solstice-with-artworks/",
-   "date": "2026-12-18T13:30:57+00:00",
-   "summary": "Iqaluit will be hosting its first winter solstice festival this year, called Ullukinniq. Ullukinniq is the Inuktitut word for winter solstice, an event that Inuit across the circumpolar Arctic celebrate."
   },
   {
    "source": "dsjp",
@@ -1483,7 +1560,7 @@
    "type": "news",
    "title": "DfE Update 16 December 2026",
    "url": "https://www.gov.uk/government/publications/dfe-update-16-december-2026",
-   "date": "2026-12-16T14:00:05+00:00",
+   "date": "2026-12-16T14:00:00+00:00",
    "summary": "Latest information and actions from the Department for Education about funding, assurance and resource management, for academies, local authorities and further education providers."
   },
   {
@@ -1498,28 +1575,6 @@
    "summary": "Solving a Millennium Prize Problem isn’t just about writing up a proof and calling it a day – each solution will lead to new questions, applications and areas of mathematics."
   },
   {
-   "source": "conversation-ca-ai",
-   "source_name": "The Conversation Canada – AI",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Merriam-Webster’s word of the year gets at a strange human habit – seeing agency where it doesn’t exist",
-   "url": "https://theconversation.com/merriam-websters-word-of-the-year-gets-at-a-strange-human-habit-seeing-agency-where-it-doesnt-exist-299162",
-   "date": "2026-12-16T13:41:39+00:00",
-   "summary": "Whether it’s a horse that appears to solve math problems or a chatbot that seems to have a personality, humans have a remarkable capacity to attribute intelligence and intention to nonhuman entities."
-  },
-  {
-   "source": "conversation-ca-ai",
-   "source_name": "The Conversation Canada – AI",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Church leaders are setting limits on AI use and prioritizing human connections, study finds",
-   "url": "https://theconversation.com/church-leaders-are-setting-limits-on-ai-use-and-prioritizing-human-connections-study-finds-296561",
-   "date": "2026-12-16T13:41:26+00:00",
-   "summary": "Religious institutions are guiding AI use in ways that take into account their communities’ values and changing needs."
-  },
-  {
    "source": "geist",
    "source_name": "Michael Geist (law & tech policy)",
    "category": "policy",
@@ -1529,17 +1584,6 @@
    "url": "https://www.michaelgeist.ca/2026/12/no-report-no-data-recycled-recommendations-why-canadians-should-demand-better-than-the-governments-anti-hate-council-response-to-the-antisemitism-crisis/?utm_source=rss&utm_medium=rss&utm_campaign=no-report-no-data-recycled-recommendations-why-canadians-should-demand-better-than-the-governments-anti-hate-council-response-to-the-antisemitism-crisis",
    "date": "2026-12-16T13:27:36+00:00",
    "summary": "When Prime Minister Mark Carney delivered his speech on antisemitism in June, he acknowledged that Canada’s civic compact was failing Jewish Canadians, described the crisis as specific and severe, and promised a targeted response that would start with the newly constituted Advisory Council on Rights, Equality and Incl…"
-  },
-  {
-   "source": "conversation-ca-ai",
-   "source_name": "The Conversation Canada – AI",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Where’s AI heading in 2027? The trends that may shape the year ahead",
-   "url": "https://theconversation.com/wheres-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-298616",
-   "date": "2026-12-16T13:05:29+00:00",
-   "summary": "From smarter AI agents to rising costs and scientific breakthroughs, the technology is entering a new phase."
   },
   {
    "source": "obvia",
@@ -1562,17 +1606,6 @@
    "url": "https://aihub.org/2026/12/16/a-single-ai-model-simulates-the-behavior-of-many-substances-from-sliding-sand-to-folding-proteins/",
    "date": "2026-12-16T10:16:04+00:00",
    "summary": "“It is a similar architecture to ChatGPT. But instead of predicting one word at a time to write a piece of text, we are predicting how these particles will move, one step at a time,” says Peter Yichen Chen. Image courtesy of the researchers. By Adam Zewe Today, a scientist who wants to simulate a […]"
-  },
-  {
-   "source": "dsjp",
-   "source_name": "Digital Skills & Jobs Platform (EU)",
-   "category": "policy",
-   "region": "EU",
-   "type": "news",
-   "title": "From smart fashion to digital well-being: meet EU Code Week's 2026 grant winners",
-   "url": "https://digital-skills-jobs.europa.eu/en/latest/news/smart-fashion-digital-well-being-meet-eu-code-weeks-2026-grant-winners",
-   "date": "2026-12-16T09:00:00+00:00",
-   "summary": "Three grassroots initiatives from Slovakia and Czechia – Smart Fashion, SmartGirls and Dotykáče – received a total of €5,000 under the EU Code Week Grants for Grassroots programme to foster digital creativity, encourage girls' participation in STEM and promote healthier relationships with technology."
   },
   {
    "source": "cas",
@@ -1705,17 +1738,6 @@
    "url": "https://aihub.org/2026/12/14/why-ai-enabled-scientific-research-is-a-double-edged-sword/",
    "date": "2026-12-14T09:56:52+00:00",
    "summary": "Catherine Breslin / Silicon Closeup / Licenced by CC-BY 4.0 By James A. R. Marshall, University of Sheffield OpenAI has sparked a backlash in the mathematics community by apparently using AI to solve more than 700 longstanding maths problems in a short space of time. A recent open letter signed by 28 recipients of the…"
-  },
-  {
-   "source": "dsjp",
-   "source_name": "Digital Skills & Jobs Platform (EU)",
-   "category": "policy",
-   "region": "EU",
-   "type": "news",
-   "title": "EU health report finds gaps in digital health uptake",
-   "url": "https://digital-skills-jobs.europa.eu/en/latest/news/eu-health-report-finds-gaps-digital-health-uptake",
-   "date": "2026-12-14T09:47:29+00:00",
-   "summary": "A new OECD and European Commission report finds growing digital health capabilities across Europe, but persistent gaps in access, use and governance."
   },
   {
    "source": "techpolicy",
@@ -2246,17 +2268,6 @@
    "summary": "Landmark 5-year framework will create a new structure for UK-China education cooperation across schools, skills, higher education and digital education"
   },
   {
-   "source": "geist",
-   "source_name": "Michael Geist (law & tech policy)",
-   "category": "policy",
-   "region": "Canada",
-   "type": "blog",
-   "title": "The Law Bytes Podcast, Episode 285: Keldon Bester Makes Sense of the Quebecor Bid for Telus and Canadian Competition Law",
-   "url": "https://www.michaelgeist.ca/2026/12/the-law-bytes-podcast-episode-285-keldon-bester-makes-sense-of-the-quebecor-bid-for-telus-and-canadian-competition-law/?utm_source=rss&utm_medium=rss&utm_campaign=the-law-bytes-podcast-episode-285-keldon-bester-makes-sense-of-the-quebecor-bid-for-telus-and-canadian-competition-law",
-   "date": "2026-12-07T13:00:34+00:00",
-   "summary": "The intersection between Canadian competition law and the wireless market is unexpectedly back in the spotlight with Q uebecor’s $31 billion bid for Telus . As surprising as the bid is, the federal government’s response seems open to the possibility of less competition after years of promoting four carriers as the fou…"
-  },
-  {
    "source": "rpf",
    "source_name": "Raspberry Pi Foundation blog (Experience AI)",
    "category": "education",
@@ -2288,17 +2299,6 @@
    "url": "https://mila.quebec/en/news/follow-mila-researchers-at-neurips-2026",
    "date": "2026-12-06T22:16:18+00:00",
    "summary": "Here is a schedule featuring Mila-affiliated researchers presenting their work at NeurIPS 2026. All times are in Australian Eastern Daylight Time (AEDT).View the PDF version"
-  },
-  {
-   "source": "dsjp",
-   "source_name": "Digital Skills & Jobs Platform (EU)",
-   "category": "policy",
-   "region": "EU",
-   "type": "news",
-   "title": "Theta: a non-profit and democratically owned platform for digital communities",
-   "url": "https://digital-skills-jobs.europa.eu/en/latest/news/theta-non-profit-and-democratically-owned-platform-digital-communities",
-   "date": "2026-12-06T22:00:00+00:00",
-   "summary": "New non-profit and democratically owned platform for digital communities will help create the foundation for platforms without fake profiles and addictive algorithms."
   },
   {
    "source": "techpolicy",
@@ -2376,6 +2376,17 @@
    "url": "https://srinstitute.utoronto.ca/news/2027-call-for-schwartz-reisman-fellowships",
    "date": "2026-12-03T21:46:51+00:00",
    "summary": "The Schwartz Reisman Institute for Technology and Society has launched its call for graduate fellows, open to all University of Toronto graduate students whose research explores the social impacts of new technologies. The deadline for applications is February 7, 2027."
+  },
+  {
+   "source": "unesco-aied",
+   "source_name": "UNESCO – AI in education",
+   "category": "policy",
+   "region": "International",
+   "type": "news",
+   "title": "Are universities ready for the age of artificial intelligence?",
+   "url": "https://www.unesco.org/en/articles/are-universities-ready-age-artificial-intelligence-regional-dialogue-artificial-intelligence-higher",
+   "date": "2026-12-03T19:12:45+00:00",
+   "summary": "The UNESCO Regional Office in Santiago, the UNESCO International Institute for Higher Education in Latin America and the Caribbean (UNESCO IESALC) and the International Centre for Higher Education"
   },
   {
    "source": "aihub",
@@ -2475,17 +2486,6 @@
    "url": "https://www.gov.uk/government/publications/dfe-update-2-december-2026",
    "date": "2026-12-02T13:00:00+00:00",
    "summary": "Latest information and actions from the Department for Education about funding, assurance and resource management, for academies, local authorities and further education providers."
-  },
-  {
-   "source": "aihub",
-   "source_name": "AIhub",
-   "category": "institute",
-   "region": "International",
-   "type": "blog",
-   "title": "Has AI really changed math forever?",
-   "url": "https://aihub.org/2026/12/02/has-ai-really-changed-math-forever/",
-   "date": "2026-12-02T11:30:55+00:00",
-   "summary": "Ravi Vakil. Photo credit: Andrew Brodhead. By Taylor Kubota In September, OpenAI announced that it had used autonomous agents to solve one of the $1 million Millennium Prize Problems posed by the Clay Mathematics Institute. If it holds up, this is a momentous occasion for math and for AI. This advance and other simila…"
   },
   {
    "source": "cifar",
@@ -2794,6 +2794,17 @@
    "url": "https://cifar.ca/cifarnews/2026/11/25/meet-your-2027-2029-jacobs-cifar-research-fellows/",
    "date": "2026-11-25T16:49:57+00:00",
    "summary": "Applications for the next cohort are now open to early- and mid-career researchers whose work advances our understanding of early education, learning and development Twelve […] The post Meet your 2027-2029 Jacobs CIFAR Research Fellows appeared first on CIFAR ."
+  },
+  {
+   "source": "lcfi",
+   "source_name": "Leverhulme Centre for the Future of Intelligence (Cambridge)",
+   "category": "institute",
+   "region": "UK",
+   "type": "blog",
+   "title": "Alumni spotlight: Mia Richmond - LCFI",
+   "url": "https://www.lcfi.ac.uk/news-events/news/alumni-spotlight-mia-richmond",
+   "date": "2026-11-25T09:50:14+00:00",
+   "summary": "Mia Richmond recently graduated from the MPhil in Ethics of AI, Data and Algorithms programme as part of the 2025 cohort. During her MPhil studies, she was awarded a studentship from the Fondazione Randstad Italia AI & Humanities. Mia has now returned to the United States, where she is pursuing a Juris Doctor degree at"
   },
   {
    "source": "maiei-brief",
@@ -3311,6 +3322,17 @@
    "url": "https://www.obvia.ca/actualites/nomination-de-melanie-trottier-a-titre-de-coresponsable-de-laxe-travail-et-emploi",
    "date": "2026-11-02T12:00:00+00:00",
    "summary": "L'Obvia tient à féliciter Mélanie Trottier, professeure au département d’organisations et ressources humaines de l’Université du Québec à Montréal (UQAM) qui siège sur le comité scientifique de l’Obvia à titre de coresponsable de l’axe Travail et emploi."
+  },
+  {
+   "source": "unesco-aied",
+   "source_name": "UNESCO – AI in education",
+   "category": "policy",
+   "region": "International",
+   "type": "news",
+   "title": "Global Network on AI Supervision led by UNESCO pushes for practical",
+   "url": "https://www.unesco.org/en/articles/global-network-ai-supervision-led-unesco-pushes-practical-cooperation",
+   "date": "2026-11-02T11:34:06+00:00",
+   "summary": "Led by its co-chairs, the Saudi Data & AI Authority (SDAIA) and Luxembourg’s National Commission for Data Protection (CNPD), and UNESCO the Global Network of AI Supervisory Authorities (GNAIS) has"
   },
   {
    "source": "techpolicy",
