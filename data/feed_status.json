@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T17:15:17+00:00",
+ "generated": "2026-12-26T16:28:26+00:00",
  "sources": {
   "mila": {
    "status": "ok",
@@ -12,7 +12,7 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.amii.ca/updates-insights",
-   "count": 8,
+   "count": 7,
    "undated": 0
   },
   "vector": {
@@ -25,7 +25,7 @@
    "status": "ok",
    "method": "feed",
    "feed": "https://cifar.ca/feed/",
-   "count": 9
+   "count": 8
   },
   "sri": {
    "status": "ok",
@@ -74,10 +74,10 @@
    "undated": 0
   },
   "ctf": {
-   "status": "ok",
-   "method": "feed",
+   "status": "error",
    "feed": "https://www.ctf-fce.ca/feed/",
-   "count": 2
+   "count": 0,
+   "error": "https://www.ctf-fce.ca/feed/: HTTP Error 403: Forbidden; scrape: HTTP Error 403: Forbidden"
   },
   "ecampus": {
    "status": "ok",
@@ -124,10 +124,10 @@
    "count": 0
   },
   "nunatsiaq": {
-   "status": "ok",
-   "method": "feed",
+   "status": "error",
    "feed": "https://nunatsiaq.com/feed/",
-   "count": 15
+   "count": 0,
+   "error": "https://nunatsiaq.com/feed/: mismatched tag: line 93, column 2; scrape: scrape: no article links found on listing page"
   },
   "aptn": {
    "status": "ok",
@@ -136,10 +136,10 @@
    "count": 10
   },
   "ilr": {
-   "status": "ok",
-   "method": "feed",
+   "status": "error",
    "feed": "https://ilrtoday.ca/feed/",
-   "count": 0
+   "count": 0,
+   "error": "https://ilrtoday.ca/feed/: mismatched tag: line 93, column 2; scrape: scrape: no article links found on listing page"
   },
   "blackinai": {
    "status": "error",
@@ -181,10 +181,10 @@
    "error": "scrape: scrape: no article links found on listing page"
   },
   "ethoslabs": {
-   "status": "ok",
-   "method": "feed",
-   "feed": "https://ethoslab.ca/feed/",
-   "count": 0
+   "status": "error",
+   "feed": null,
+   "count": 0,
+   "error": "scrape: scrape: no article links found on listing page"
   },
   "ocadu-hub": {
    "status": "error",
@@ -233,15 +233,14 @@
    "status": "ok",
    "method": "scraped",
    "feed": "https://www.lcfi.ac.uk/",
-   "count": 1,
+   "count": 2,
    "undated": 0
   },
   "efi": {
-   "status": "ok",
-   "method": "scraped",
-   "feed": "https://efi.ed.ac.uk/news/",
+   "status": "error",
+   "feed": null,
    "count": 0,
-   "undated": 0
+   "error": "scrape: scrape: no article links found on listing page"
   },
   "cbd": {
    "status": "ok",
@@ -414,7 +413,7 @@
    "status": "ok",
    "method": "feed",
    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsUyEbIMzpE-zdfwmB9zFeA",
-   "count": 9
+   "count": 7
   },
   "yt-raise": {
    "status": "error",

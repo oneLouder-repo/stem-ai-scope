@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T17:15:17+00:00",
+ "generated": "2026-12-26T16:28:26+00:00",
  "items": [
   {
    "source": "cas",
@@ -13,15 +13,147 @@
    "summary": "An exciting opportunity for secondary school students to participate in the UK Olympiad in Artificial Intelligence (UKOAI) and potentially represent the UK on the international stage."
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
+   "source": "betakit",
+   "source_name": "BetaKit",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Last-mile delivery company UniUni placed into receivership after stranding packages over holidays",
+   "url": "https://betakit.com/last-mile-delivery-company-uniuni-placed-into-receivership-after-stranding-packages-over-holidays/",
+   "date": "2026-12-26T16:21:55+00:00",
+   "summary": "RBC asked a BC court to place UniUni into receivership after a bailout deal fell through. The post Last-mile delivery company UniUni placed into receivership after stranding packages over holidays first appeared on BetaKit ."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "The Balm of Inspiration",
+   "url": "https://hyperallergic.com/the-balm-of-inspiration/",
+   "date": "2026-12-26T11:00:00+00:00",
+   "summary": "The best art, films, books, and memes of 2026, plus our annual list of the 20 Most Powerless People in the Art World."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Toronto Metropolitan University - TMU appoints John Shiga as interim vice-provost, faculty affairs",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1235261/tmu-appoints-john-shiga-as-interim-vice-provost-faculty-affairs.html",
+   "date": "2026-12-26T00:00:00+00:00",
+   "summary": "I am pleased to announce the appointment of John Shiga as interim vice-provost, faculty affairs, at Toronto Metropolitan University (TMU), effective Jan. 4, 2027 for one year. John joins us f. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Concordia University - Oscar-winning production designer Patrice Vermette creates a bold new world for Dune: Part Three",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1235240/oscar-winning-production-designer-patrice-vermette-creates-a-bold-new-world-for-dune-part-three.html",
+   "date": "2026-12-26T00:00:00+00:00",
+   "summary": "After nearly nine years immersed in the world of Dune, production designer Patrice Vermette, BA 23, knew that the third film in the science-fiction saga from director Denis Villeneuve, LLD 24, would h. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Concordia University - Two Concordia Fine Arts alumni receive City of Montreal visual arts awards",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1234845/two-concordia-fine-arts-alumni-receive-city-of-montreal-visual-arts-awards.html",
+   "date": "2026-12-26T00:00:00+00:00",
+   "summary": "Two Concordia Faculty of Fine Arts alumni have received major recognition from the City of Montreal for their artistic practices. Glenn Gear, MFA 98, is the recipient of the Prix Pierre-Ayot, whil. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Ottawa - Naked mole-rats breathe through their skin, study finds",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1234860/naked-mole-rats-breathe-through-their-skin-study-finds.html",
+   "date": "2026-12-26T00:00:00+00:00",
+   "summary": "Naked mole-rats keep stacking up reasons scientists can't ignore them. They live in underground tunnels where the air would choke most mammals, they seem oddly unbothered by pain, and aging . . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Toronto - U of T to host new research chair in nuclear fusion energy",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1234854/u-of-t-to-host-new-research-chair-in-nuclear-fusion-energy.html",
+   "date": "2026-12-26T00:00:00+00:00",
+   "summary": "The University of Toronto will host Canada's newest research chair in fusion energy, backed by $5 million in funding aimed at accelerating research into a promising source of reliable, low-carbon . . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "McGill University - Scientists build cancer-fighting molecule to find and treat tumours",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1234846/scientists-build-cancer-fighting-molecule-to-find-and-treat-tumours.html",
+   "date": "2026-12-26T00:00:00+00:00",
+   "summary": "A new cancer-fighting molecule could one day help doctors find tumours and target treatment more precisely.Researchers at McGill University and their international collaborators have developed a m. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Building on a legacy of leadership - Lakeland names Angela Minish as new vice president",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1235266/lakeland-names-angela-minish-as-new-vice-president.html",
+   "date": "2026-12-26T00:00:00+00:00",
+   "summary": "Lakeland College is proud to announce Angela Minish as its next vice president of academic and research, effective Aug. 1, 2027. A longtime member of the Lakeland community, Minish brings 20 years of . . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Saskatchewan Polytechnic - Saskatchewan Polytechnic joins Canadian Energy Workforce Consortium",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1234869/saskatchewan-polytechnic-joins-canadian-energy-workforce-consortium.html",
+   "date": "2026-12-26T00:00:00+00:00",
+   "summary": "Saskatchewan Polytechnic has joined the five founding members of the Canadian Energy Workforce Consortium (CEWC) to help address Canada's growing demand for skilled workers in the energy industry.. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Loyalist College - Loyalist College announces return of Esthetics and Spa Management and launch of Online Insurance Programs",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1235270/loyalist-college-announces-return-of-esthetics-and-spa-management-and-launch-of-online-insurance-programs.html",
+   "date": "2026-12-26T00:00:00+00:00",
+   "summary": "Loyalist College is pleased to announce the return of its Esthetics and Spa Management program for Fall 2027 and the launch of a new online Insurance program, which will welcome students in Winter 202. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Conestoga College - Conestoga",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1234870/conestoga-s-veterinary-technician-program-achieves-accreditation-under-new-provincial-framework.html",
+   "date": "2026-12-26T00:00:00+00:00",
+   "summary": "Conestoga's Veterinary Technician program has been awarded accreditation by the Ontario Association of Veterinary Technicians (OAVT), becoming the first Ontario college to achieve accreditation . . ."
+  },
+  {
+   "source": "aptn",
+   "source_name": "APTN News",
    "category": "indigenous",
    "region": "Canada",
    "type": "news",
-   "title": "Snap chat: The best photos of 2026",
-   "url": "https://nunatsiaq.com/stories/article/snap-chat-the-best-photos-of-2026/",
-   "date": "2026-12-25T13:30:26+00:00",
-   "summary": "It has been a busy year for the eastern Arctic and for the paper that covers it. Feast your eyes on the top photos Nunatsiaq News published in 2026. That Hallmark movie you were going to watch can wait."
+   "title": "APTN Nouvelles nationales – 25 décember 2026",
+   "url": "https://www.aptnnews.ca/featured/aptn-nouvelles-nationales-25-december-2026/",
+   "date": "2026-12-25T23:30:52+00:00",
+   "summary": "Ce soir, à APTN Nouvelles nationales, une diffusion spéciale du temps des fêtes! Des suggestions... The post APTN Nouvelles nationales – 25 décember 2026 appeared first on APTN News ."
   },
   {
    "source": "hyperallergic",
@@ -33,116 +165,6 @@
    "url": "https://hyperallergic.com/unto-us-an-artist-is-born/",
    "date": "2026-12-25T11:00:00+00:00",
    "summary": "Artists with Christmas birthdays, Salman Toor at the Courtauld, and a former Miami jail becomes a museum."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Toronto Metropolitan University - TMU appoints John Shiga as interim vice-provost, faculty affairs",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1235261/tmu-appoints-john-shiga-as-interim-vice-provost-faculty-affairs.html",
-   "date": "2026-12-25T00:00:00+00:00",
-   "summary": "I am pleased to announce the appointment of John Shiga as interim vice-provost, faculty affairs, at Toronto Metropolitan University (TMU), effective Jan. 4, 2027 for one year. John joins us f. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Concordia University - Oscar-winning production designer Patrice Vermette creates a bold new world for Dune: Part Three",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1235240/oscar-winning-production-designer-patrice-vermette-creates-a-bold-new-world-for-dune-part-three.html",
-   "date": "2026-12-25T00:00:00+00:00",
-   "summary": "After nearly nine years immersed in the world of Dune, production designer Patrice Vermette, BA 23, knew that the third film in the science-fiction saga from director Denis Villeneuve, LLD 24, would h. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Concordia University - Two Concordia Fine Arts alumni receive City of Montreal visual arts awards",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1234845/two-concordia-fine-arts-alumni-receive-city-of-montreal-visual-arts-awards.html",
-   "date": "2026-12-25T00:00:00+00:00",
-   "summary": "Two Concordia Faculty of Fine Arts alumni have received major recognition from the City of Montreal for their artistic practices. Glenn Gear, MFA 98, is the recipient of the Prix Pierre-Ayot, whil. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Ottawa - Naked mole-rats breathe through their skin, study finds",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1234860/naked-mole-rats-breathe-through-their-skin-study-finds.html",
-   "date": "2026-12-25T00:00:00+00:00",
-   "summary": "Naked mole-rats keep stacking up reasons scientists can't ignore them. They live in underground tunnels where the air would choke most mammals, they seem oddly unbothered by pain, and aging . . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Toronto - U of T to host new research chair in nuclear fusion energy",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1234854/u-of-t-to-host-new-research-chair-in-nuclear-fusion-energy.html",
-   "date": "2026-12-25T00:00:00+00:00",
-   "summary": "The University of Toronto will host Canada's newest research chair in fusion energy, backed by $5 million in funding aimed at accelerating research into a promising source of reliable, low-carbon . . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "McGill University - Scientists build cancer-fighting molecule to find and treat tumours",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1234846/scientists-build-cancer-fighting-molecule-to-find-and-treat-tumours.html",
-   "date": "2026-12-25T00:00:00+00:00",
-   "summary": "A new cancer-fighting molecule could one day help doctors find tumours and target treatment more precisely.Researchers at McGill University and their international collaborators have developed a m. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Building on a legacy of leadership - Lakeland names Angela Minish as new vice president",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1235266/lakeland-names-angela-minish-as-new-vice-president.html",
-   "date": "2026-12-25T00:00:00+00:00",
-   "summary": "Lakeland College is proud to announce Angela Minish as its next vice president of academic and research, effective Aug. 1, 2027. A longtime member of the Lakeland community, Minish brings 20 years of . . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Saskatchewan Polytechnic - Saskatchewan Polytechnic joins Canadian Energy Workforce Consortium",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1234869/saskatchewan-polytechnic-joins-canadian-energy-workforce-consortium.html",
-   "date": "2026-12-25T00:00:00+00:00",
-   "summary": "Saskatchewan Polytechnic has joined the five founding members of the Canadian Energy Workforce Consortium (CEWC) to help address Canada's growing demand for skilled workers in the energy industry.. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Loyalist College - Loyalist College announces return of Esthetics and Spa Management and launch of Online Insurance Programs",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1235270/loyalist-college-announces-return-of-esthetics-and-spa-management-and-launch-of-online-insurance-programs.html",
-   "date": "2026-12-25T00:00:00+00:00",
-   "summary": "Loyalist College is pleased to announce the return of its Esthetics and Spa Management program for Fall 2027 and the launch of a new online Insurance program, which will welcome students in Winter 202. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Conestoga College - Conestoga",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1234870/conestoga-s-veterinary-technician-program-achieves-accreditation-under-new-provincial-framework.html",
-   "date": "2026-12-25T00:00:00+00:00",
-   "summary": "Conestoga's Veterinary Technician program has been awarded accreditation by the Ontario Association of Veterinary Technicians (OAVT), becoming the first Ontario college to achieve accreditation . . ."
   },
   {
    "source": "hyperallergic",
@@ -231,39 +253,6 @@
    "url": "https://hyperallergic.com/six-latin-american-art-scholars-win-islaa-publication-grants/",
    "date": "2026-12-24T17:56:38+00:00",
    "summary": "Plus, artists selected for the 2028 Venice Biennale so far, and Paul McCarthy’s chocolate “Santa with Tree Plug,” just in time for Christmas!"
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Accountability, justice and uncertainty: Nunavik’s top stories of 2026",
-   "url": "https://nunatsiaq.com/stories/article/accountability-justice-and-uncertainty-nunaviks-top-stories-of-2026/",
-   "date": "2026-12-24T15:05:05+00:00",
-   "summary": "Questions about accountability, public safety and the delivery of essential services were recurring themes this year in Nunavik."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "RCMP helps coroner with sudden death investigation in Clyde River",
-   "url": "https://nunatsiaq.com/stories/article/rcmp-helps-coroner-with-sudden-death-investigation-in-clyde-river/",
-   "date": "2026-12-24T14:56:46+00:00",
-   "summary": "Police in Clyde River are helping the Nunavut coroner’s office with its investigation into the sudden death of an adult male in the hamlet on Tuesday."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Mosquitoes, missing recordings and a prime minister",
-   "url": "https://nunatsiaq.com/stories/article/mosquitoes-missing-recordings-and-a-prime-minister/",
-   "date": "2026-12-24T13:30:47+00:00",
-   "summary": "In this year-end series, Nunatsiaq News reporters look back on their most memorable stories from 2026. It was 8 p.m."
   },
   {
    "source": "hyperallergic",
@@ -420,17 +409,6 @@
    "summary": "There has long been a “mashup” of Christ with Roman deities right beneath the feet of the millions of worshippers who’ve visited the Vatican."
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Nunavut’s 2026: Change on horizon with major projects and artificial intelligence",
-   "url": "https://nunatsiaq.com/stories/article/nunavuts-2026-change-on-horizon-with-major-projects-and-artificial-intelligence/",
-   "date": "2026-12-23T13:30:47+00:00",
-   "summary": "Change was in the air in 2026, from leadership shakeups to corporate struggles and big projects on the horizon."
-  },
-  {
    "source": "betakit",
    "source_name": "BetaKit",
    "category": "policy",
@@ -519,17 +497,6 @@
    "summary": "The Guggenheim lays off 36 workers, Printed Matter is moving, and how to stop the city’s exodus of artists?"
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "GN provides ‘wellness and safety’ supports for Igloolik",
-   "url": "https://nunatsiaq.com/stories/article/gn-provides-wellness-and-safety-supports-for-igloolik/",
-   "date": "2026-12-22T22:55:13+00:00",
-   "summary": "The Government of Nunavut is providing support for people in Igloolik, including mental health counselling, addictions counselling in Inuktitut and virtual psychiatric consultations, in the wake of three youth suicides over the past three months."
-  },
-  {
    "source": "betakit",
    "source_name": "BetaKit",
    "category": "policy",
@@ -541,17 +508,6 @@
    "summary": "Purpose and Seif dispute the decision, are reviewing options. The post Purpose Investments, CEO Som Seif misled investors over ESG statements, tribunal finds first appeared on BetaKit ."
   },
   {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Artist Responds to “Blasphemy” Accusations Over Vatican Nativity Inspired by Indian Art Form",
-   "url": "https://hyperallergic.com/artist-responds-to-blasphemy-accusations-over-vatican-nativity-inspired-by-indian-art-form/",
-   "date": "2026-12-22T22:19:10+00:00",
-   "summary": "“Christ does not belong exclusively to one artistic tradition,” said Father Antony Francis of Kerala of his nativity in the style of Kathakali, a Malayali drama-dance form."
-  },
-  {
    "source": "aptn",
    "source_name": "APTN News",
    "category": "indigenous",
@@ -561,17 +517,6 @@
    "url": "https://www.aptnnews.ca/national-news/asirt-investigating-after-video-circulates-of-man-being-punched-by-a-grande-prairie-police-officer/",
    "date": "2026-12-22T21:52:04+00:00",
    "summary": "Alberta’s police watchdog is investigating a use of force incident by Grande Prairie police early... The post ASIRT investigating after video circulates of man being punched by a Grande Prairie police officer appeared first on APTN News ."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Rankin Inlet state of emergency is over, GN says",
-   "url": "https://nunatsiaq.com/stories/article/rankin-inlet-state-of-emergency-is-over-gn-says/",
-   "date": "2026-12-22T21:50:56+00:00",
-   "summary": "The Government of Nunavut has ended the territorial state of emergency it declared nearly three weeks ago to address Rankin Inlet’s electricity shortage."
   },
   {
    "source": "aptn",
@@ -605,17 +550,6 @@
    "url": "https://theconversation.com/nz-report-card-2026-how-the-country-fared-in-30-key-global-and-domestic-rankings-297045",
    "date": "2026-12-22T18:47:01+00:00",
    "summary": "New Zealand compares well on global measures of freedom, happiness and transparency. But in important areas it is slipping or already near the bottom of the class."
-  },
-  {
-   "source": "aptn",
-   "source_name": "APTN News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "2 men in Nain, Labrador charged with murder",
-   "url": "https://www.aptnnews.ca/national-news/2-men-in-nain-labrador-charged-with-murder/",
-   "date": "2026-12-22T18:41:35+00:00",
-   "summary": "The RCMP in Nain, Labrador say they’ve charged two men with first degree murder. A... The post 2 men in Nain, Labrador charged with murder appeared first on APTN News ."
   },
   {
    "source": "conversation-ca-ai",
@@ -684,17 +618,6 @@
    "summary": "The US AI giant’s Canadian expansion will reportedly recruit for several dozen roles. The post OpenAI to open office in Toronto first appeared on BetaKit ."
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "The text that ruined my night out with friends",
-   "url": "https://nunatsiaq.com/stories/article/the-text-that-ruined-my-night-out-with-friends/",
-   "date": "2026-12-22T15:30:29+00:00",
-   "summary": "In this year-end series, Nunatsiaq News reporters look back on their most memorable stories from 2026. Lori Idlout’s defection from the NDP to the Liberals was the kind of juicy news story journalists live for, but it spoiled my fun."
-  },
-  {
    "source": "yt-sri",
    "source_name": "Schwartz Reisman Institute (YouTube)",
    "category": "video",
@@ -715,17 +638,6 @@
    "url": "https://www.lcfi.ac.uk/news-events/blog/post/peers-doing-it-we-should-continue-ais-summer-of-unsupervised-love",
    "date": "2026-12-22T15:22:58+00:00",
    "summary": "This review article on the Cambridge Commentary on EU General-Purpose AI Law (Winter ed., Institute for Law & AI and University of Cambridge, 2026), was written by Dr Demetrius Floudas, who was previously a visiting scholar at CFI. Amongst tens of thousands of messages recovered from a high-profile cyberbreach post-mo…"
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "A lesson on the territory’s creation with the Father of Nunavut",
-   "url": "https://nunatsiaq.com/stories/article/a-lesson-on-the-territorys-creation-with-the-father-of-nunavut/",
-   "date": "2026-12-22T14:30:41+00:00",
-   "summary": "In this year-end series, Nunatsiaq News reporters look back on their most memorable stories from 2026."
   },
   {
    "source": "fsc",
@@ -827,17 +739,6 @@
    "summary": "CSPC and the European Union Delegation to Canada are pleased to present Make the Most of Horizon Europe in Ottawa and Montreal. The workshops will provide an overview of progress since Canada’s association with Pillar II of Horizon Europe and highlight funding and collaboration opportunities for Canadian researchers a…"
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Let the season ring",
-   "url": "https://nunatsiaq.com/stories/article/let-the-season-ring/",
-   "date": "2026-12-21T20:46:36+00:00",
-   "summary": ""
-  },
-  {
    "source": "mila",
    "source_name": "Mila – Quebec AI Institute (news)",
    "category": "institute",
@@ -847,28 +748,6 @@
    "url": "https://mila.quebec/en/news/professor-david-adelani-leads-african-language-ai-evaluations-in-international-cohort",
    "date": "2026-12-21T20:41:08+00:00",
    "summary": "Professor David Adelani received funding from Google.org to represent Mila and McGill University in a 10-institution international cohort for the CultureSEEDS"
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Police ask for help identifying 2 people in connection with armed robbery",
-   "url": "https://nunatsiaq.com/stories/article/police-ask-for-help-identifying-2-people-in-connection-with-armed-robbery/",
-   "date": "2026-12-21T20:11:17+00:00",
-   "summary": "Police in Iqaluit are seeking the public’s help to identify two people in connection with an ongoing investigation into an armed robbery that occurred Nov. 14. The RCMP released pictures on Monday of the two people who were involved. On Nov."
-  },
-  {
-   "source": "betakit",
-   "source_name": "BetaKit",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Québec cuts funding for innovation council in latest ecosystem shake-up",
-   "url": "https://betakit.com/quebec-cuts-funding-for-innovation-council-in-latest-ecosystem-shake-up/",
-   "date": "2026-12-21T20:08:19+00:00",
-   "summary": "The Conseil de l’innovation du Québec counselled the government and tracked innovation metrics. The post Québec cuts funding for innovation council in latest ecosystem shake-up first appeared on BetaKit ."
   },
   {
    "source": "ainow",
@@ -904,28 +783,6 @@
    "summary": "Twelve months, countless moments. From quiet study sessions to loud cheer off’s, packed watch parties, community celebrations and major milestones – it has been a full year at #UofT. #2026Recap #YearInReview"
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "ᑯᐸᐃᖕᒥ ᑐᖁᖓᔪᓕᕆᔨ ᓄᓇᕕᖕᒥ ᓄᑖᙳᕆᐊᖅᑎᑦᑎᖁᔨᕗᖅ ᐸᓖᓯᒃᑯᕕᖕᓂ",
-   "url": "https://nunatsiaq.com/stories/article/quebec-coroner-wants-nunavik-to-upgrade-police-stations_inuk/",
-   "date": "2026-12-21T15:30:07+00:00",
-   "summary": "For the English version of this story please see Quebec coroner wants Nunavik to upgrade police stations."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Security association offers to help GN create private security law",
-   "url": "https://nunatsiaq.com/stories/article/security-association-offers-to-help-gn-create-private-security-law/",
-   "date": "2026-12-21T14:30:48+00:00",
-   "summary": "An organization that represents the private security industry says it can help the Government of Nunavut develop regulations to license guards, but the Justice Department has no plans to take the organization up on its offer."
-  },
-  {
    "source": "conversation-ca-ai",
    "source_name": "The Conversation Canada – AI",
    "category": "policy",
@@ -935,17 +792,6 @@
    "url": "https://theconversation.com/11-must-read-books-of-2026-curated-by-experts-281103",
    "date": "2026-12-21T14:25:52+00:00",
    "summary": "We asked some of our staff and regular writers to give us their picks for their favorite books of the year."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Teen musicians aspire to great things in new year",
-   "url": "https://nunatsiaq.com/stories/article/teen-musicians-aspire-to-great-things-in-new-year/",
-   "date": "2026-12-21T13:30:23+00:00",
-   "summary": "Fusion is a young Iqaluit stage band made up of five ambitious teens who are “open to booking gigs in 2027."
   },
   {
    "source": "govuk-dfe",
@@ -1001,17 +847,6 @@
    "url": "https://techpolicy.press/states-churned-out-tech-laws-in-2026-will-new-majorities-make-2027-busier",
    "date": "2026-12-20T14:00:00+00:00",
    "summary": "In this episode, Tech Policy Press editor Justin Hendrix talks with Scott Babwah Brennen , director of the Center on Technology Policy at New York University, and Anna Viñals Musquera , the center's senior policy analyst, about the center's State Technology Policy Report 2026 . They discuss why 2026 was a transitional…"
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "What a ‘heck of a year’ 2026 was",
-   "url": "https://nunatsiaq.com/stories/article/what-a-heck-of-a-year-2026-was/",
-   "date": "2026-12-19T15:50:33+00:00",
-   "summary": "As we put the last print edition of 2026 to bed on Thursday, I was reminded of something I said back in September — “This has been a heck of a year for Nunatsiaq News."
   },
   {
    "source": "dsjp",
@@ -1287,17 +1122,6 @@
    "url": "https://mila.quebec/en/news/milas-expertise-and-leadership-highlighted-at-neurips-2026-in-sydney",
    "date": "2026-12-17T18:47:49+00:00",
    "summary": "Mila’s expertise and leadership highlighted at NeurIPS 2026 in Sydney"
-  },
-  {
-   "source": "ctf",
-   "source_name": "Canadian Teachers' Federation",
-   "category": "education",
-   "region": "Canada",
-   "type": "blog",
-   "title": "Economic Development Must Not Come at the Expense of Workers’ Rights",
-   "url": "https://www.ctf-fce.ca/economic-development-must-not-come-at-the-expense-of-workers-rights/",
-   "date": "2026-12-17T16:53:31+00:00",
-   "summary": "Statement from the Canadian Teachers’ Federation (CTF/FCE) on the passage of Bill C-39. The post Economic Development Must Not Come at the Expense of Workers’ Rights appeared first on CTF-FCE ."
   },
   {
    "source": "edcan",
@@ -2807,6 +2631,17 @@
    "summary": "Applications for the next cohort are now open to early- and mid-career researchers whose work advances our understanding of early education, learning and development Twelve […] The post Meet your 2027-2029 Jacobs CIFAR Research Fellows appeared first on CIFAR ."
   },
   {
+   "source": "lcfi",
+   "source_name": "Leverhulme Centre for the Future of Intelligence (Cambridge)",
+   "category": "institute",
+   "region": "UK",
+   "type": "blog",
+   "title": "Alumni spotlight: Mia Richmond - LCFI",
+   "url": "https://www.lcfi.ac.uk/news-events/news/alumni-spotlight-mia-richmond",
+   "date": "2026-11-25T09:50:14+00:00",
+   "summary": "Mia Richmond recently graduated from the MPhil in Ethics of AI, Data and Algorithms programme as part of the 2025 cohort. During her MPhil studies, she was awarded a studentship from the Fondazione Randstad Italia AI & Humanities. Mia has now returned to the United States, where she is pursuing a Juris Doctor degree at"
+  },
+  {
    "source": "maiei-brief",
    "source_name": "The AI Ethics Brief (MAIEI newsletter)",
    "category": "community",
@@ -3124,17 +2959,6 @@
    "url": "https://brief.montrealethics.ai/p/the-ai-ethics-brief-203-power-fracture",
    "date": "2026-11-10T15:03:09+00:00",
    "summary": "Introducing the State of AI Ethics Report, Volume 8 (2026)"
-  },
-  {
-   "source": "ctf",
-   "source_name": "Canadian Teachers' Federation",
-   "category": "education",
-   "region": "Canada",
-   "type": "blog",
-   "title": "CTF/FCE Overview: Analysis of the 2026 Federal Budget",
-   "url": "https://www.ctf-fce.ca/ctf-fce-overview-analysis-of-the-2026-federal-budget/",
-   "date": "2026-11-10T14:30:21+00:00",
-   "summary": "Federal Budget 2026 falls short of recognizing public education as a cornerstone of Canada’s economic prosperity and national resilience. The post CTF/FCE Overview: Analysis of the 2026 Federal Budget appeared first on CTF-FCE ."
   },
   {
    "source": "maiei",
@@ -3476,50 +3300,6 @@
    "url": "https://brief.montrealethics.ai/p/the-ai-ethics-brief-202-delegated",
    "date": "2026-10-27T17:02:02+00:00",
    "summary": "On AI agents that act for us, a national AI council that advises for us, and who gets a say in either. Plus: two weeks to SAIER Volume 8."
-  },
-  {
-   "source": "cifar",
-   "source_name": "CIFAR News",
-   "category": "institute",
-   "region": "Canada",
-   "type": "blog",
-   "title": "Lighting a “community fire”: How the Radical Interdisciplinarity Forum on Indigenous Knowledges built a collective ready to make transformative change",
-   "url": "https://cifar.ca/cifarnews/2026/10/27/lighting-a-community-fire-how-the-radical-interdisciplinarity-forum-on-indigenous-knowledges-built-a-collective-ready-to-make-transformative-change/",
-   "date": "2026-10-27T15:47:20+00:00",
-   "summary": "The inaugural convening led to a round of seed-funding for Indigenous-led projects Against the backdrop of the Rocky Mountains, Indigenous researchers from around the world […] The post Lighting a “community fire”: How the Radical Interdisciplinarity Forum on Indigenous Knowledges built a collective ready to make tran…"
-  },
-  {
-   "source": "amii",
-   "source_name": "Amii – Updates & Insights",
-   "category": "institute",
-   "region": "Canada",
-   "type": "blog",
-   "title": "Amii and PrairiesCan Expand Successful AI Adoption Program Across the Prairies — Alberta Machine Intelligence Institute",
-   "url": "https://www.amii.ca/updates-insights/amii-and-prairiescan-expand-successful-ai-adoption-program",
-   "date": "2026-10-27T15:45:44.541000+00:00",
-   "summary": ""
-  },
-  {
-   "source": "yt-rpf",
-   "source_name": "Raspberry Pi Foundation (YouTube)",
-   "category": "video",
-   "region": "UK",
-   "type": "youtube",
-   "title": "Advancing robotics education - E. Petraki & D. Herath | Computing education research",
-   "url": "https://www.youtube.com/watch?v=YkFHK_g-aJA",
-   "date": "2026-10-27T09:38:06+00:00",
-   "summary": "Robotics has long fascinated researchers and learners alike, and its significance has grown exponentially with the rise of artificial intelligence and automation in everyday life. This webinar explored the evolution of robotics education within STEAM disciplines, highlighting historical developments and current innova…"
-  },
-  {
-   "source": "yt-rpf",
-   "source_name": "Raspberry Pi Foundation (YouTube)",
-   "category": "video",
-   "region": "UK",
-   "type": "youtube",
-   "title": "Cross-disciplinary AI education - Jie Chao | Computing education research",
-   "url": "https://www.youtube.com/watch?v=XU4bVXNkw8w",
-   "date": "2026-10-27T09:22:45+00:00",
-   "summary": "Artificial intelligence (AI) education is attracting growing attention from researchers and practitioners. Among emerging approaches, integrating learning about AI across the curriculum offers a powerful way to highlight the interdisciplinary nature of AI while engaging students through core subjects such as mathemati…"
   },
   {
    "source": "ajl",
