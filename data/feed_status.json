@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T16:28:26+00:00",
+ "generated": "2026-12-27T16:59:08+00:00",
  "sources": {
   "mila": {
    "status": "ok",
@@ -25,7 +25,7 @@
    "status": "ok",
    "method": "feed",
    "feed": "https://cifar.ca/feed/",
-   "count": 8
+   "count": 7
   },
   "sri": {
    "status": "ok",
@@ -38,13 +38,13 @@
    "status": "ok",
    "method": "feed",
    "feed": "https://montrealethics.ai/feed/",
-   "count": 8
+   "count": 7
   },
   "maiei-brief": {
    "status": "ok",
    "method": "feed",
    "feed": "https://brief.montrealethics.ai/feed",
-   "count": 4
+   "count": 3
   },
   "obvia": {
    "status": "ok",
@@ -74,10 +74,10 @@
    "undated": 0
   },
   "ctf": {
-   "status": "error",
+   "status": "ok",
+   "method": "feed",
    "feed": "https://www.ctf-fce.ca/feed/",
-   "count": 0,
-   "error": "https://www.ctf-fce.ca/feed/: HTTP Error 403: Forbidden; scrape: HTTP Error 403: Forbidden"
+   "count": 2
   },
   "ecampus": {
    "status": "ok",
@@ -124,10 +124,10 @@
    "count": 0
   },
   "nunatsiaq": {
-   "status": "error",
+   "status": "ok",
+   "method": "feed",
    "feed": "https://nunatsiaq.com/feed/",
-   "count": 0,
-   "error": "https://nunatsiaq.com/feed/: mismatched tag: line 93, column 2; scrape: scrape: no article links found on listing page"
+   "count": 15
   },
   "aptn": {
    "status": "ok",
@@ -136,10 +136,10 @@
    "count": 10
   },
   "ilr": {
-   "status": "error",
+   "status": "ok",
+   "method": "feed",
    "feed": "https://ilrtoday.ca/feed/",
-   "count": 0,
-   "error": "https://ilrtoday.ca/feed/: mismatched tag: line 93, column 2; scrape: scrape: no article links found on listing page"
+   "count": 0
   },
   "blackinai": {
    "status": "error",
@@ -181,10 +181,10 @@
    "error": "scrape: scrape: no article links found on listing page"
   },
   "ethoslabs": {
-   "status": "error",
-   "feed": null,
-   "count": 0,
-   "error": "scrape: scrape: no article links found on listing page"
+   "status": "ok",
+   "method": "feed",
+   "feed": "https://ethoslab.ca/feed/",
+   "count": 0
   },
   "ocadu-hub": {
    "status": "error",
@@ -237,10 +237,11 @@
    "undated": 0
   },
   "efi": {
-   "status": "error",
-   "feed": null,
+   "status": "ok",
+   "method": "scraped",
+   "feed": "https://efi.ed.ac.uk/news/",
    "count": 0,
-   "error": "scrape: scrape: no article links found on listing page"
+   "undated": 0
   },
   "cbd": {
    "status": "ok",
@@ -352,7 +353,7 @@
    "status": "ok",
    "method": "feed",
    "feed": "https://feeds.captivate.fm/techpolicypress/",
-   "count": 11
+   "count": 12
   },
   "unesco-aied": {
    "status": "error",
