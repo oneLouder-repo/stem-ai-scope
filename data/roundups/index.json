@@ -1,5 +1,19 @@
 [
  {
+  "id": "2026-W52",
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "headline": "11 signals: post-secondary, creative, research",
+  "count": 11,
+  "themes": [
+   "post-secondary",
+   "creative",
+   "research",
+   "funding"
+  ],
+  "generated_by": "auto-feeds"
+ },
+ {
   "id": "2026-W51",
   "start": "2026-12-14",
   "end": "2026-12-20",

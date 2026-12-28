@@ -1,6 +1,193 @@
 {
  "items": [
   {
+   "id": "30c99d3d6f",
+   "url": "https://theconversation.com/feeling-sick-at-3am-what-ai-can-and-cant-tell-you-292783",
+   "title": "Feeling sick at 3am? What AI can and can’t tell you",
+   "publisher": "The Conversation Canada – AI",
+   "author": "",
+   "date": "2026-12-24",
+   "summary": "If you wake up with a burning sensation in your chest, you can’t rely on AI for what to do. But in five years’ time, you might.",
+   "topics": [],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W52",
+   "via": "feed"
+  },
+  {
+   "id": "8e3a26761c",
+   "url": "https://aihub.org/2026/12/23/aihub-monthly-digest-december-2026-covert-dialect-bias-how-funding-shapes-ai-research-and-looking-back-on-the-year/",
+   "title": "AIhub monthly digest: December 2026 – covert dialect bias, how funding shapes AI research, and looking back on the year",
+   "publisher": "AIhub",
+   "author": "",
+   "date": "2026-12-23",
+   "summary": "Welcome to our monthly digest, where you can catch up with any AIhub stories you may have missed, peruse the latest news, recap recent events, and more. This month, we hear from machine ethicists, study covert dialect bias of large language models, evaluate legal compliance of AI agents in website scraping, and invest…",
+   "topics": [
+    "funding",
+    "ethics",
+    "research"
+   ],
+   "region": "International",
+   "kind": "news",
+   "week": "2026-W52",
+   "via": "feed"
+  },
+  {
+   "id": "1a0d677e25",
+   "url": "https://www.youtube.com/shorts/gwjPlgXOg_A",
+   "title": "December dusk at U of T",
+   "publisher": "Schwartz Reisman Institute (YouTube)",
+   "author": "",
+   "date": "2026-12-22",
+   "summary": "Golden hour over St. George campus as the year winds down. Wishing the entire #UofT community a restful end to 2026 – we will meet you in the new year. 🎥 Credit: @reason_ranger on Instagram and YouTube",
+   "topics": [
+    "post-secondary",
+    "community",
+    "stem-outreach"
+   ],
+   "region": "Canada",
+   "kind": "video",
+   "week": "2026-W52",
+   "via": "feed"
+  },
+  {
+   "id": "dc3ec63f51",
+   "url": "https://www.aptnnews.ca/reportages/une-poete-innue-cree-par-lia-suscite-la-colere-des-artistes-et-militants-autochtones/",
+   "title": "Une poète « innue » créé par l’IA suscite la colère des artistes et militants autochtones",
+   "publisher": "APTN News",
+   "author": "",
+   "date": "2026-12-22",
+   "summary": "Un écrivain non autochtone s’est retrouvé en finale du prix de création littéraire de Radio-Canada avec un poème généré par l’IA et inspiré d’œuvres de poètes autochtones. The post Une poète « innue » créé par l’IA suscite la colère des artistes et militants autochtones appeared first on APTN News .",
+   "topics": [
+    "indigenous",
+    "creative"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W52",
+   "via": "feed"
+  },
+  {
+   "id": "aad17e4590",
+   "url": "https://srinstitute.utoronto.ca/news/sri-researchers-convene-neurips-workshop-on-trustworthy-ai-for-good",
+   "title": "SRI researchers convene NeurIPS workshop on Trustworthy AI for Good — Schwartz Reisman Institute",
+   "publisher": "Schwartz Reisman Institute (U of T)",
+   "author": "",
+   "date": "2026-12-22",
+   "summary": "Wenjun Qiu and Kexin L i , both PhD researchers in the University of Toronto’s Edward S. Rogers Sr. Department of Electrical and Computer Engineering supervised by SRI Director David Lie, led an organizing team of 18 people drawn from institutions across Europe and North America, supported by two ad",
+   "topics": [
+    "post-secondary",
+    "safety",
+    "research"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W52",
+   "via": "feed"
+  },
+  {
+   "id": "ff442a8889",
+   "url": "https://aihub.org/2026/12/22/a-new-machine-resistant-font-confounds-ai-crawlers-to-help-protect-creative-work/",
+   "title": "A new machine‑resistant font confounds AI crawlers to help protect creative work",
+   "publisher": "AIhub",
+   "author": "",
+   "date": "2026-12-22",
+   "summary": "Eino Korkala/Daniel Coull/RMIT By Lisa Waller, RMIT University and Ben Lyall, RMIT University Creatives throughout the world are calling on artificial intelligence (AI) companies to ask permission for using their work and lobbying governments to introduce protections. However, every month AI crawlers scrape untold pag…",
+   "topics": [
+    "policy",
+    "post-secondary",
+    "creative"
+   ],
+   "region": "International",
+   "kind": "news",
+   "week": "2026-W52",
+   "via": "feed"
+  },
+  {
+   "id": "357894a3fe",
+   "url": "https://theconversation.com/ai-is-already-part-of-your-health-care-often-without-you-knowing-292600",
+   "title": "AI is already part of your health care, often without you knowing",
+   "publisher": "The Conversation Canada – AI",
+   "author": "",
+   "date": "2026-12-22",
+   "summary": "When it comes to our health, AI can do more than explain strange symptoms. It’s already embedded in our health systems.",
+   "topics": [],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W52",
+   "via": "feed"
+  },
+  {
+   "id": "d82ef350f0",
+   "url": "https://www.lcfi.ac.uk/news-events/blog/post/peers-doing-it-we-should-continue-ais-summer-of-unsupervised-love",
+   "title": "‘Peers doing it! We should continue’: AI’s summer of unsupervised love - LCFI",
+   "publisher": "Leverhulme Centre for the Future of Intelligence (Cambridge)",
+   "author": "",
+   "date": "2026-12-22",
+   "summary": "This review article on the Cambridge Commentary on EU General-Purpose AI Law (Winter ed., Institute for Law & AI and University of Cambridge, 2026), was written by Dr Demetrius Floudas, who was previously a visiting scholar at CFI. Amongst tens of thousands of messages recovered from a high-profile cyberbreach post-mo…",
+   "topics": [
+    "post-secondary"
+   ],
+   "region": "UK",
+   "kind": "news",
+   "week": "2026-W52",
+   "via": "feed"
+  },
+  {
+   "id": "b2b133a6b3",
+   "url": "https://mila.quebec/en/news/professor-david-adelani-leads-african-language-ai-evaluations-in-international-cohort",
+   "title": "Professor David Adelani leads African language AI evaluations in international cohort | Mila",
+   "publisher": "Mila – Quebec AI Institute (news)",
+   "author": "",
+   "date": "2026-12-21",
+   "summary": "Professor David Adelani received funding from Google.org to represent Mila and McGill University in a 10-institution international cohort for the CultureSEEDS",
+   "topics": [
+    "funding",
+    "post-secondary",
+    "black-communities",
+    "creative"
+   ],
+   "region": "Canada",
+   "kind": "news",
+   "week": "2026-W52",
+   "via": "feed"
+  },
+  {
+   "id": "78448d2926",
+   "url": "https://www.youtube.com/shorts/G_ccfh6H72E",
+   "title": "12 months, 12 moments: U of T’s 2026 recap",
+   "publisher": "Schwartz Reisman Institute (YouTube)",
+   "author": "",
+   "date": "2026-12-21",
+   "summary": "Twelve months, countless moments. From quiet study sessions to loud cheer off’s, packed watch parties, community celebrations and major milestones – it has been a full year at #UofT. #2026Recap #YearInReview",
+   "topics": [
+    "community",
+    "research"
+   ],
+   "region": "Canada",
+   "kind": "video",
+   "week": "2026-W52",
+   "via": "feed"
+  },
+  {
+   "id": "801cd453ce",
+   "url": "https://ainowinstitute.org/news/press/is-ai-going-to-take-us-out",
+   "title": "Is AI Going to Take Us Out",
+   "publisher": "AI Now Institute",
+   "author": "",
+   "date": "2026-12-21",
+   "summary": "AI Now's Aya Ibrahim joined The Joy Reid Show to discuss the culture of AI development, risks and regulation, and what our new Congress should focus on in 2027. The post Is AI Going to Take Us Out appeared first on AI Now Institute .",
+   "topics": [
+    "policy",
+    "safety",
+    "creative"
+   ],
+   "region": "International",
+   "kind": "news",
+   "week": "2026-W52",
+   "via": "feed"
+  },
+  {
    "id": "5e0e2736f6",
    "url": "https://academica.ca/top-ten/algonquin-loyalist-fleming-slc-announce-new-programs-on-campuses/",
    "title": "Postsecondary institutions announce new programs on campuses",
