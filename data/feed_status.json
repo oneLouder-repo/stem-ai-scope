@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T18:15:25+00:00",
+ "generated": "2027-01-02T16:56:48+00:00",
  "sources": {
   "mila": {
    "status": "ok",
@@ -54,10 +54,10 @@
    "undated": 0
   },
   "actua": {
-   "status": "ok",
-   "method": "feed",
+   "status": "error",
    "feed": "https://actua.ca/feed/",
-   "count": 0
+   "count": 0,
+   "error": "https://actua.ca/feed/: The read operation timed out; scrape: scrape: no article links found on listing page"
   },
   "digitalmoment": {
    "status": "ok",

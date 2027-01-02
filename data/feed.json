@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T18:15:25+00:00",
+ "generated": "2027-01-02T16:56:48+00:00",
  "items": [
   {
    "source": "cas",
@@ -13,15 +13,169 @@
    "summary": "An exciting opportunity for secondary school students to participate in the UK Olympiad in Artificial Intelligence (UKOAI) and potentially represent the UK on the international stage."
   },
   {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "Christmas in Hebron in the 1940s",
+   "url": "https://nunatsiaq.com/stories/article/christmas-in-hebron-in-the-1940s/",
+   "date": "2027-01-02T16:15:04+00:00",
+   "summary": "In Labrador, the celebration of Christmas extends into early January. The final event of the season is celebrated on Jan. 6 as Nalujuk Night or Jannie’s Night."
+  },
+  {
    "source": "hyperallergic",
    "source_name": "Hyperallergic",
    "category": "creative",
    "region": "International",
    "type": "news",
-   "title": "The Inconvenient Truths About British Landscape",
-   "url": "https://hyperallergic.com/the-inconvenient-truths-about-british-landscape/",
-   "date": "2027-01-01T17:30:00+00:00",
-   "summary": "A new exhibition at the Yale Center for British Art trades pastoral views for the grim realities of empire and industrialization."
+   "title": "Activist Splashes Van Gogh's \"Starry Night\" at MoMA to Protest Funding for Israel's Genocide",
+   "url": "https://hyperallergic.com/activist-splashes-van-goghs-starry-night-at-moma-to-protest-funding-for-israels-genocide/",
+   "date": "2027-01-02T15:59:11+00:00",
+   "summary": "A 27-year-old man was charged after hurling red paint at the glass-protected masterpiece at the New York museum."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "The time has come to regulate private security in Nunavut",
+   "url": "https://nunatsiaq.com/stories/article/the-time-has-come-to-regulate-private-security-in-nunavut/",
+   "date": "2027-01-02T15:30:36+00:00",
+   "summary": "Sadly, private security is a growth industry everywhere — including in Nunavut."
+  },
+  {
+   "source": "nunatsiaq",
+   "source_name": "Nunatsiaq News",
+   "category": "indigenous",
+   "region": "Canada",
+   "type": "news",
+   "title": "News quiz Jan. 2 | Out with the old…",
+   "url": "https://nunatsiaq.com/stories/article/news-quiz-jan-2-out-with-the-old/",
+   "date": "2027-01-02T13:30:11+00:00",
+   "summary": "Make yourself a plate of stale Christmas cookies, finish up that carton of eggnog and have a seat. We’ve got five questions to help sharpen your mind as 2027 gets rolling. Let’s go! 1. Olayuk Akesuk sat down with Nunatsiaq News on Dec."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "The Painting Is Fine",
+   "url": "https://hyperallergic.com/the-painting-is-fine/",
+   "date": "2027-01-02T11:00:00+00:00",
+   "summary": "Artists respond to Trump's airstrikes on Cuba, Salvador Dalí’s “The Persistence of Memory” enters the public domain in the US, and an anti-war protester splatters red paint on Vincent van Gogh's \"The Starry Night.\""
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Toronto Metropolitan University - TMU appoints John Shiga as interim vice-provost, faculty affairs",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1235261/tmu-appoints-john-shiga-as-interim-vice-provost-faculty-affairs.html",
+   "date": "2027-01-02T00:00:00+00:00",
+   "summary": "I am pleased to announce the appointment of John Shiga as interim vice-provost, faculty affairs, at Toronto Metropolitan University (TMU), effective Jan. 4, 2027 for one year. John joins us f. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Concordia University - Oscar-winning production designer Patrice Vermette creates a bold new world for Dune: Part Three",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1235240/oscar-winning-production-designer-patrice-vermette-creates-a-bold-new-world-for-dune-part-three.html",
+   "date": "2027-01-02T00:00:00+00:00",
+   "summary": "After nearly nine years immersed in the world of Dune, production designer Patrice Vermette, BA 23, knew that the third film in the science-fiction saga from director Denis Villeneuve, LLD 24, would h. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Concordia University - Two Concordia Fine Arts alumni receive City of Montreal visual arts awards",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1234845/two-concordia-fine-arts-alumni-receive-city-of-montreal-visual-arts-awards.html",
+   "date": "2027-01-02T00:00:00+00:00",
+   "summary": "Two Concordia Faculty of Fine Arts alumni have received major recognition from the City of Montreal for their artistic practices. Glenn Gear, MFA 98, is the recipient of the Prix Pierre-Ayot, whil. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Ottawa - Naked mole-rats breathe through their skin, study finds",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1234860/naked-mole-rats-breathe-through-their-skin-study-finds.html",
+   "date": "2027-01-02T00:00:00+00:00",
+   "summary": "Naked mole-rats keep stacking up reasons scientists can't ignore them. They live in underground tunnels where the air would choke most mammals, they seem oddly unbothered by pain, and aging . . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "University of Toronto - U of T to host new research chair in nuclear fusion energy",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1234854/u-of-t-to-host-new-research-chair-in-nuclear-fusion-energy.html",
+   "date": "2027-01-02T00:00:00+00:00",
+   "summary": "The University of Toronto will host Canada's newest research chair in fusion energy, backed by $5 million in funding aimed at accelerating research into a promising source of reliable, low-carbon . . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "McGill University - Scientists build cancer-fighting molecule to find and treat tumours",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1234846/scientists-build-cancer-fighting-molecule-to-find-and-treat-tumours.html",
+   "date": "2027-01-02T00:00:00+00:00",
+   "summary": "A new cancer-fighting molecule could one day help doctors find tumours and target treatment more precisely.Researchers at McGill University and their international collaborators have developed a m. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Building on a legacy of leadership - Lakeland names Angela Minish as new vice president",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1235266/lakeland-names-angela-minish-as-new-vice-president.html",
+   "date": "2027-01-02T00:00:00+00:00",
+   "summary": "Lakeland College is proud to announce Angela Minish as its next vice president of academic and research, effective Aug. 1, 2027. A longtime member of the Lakeland community, Minish brings 20 years of . . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Saskatchewan Polytechnic - Saskatchewan Polytechnic joins Canadian Energy Workforce Consortium",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1234869/saskatchewan-polytechnic-joins-canadian-energy-workforce-consortium.html",
+   "date": "2027-01-02T00:00:00+00:00",
+   "summary": "Saskatchewan Polytechnic has joined the five founding members of the Canadian Energy Workforce Consortium (CEWC) to help address Canada's growing demand for skilled workers in the energy industry.. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Loyalist College - Loyalist College announces return of Esthetics and Spa Management and launch of Online Insurance Programs",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1235270/loyalist-college-announces-return-of-esthetics-and-spa-management-and-launch-of-online-insurance-programs.html",
+   "date": "2027-01-02T00:00:00+00:00",
+   "summary": "Loyalist College is pleased to announce the return of its Esthetics and Spa Management program for Fall 2027 and the launch of a new online Insurance program, which will welcome students in Winter 202. . ."
+  },
+  {
+   "source": "enc",
+   "source_name": "Education News Canada",
+   "category": "policy",
+   "region": "Canada",
+   "type": "news",
+   "title": "Conestoga College - Conestoga",
+   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1234870/conestoga-s-veterinary-technician-program-achieves-accreditation-under-new-provincial-framework.html",
+   "date": "2027-01-02T00:00:00+00:00",
+   "summary": "Conestoga's Veterinary Technician program has been awarded accreditation by the Ontario Association of Veterinary Technicians (OAVT), becoming the first Ontario college to achieve accreditation . . ."
   },
   {
    "source": "hyperallergic",
@@ -31,8 +185,19 @@
    "type": "news",
    "title": "Opportunities in January 2027",
    "url": "https://hyperallergic.com/opportunities-in-january-2027/",
-   "date": "2027-01-01T17:00:00+00:00",
+   "date": "2027-01-01T20:00:00+00:00",
    "summary": "Residencies, fellowships, grants, and open calls from Columbia University, Speedwell, Sharpe-Walentas Studio Program, and more in our monthly list of opportunities for artists, writers, and art workers."
+  },
+  {
+   "source": "hyperallergic",
+   "source_name": "Hyperallergic",
+   "category": "creative",
+   "region": "International",
+   "type": "news",
+   "title": "The Inconvenient Truths About British Landscape",
+   "url": "https://hyperallergic.com/the-inconvenient-truths-about-british-landscape/",
+   "date": "2027-01-01T17:30:00+00:00",
+   "summary": "A new exhibition at the Yale Center for British Art trades pastoral views for the grim realities of empire and industrialization."
   },
   {
    "source": "nunatsiaq",
@@ -156,116 +321,6 @@
    "summary": "Several artworks published in 1931 are now free to use and remix in the United States, with some important caveats."
   },
   {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Toronto Metropolitan University - TMU appoints John Shiga as interim vice-provost, faculty affairs",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1235261/tmu-appoints-john-shiga-as-interim-vice-provost-faculty-affairs.html",
-   "date": "2027-01-01T00:00:00+00:00",
-   "summary": "I am pleased to announce the appointment of John Shiga as interim vice-provost, faculty affairs, at Toronto Metropolitan University (TMU), effective Jan. 4, 2027 for one year. John joins us f. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Concordia University - Oscar-winning production designer Patrice Vermette creates a bold new world for Dune: Part Three",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1235240/oscar-winning-production-designer-patrice-vermette-creates-a-bold-new-world-for-dune-part-three.html",
-   "date": "2027-01-01T00:00:00+00:00",
-   "summary": "After nearly nine years immersed in the world of Dune, production designer Patrice Vermette, BA 23, knew that the third film in the science-fiction saga from director Denis Villeneuve, LLD 24, would h. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Concordia University - Two Concordia Fine Arts alumni receive City of Montreal visual arts awards",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1234845/two-concordia-fine-arts-alumni-receive-city-of-montreal-visual-arts-awards.html",
-   "date": "2027-01-01T00:00:00+00:00",
-   "summary": "Two Concordia Faculty of Fine Arts alumni have received major recognition from the City of Montreal for their artistic practices. Glenn Gear, MFA 98, is the recipient of the Prix Pierre-Ayot, whil. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Ottawa - Naked mole-rats breathe through their skin, study finds",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1234860/naked-mole-rats-breathe-through-their-skin-study-finds.html",
-   "date": "2027-01-01T00:00:00+00:00",
-   "summary": "Naked mole-rats keep stacking up reasons scientists can't ignore them. They live in underground tunnels where the air would choke most mammals, they seem oddly unbothered by pain, and aging . . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "University of Toronto - U of T to host new research chair in nuclear fusion energy",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1234854/u-of-t-to-host-new-research-chair-in-nuclear-fusion-energy.html",
-   "date": "2027-01-01T00:00:00+00:00",
-   "summary": "The University of Toronto will host Canada's newest research chair in fusion energy, backed by $5 million in funding aimed at accelerating research into a promising source of reliable, low-carbon . . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "McGill University - Scientists build cancer-fighting molecule to find and treat tumours",
-   "url": "https://educationnewscanada.com/article/education/level/university/1/1234846/scientists-build-cancer-fighting-molecule-to-find-and-treat-tumours.html",
-   "date": "2027-01-01T00:00:00+00:00",
-   "summary": "A new cancer-fighting molecule could one day help doctors find tumours and target treatment more precisely.Researchers at McGill University and their international collaborators have developed a m. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Building on a legacy of leadership - Lakeland names Angela Minish as new vice president",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1235266/lakeland-names-angela-minish-as-new-vice-president.html",
-   "date": "2027-01-01T00:00:00+00:00",
-   "summary": "Lakeland College is proud to announce Angela Minish as its next vice president of academic and research, effective Aug. 1, 2027. A longtime member of the Lakeland community, Minish brings 20 years of . . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Saskatchewan Polytechnic - Saskatchewan Polytechnic joins Canadian Energy Workforce Consortium",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1234869/saskatchewan-polytechnic-joins-canadian-energy-workforce-consortium.html",
-   "date": "2027-01-01T00:00:00+00:00",
-   "summary": "Saskatchewan Polytechnic has joined the five founding members of the Canadian Energy Workforce Consortium (CEWC) to help address Canada's growing demand for skilled workers in the energy industry.. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Loyalist College - Loyalist College announces return of Esthetics and Spa Management and launch of Online Insurance Programs",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1235270/loyalist-college-announces-return-of-esthetics-and-spa-management-and-launch-of-online-insurance-programs.html",
-   "date": "2027-01-01T00:00:00+00:00",
-   "summary": "Loyalist College is pleased to announce the return of its Esthetics and Spa Management program for Fall 2027 and the launch of a new online Insurance program, which will welcome students in Winter 202. . ."
-  },
-  {
-   "source": "enc",
-   "source_name": "Education News Canada",
-   "category": "policy",
-   "region": "Canada",
-   "type": "news",
-   "title": "Conestoga College - Conestoga",
-   "url": "https://educationnewscanada.com/article/education/level/colleges/2/1234870/conestoga-s-veterinary-technician-program-achieves-accreditation-under-new-provincial-framework.html",
-   "date": "2027-01-01T00:00:00+00:00",
-   "summary": "Conestoga's Veterinary Technician program has been awarded accreditation by the Ontario Association of Veterinary Technicians (OAVT), becoming the first Ontario college to achieve accreditation . . ."
-  },
-  {
    "source": "nunatsiaq",
    "source_name": "Nunatsiaq News",
    "category": "indigenous",
@@ -341,28 +396,6 @@
    "url": "https://nunatsiaq.com/stories/article/carney-reflects-on-year-of-joy-and-hardship-in-new-years-message/",
    "date": "2026-12-31T16:38:05+00:00",
    "summary": "Prime Minister Mark Carney is looking ahead to 2027 as a year of opportunity, as Canada prepares to mark the 160th anniversary of Confederation."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "London's Saatchi Gallery Faces Uncertain Future Amid $4.6M Loss",
-   "url": "https://hyperallergic.com/londons-saatchi-gallery-faces-uncertain-future-amid-4-6m-loss/",
-   "date": "2026-12-31T16:03:35+00:00",
-   "summary": "Now in its fourth decade of operations, the gallery known for platforming the Young British Artists in the early 1990s is facing severe financial shortfalls."
-  },
-  {
-   "source": "hyperallergic",
-   "source_name": "Hyperallergic",
-   "category": "creative",
-   "region": "International",
-   "type": "news",
-   "title": "Coumba Samba’s Anti-Empire Pop",
-   "url": "https://hyperallergic.com/coumba-sambas-anti-empire-pop/",
-   "date": "2026-12-31T15:00:00+00:00",
-   "summary": "The artist abstracts cultural symbols of imperial violence through the visual vocabularies of design and popular culture."
   },
   {
    "source": "afrotech",
@@ -618,17 +651,6 @@
    "summary": "2026 has seen another busy 12 months in the world of artificial intelligence. Throughout the year we’ve reported on some of the larger stories, and some of the lesser-covered happenings, in our regular monthly summaries. We look back through the archives and pick out one or two stories from each of our digests. Januar…"
   },
   {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Canadian North flight attendants ratify new contract",
-   "url": "https://nunatsiaq.com/stories/article/canadian-north-flight-attendants-ratify-new-contract/",
-   "date": "2026-12-28T20:00:19+00:00",
-   "summary": "The new collective agreement between Canadian North and its unionized flight attendants includes an average wage increase of 30 per cent in the first year of a four-year contact, the union that represents the workers says."
-  },
-  {
    "source": "conversation-ca-ai",
    "source_name": "The Conversation Canada – AI",
    "category": "policy",
@@ -660,17 +682,6 @@
    "url": "https://theconversation.com/from-hacking-scandals-to-death-threats-to-mathocalypse-a-look-back-at-2026-in-ai-297394",
    "date": "2026-12-28T18:41:39+00:00",
    "summary": "This was a whirlwind year for generative AI, to say the least."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "Housing, oil top of mind after QIA election",
-   "url": "https://nunatsiaq.com/stories/article/housing-oil-top-of-mind-after-qia-election/",
-   "date": "2026-12-28T18:11:15+00:00",
-   "summary": "Olayuk Akesuk is looking to complete unfinished business during his second term as president of the Qikiqtani Inuit Association."
   },
   {
    "source": "aptn",
@@ -770,17 +781,6 @@
    "url": "https://betakit.com/last-mile-delivery-company-uniuni-placed-into-receivership-after-stranding-packages-over-holidays/",
    "date": "2026-12-26T16:21:55+00:00",
    "summary": "RBC asked a BC court to place UniUni into receivership after a bailout deal fell through. The post Last-mile delivery company UniUni placed into receivership after stranding packages over holidays first appeared on BetaKit ."
-  },
-  {
-   "source": "nunatsiaq",
-   "source_name": "Nunatsiaq News",
-   "category": "indigenous",
-   "region": "Canada",
-   "type": "news",
-   "title": "12 from 2026 | Grab a hot cocoa and test yourself on the year gone by",
-   "url": "https://nunatsiaq.com/stories/article/12-from-2026-grab-a-hot-cocoa-and-test-yourself-on-the-year-gone-by/",
-   "date": "2026-12-26T15:30:21+00:00",
-   "summary": "As we reflect on the year gone by, let’s see we remember from the headlines. Here are 12 questions, pulled from a story from each month. Let’s get rolling! 1."
   },
   {
    "source": "aptn",
